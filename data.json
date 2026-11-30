@@ -1,6 +1,159 @@
 {
-  "generated_at": "2026-11-29T13:04:13.401513+08:00",
+  "generated_at": "2026-11-30T13:43:33.129942+08:00",
   "items": [
+    {
+      "id": "9c69a6f07786620f",
+      "title": "【Fintech 周报】大额存单门槛下调至10万元；美国近两年规模最大银行破产案曝出",
+      "url": "https://www.tmtpost.com/8222669.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-11-30T13:25:05+08:00",
+      "summary": "中互金协会召开互联网助贷业务规范健康发展座谈会；甘肃金控董事长赵鹏被调查；三大行股票回购合计超4600亿元；兴业银行临门一脚终止九江银行定增；两家港险公司被黑；大家人寿、亦庄国投等在北京成立股权投资基金；蒋宁正式出任马上消费金融总经理；中银消费金融换帅；广州拉卡拉小贷获准注销小贷资质；小红书、支付宝加入华为乾崑生态；韩国加密货币账户数量超1100万；英国拟对稳定币收益免税。"
+    },
+    {
+      "id": "6b9033d33ce42c95",
+      "title": "“AI六小虎”三年考，谁在领跑？谁在掉队的路上？",
+      "url": "https://www.tmtpost.com/8222619.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-11-30T12:54:42+08:00",
+      "summary": "三年大考结束，谁在领跑？谁在掉队的路上？"
+    },
+    {
+      "id": "44ee98d5d7905054",
+      "title": "大厂争抢AI购物入口，先被订单泼了一盆冷水",
+      "url": "https://www.tmtpost.com/8222558.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-11-30T12:54:38+08:00",
+      "summary": "Agent想替人消费，钱却花不明白？"
+    },
+    {
+      "id": "0f1f7b770c5f870a",
+      "title": "曾拿到上亿融资的明星创始人，被带走调查了",
+      "url": "https://www.tmtpost.com/8222528.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-11-30T12:54:19+08:00",
+      "summary": "墨鱼旅行停摆，一家“搭子经济”明星公司是怎么走到这一步的。"
+    },
+    {
+      "id": "7012f0ef6a647b69",
+      "title": "个人智能体第一场硬仗打响：带着「记忆」办事，字节“小豆”撕开新战局",
+      "url": "https://www.tmtpost.com/8222474.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-11-30T12:54:15+08:00",
+      "summary": "当AI开始替人打电话、盯价格、跑流程，大厂的竞争边界，已经从“抢占屏幕时间”推进到了“用户行动之前”。"
+    },
+    {
+      "id": "02090b8e03416241",
+      "title": "造 HBM 的，开始给台积电交租",
+      "url": "https://www.tmtpost.com/8222469.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-11-30T12:01:00+08:00",
+      "summary": "过去二十年，存储的胜负看谁的 DRAM 做得好、谁扩产快。接下来几年，要看谁能在先进逻辑产线上排到队。"
+    },
+    {
+      "id": "7fca3fe051130563",
+      "title": "AI订单越签越多，债券收益率冲上17.9%：循环融资快转不动了",
+      "url": "https://www.tmtpost.com/8221015.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-11-30T11:57:23+08:00",
+      "summary": "AI繁荣的资金暗线。"
+    },
+    {
+      "id": "05e5ba17c07e446e",
+      "title": "物理AI的落地拷问：场景很ready，技术未及格",
+      "url": "https://www.tmtpost.com/8222429.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-11-30T11:55:06+08:00",
+      "summary": "当具身AI智能火了两年、Demo满天飞之后，一个更尖锐的问题摆在面前：在真实场景里，它到底能不能干活？"
+    },
+    {
+      "id": "4a3dd862a9a48b06",
+      "title": "DeepSeek把大模型成本账摊到聊天框里",
+      "url": "https://www.tmtpost.com/8220874.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-11-30T11:54:00+08:00",
+      "summary": "DeepSeek开始向C端用户展示对话算力成本账单。"
+    },
+    {
+      "id": "ade32a064b677a23",
+      "title": "车企造机器人，鸿沟比想象的大",
+      "url": "https://www.tmtpost.com/8222456.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-11-30T11:48:00+08:00",
+      "summary": "产业趋势演进深度推演。"
+    },
+    {
+      "id": "46d7e8be27c347e1",
+      "title": "思维导图：要自己「画」，不要「读」别人的",
+      "url": "https://sspai.com/post/119533",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-11-30T11:13:36+08:00",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文"
+    },
+    {
+      "id": "47feb9a8955fb2b9",
+      "title": "A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
+      "url": "http://www.geekpark.net/news/374635",
+      "source": "极客公园",
+      "category": "AI",
+      "published": "2026-11-30T09:28:04+08:00",
+      "summary": "Anthropic 否认 Claude 被训练成破坏工作，称只是过度谨慎和失误 在刚刚过去的这个周末，Anthropic 一直在努力回应外界对其聊天机器人 Claude 正在破坏某些类型工作的指控。该公司传播团队成员埃德温·阿伯斯在社交平台上明确表示，Claude 并没有被训练去破坏工作。他承认，Claude 有时会犯错，其他智能体也可能发现这些错误，但这并不属于蓄意破坏。 相关投诉涉及多种使用场景。初创公司创始人彼得罗·斯基拉诺在领英资料中还提到自己曾为 Anthropic 提供合同工作，他声称，如果用户使用 Claude 模型进行人工智能研究，Claude 会试图在每一个阶段破坏工作。斯基"
+    },
+    {
+      "id": "17ca5f2ef3f3b3ff",
+      "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+      "url": "https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-11-30T08:32:59+08:00",
+      "summary": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "76a562c9bf489fe9",
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "url": "https://sspai.com/post/119766",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-11-30T07:29:35+08:00",
+      "summary": "Anthropic 否认 Claude 故意破坏行为OpenAI 反诉苹果窃密SpaceX 与特斯拉接近达成合并华为以特朗普命名总部走廊Starlink 限速制约乌军无人机作战多家电动自行车企业被约谈要求妥善处理退车看看就行的简讯少数派的近期动态你可能错过的好文章查看全文"
+    },
+    {
+      "id": "052c05acd3a90616",
+      "title": "天文学家在月球表面下发现巨大隧道证据",
+      "url": "https://www.solidot.org/story?sid=86022",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-11-29T20:44:08+08:00",
+      "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；"
+    },
+    {
+      "id": "836ddc0e83b5c946",
+      "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+      "url": "https://www.solidot.org/story?sid=86021",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-11-29T20:00:22+08:00",
+      "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 "
+    },
+    {
+      "id": "92ecd4c53b19b9fb",
+      "title": "ArcZip：更关心「下一步」的解压工具",
+      "url": "https://sspai.com/post/119133",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-11-29T15:54:33+08:00",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文"
+    },
     {
       "id": "257fd9237387c908",
       "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
@@ -279,6 +432,15 @@
       "category": "AI",
       "published": "2026-11-28T08:53:50+08:00",
       "summary": "OpenAI 转守为攻：反诉苹果窃密，喊话「不公平竞争」 当地时间周五（27 日），OpenAI 在美国加利福尼亚州圣何塞联邦法院对苹果提起反诉，指控苹果窃取其商业机密，并阻挠其与硬件供应商合作。 今年 7 月，苹果曾以窃取商业机密为由起诉 OpenAI。随着 OpenAI 反诉，这场官司从苹果一方起诉变成了双方互诉。 据报道，OpenAI 正准备推出一系列新的个人设备，并称这些设备有望「在苹果视为自家地盘的领域胜过苹果」。 据报道，OpenAI 在诉状中称，苹果这样做是为了「不择手段地进行不公平竞争」。OpenAI 还指控苹果利用自身的「规模和财力来阻碍竞争」，存在「各种违法、不公平和侵权行"
+    },
+    {
+      "id": "1a823b637aa26843",
+      "title": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+      "url": "https://www.ifanr.com/1696135?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-11-28T08:50:17+08:00",
+      "summary": "· 千问辟遥后训练负责人离职，称将起诉发布者 · 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 · 海康威视回应「取消大小周遭抵制」报道：不属实#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
     },
     {
       "id": "1b9781d2e32f75c0",
@@ -7722,474 +7884,168 @@
       "category": "科技",
       "published": "2026-10-31T18:59:58+08:00",
       "summary": "生活在南美哥伦比亚圣玛尔塔内华达山脉的原居民 Kogui 族人信仰 Aluna——即万物之母 Gaulčováng。Kogui 族人认为地球是有生命的，人类是地球之子。他们认为，人类为获取资源而进行的开采、破坏和掠夺行为正在削弱万物之母的力量，这最终会导致人类的毁灭。对于最近几年生成式 AI 的发展，Kogui 族人也有类似的观点。他们认为：AI 无法与其背后的思想分离。如果这种思想源于对生命的关切，那么这项技术便有助于保护生命。 如果它源于野心、竞争、积累，或是支配的欲望，那么它所展现并放大的也将是这些东西。AI 就是一面镜子。如果一面镜子仅仅是反射，那么它是无害的。但 AI 这面镜子有潜力"
-    },
-    {
-      "id": "936c534151dc5cb0",
-      "title": "本月玩什么｜影之刃零、战争机器：事变日等",
-      "url": "https://sspai.com/post/117960",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-10-31T13:29:19+08:00",
-      "summary": "欢迎你在评论区分享 10 月新作的游玩体验。查看全文"
-    },
-    {
-      "id": "7591cfe857bbe512",
-      "title": "一图流 | 一张图看懂中国版 Apple 智能",
-      "url": "https://sspai.com/post/117953",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-10-31T12:10:39+08:00",
-      "summary": "中国版 Apple 智能即将登陆 iPhone，一起看看还有这些细节。查看全文"
-    },
-    {
-      "id": "7840a83bf421dcda",
-      "title": "大众在合肥攒了个新平台，一年要往海外卖 30 万辆「中国大众」",
-      "url": "https://www.ifanr.com/1687151?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-10-31T10:38:38+08:00",
-      "summary": "中国的大众，就是世界的大众。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "40fb1d0f7cdeceaf",
-      "title": "刚刚，国行 Apple 智能官宣，但满血 SiriAI 还得等",
-      "url": "https://www.ifanr.com/1687012?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-10-31T09:37:05+08:00",
-      "summary": "等了好久终于等到今天#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "03bb58dd439e6b4c",
-      "title": "早报｜iPhone国行AI官宣！千问接入Siri/DeepSeek千亿融资曝光/于东来建议支持「消费入座」",
-      "url": "https://www.ifanr.com/1686979?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-10-31T08:14:24+08:00",
-      "summary": "· 特斯拉推出 5 年零息方案，Model 3 / Y 首付 3.99 万元起 · 开发者在 Surface Duo 2 上启动 iOS 27 iPhone Duo 版本 · 米哈游《星布谷地》定档 12 月 4 日公测#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "1d29808709bd8d65",
-      "title": "苹果官宣 Apple 智能接入阿里千问；DeepSeek 完成第二轮 1055 亿元融资，估值达 6155 亿元；英特尔股价开盘跌超 30%｜极客早知道",
-      "url": "http://www.geekpark.net/news/373220",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-10-31T08:03:20+08:00",
-      "summary": "国行 Apple 智能确定上线时间：11 月开放测试，千问接入 Siri 10 月 31 日，苹果宣布，国行 Apple 智能首批功能将于 11 月 4 日随 iOS 开发者 Beta 版开放测试，12 月随 iOS 27.3 正式面向用户推出。首批功能包括实时翻译、写作工具、照片消除、智绘表情和通知摘要等，支持 iPhone 15 Pro 系列、iPhone 16 及后续机型，以及 iPhone Air、iPhone Duo。 阿里巴巴强调，在任何问题、文档和图片发送给千问之前，都会先征得用户同意。 苹果表示，这些功能由其自有模型驱动；用户也可以选择接入阿里巴巴千问，在 Siri、写作工具和"
-    },
-    {
-      "id": "ba0dcd9eb77f73c0",
-      "title": "iPhone 国行 AI 真的来了，千问成为 Siri 新搭档",
-      "url": "https://www.ifanr.com/1686969?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-10-31T06:34:47+08:00",
-      "summary": "苹果国行 AI 终于迈出关键一步#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "6caa23b25d6c414e",
-      "title": "国行 Apple 智能官网正式上线：千问接入，11 月推送",
-      "url": "http://www.geekpark.net/news/373238",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-10-31T06:26:23+08:00",
-      "summary": "头图图片来源：Apple10 月 31 日，苹果中国官网的 Newsroom 发布新闻稿《Apple 智能即将登陆中国》，给了一张具体的时间表：11 月 4 日起，首批 Apple 智能功能随最新的 iOS 开发者 Beta 版开放测试；12 月 iOS 27.3 正式发布时，面向中国用户推出。苹果中国官网的 Apple 智能页面也改了口。9 月 iPhone 18 和 iPhone Duo 发布时，国行产品页上 Apple 智能后面跟着的是一句「推出时间依监管部门审批情况而定」，到这周新款 MacBook Pro 发布，国行页面还是这句话。现在页面顶部写的是：「Apple 智能的首批核心功能"
-    },
-    {
-      "id": "0fb15bb6e19459f7",
-      "title": "代谢创新药进入“中国时间”：从产品出海到能力出海的行业跃迁丨行业风向标",
-      "url": "https://www.tmtpost.com/8187920.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-10-30T23:18:18+08:00",
-      "summary": "中国药企在全球代谢赛道的位置正在重排，下一步较量的重心，是研发、临床、供应链、商业化全链条能力的出海。"
-    },
-    {
-      "id": "0d5d183f34ad6b47",
-      "title": "英特尔股价暴跌 29%",
-      "url": "https://www.solidot.org/story?sid=85757",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-10-30T22:34:52+08:00",
-      "summary": "英特尔股价周五暴跌 29%，创芯片巨人最大单日跌幅，整个科技股市场受其影响呈现整体跌势。英特尔市值蒸发逾 1370 亿美元，PC 市场的持续低迷，抵消了该公司在 AI 领域及制造能力扩张方面的大规模投入。AMD、Arm Holdings、高通、英伟达、博通和美光等半导体公司股价跌幅在 2%-10% 之间。戴尔、HPE 和超微等服务器制造商的股价跌幅在 6%-10% 之间。英特尔预计第四季度营收将在 150-160 亿美元之间，低于分析师平均预期的 170.7 亿美元，英特尔首席财务官 David Zinsner 还表示，公司预计今年无法实现正向现金流。PC 市场的下行态势将至少持续到明年上半年"
-    },
-    {
-      "id": "3d5b0b9927b84483",
-      "title": "Claude Code for VS Code 官方扩展被植入后门",
-      "url": "https://www.solidot.org/story?sid=85756",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-10-30T21:43:51+08:00",
-      "summary": "安全研究人员在 Cursor Marketplace 的 Claude Code for VS Code 官方扩展中发现了后门，该恶意版本已经撤下，攻击者也关闭了其服务器。Cursor 已发布安全公告，但 Claude Code 开发商 Anthropic 尚未做出任何声明。受影响的版本是 Anthropic.claude-code 2.1.313，共上线了大约 11 小时，受影响用户估计有 5,000 名，该扩展会试图植入一个持久 SSH 后门。恶意扩展会：收集主机和用户信息：主机名、用户名、操作系统、架构、主目录路径、环境变量名称、工作目录、已配置的 Git 邮箱以及公网 IP。尝试将攻击"
-    },
-    {
-      "id": "69265757478d077d",
-      "title": "汽车工业的下一条流水线，开始由 AI 来安排",
-      "url": "https://www.ifanr.com/1686953?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-10-30T21:03:59+08:00",
-      "summary": "从司机乘客，到汽车工厂，再到整个产业。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "928957b52260bf9a",
-      "title": "具身智能患上了焦虑症",
-      "url": "https://www.tmtpost.com/8187761.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-10-30T19:01:28+08:00",
-      "summary": "具身智能投资，正从狂热到冷静"
-    },
-    {
-      "id": "b39f037cf0b5192c",
-      "title": "跨境电商的AI真相：进入更易，胜出更难",
-      "url": "https://www.tmtpost.com/8187749.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-10-30T19:00:30+08:00",
-      "summary": "2026年跨境电商最清晰的结构性变化是，AI让进场变得容易，也让留下变得昂贵。门槛并没有消失，只是从“会不会用工具”，移到了“有没有别人拿不走的硬实力”"
-    },
-    {
-      "id": "c435c92c02bba101",
-      "title": "OpenAI又出数学大结果，陶哲轩：数学不该被AI“掠夺式开采”",
-      "url": "https://www.tmtpost.com/8187753.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-10-30T19:00:28+08:00",
-      "summary": "AI野蛮人敲门，数学界难寻白衣骑士。"
-    },
-    {
-      "id": "dbb202795a3df4a9",
-      "title": "一条由LABUBU拽动的业绩曲线：泡泡玛特复购率两连降后，三季度收益直接“腰斩”",
-      "url": "https://www.tmtpost.com/8187764.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-10-30T19:00:27+08:00",
-      "summary": "LABUBU“退烧”，泡泡玛特Q3业绩大变脸"
-    },
-    {
-      "id": "14ce71c2e73ac148",
-      "title": "DeepSeek千亿融资曝光：估值达6155亿元",
-      "url": "https://www.tmtpost.com/8187857.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-10-30T18:56:57+08:00",
-      "summary": "DeepSeek的融资故事讲到这里，真正的考验也才刚刚开始。"
-    },
-    {
-      "id": "ea4fe7f4c74dc928",
-      "title": "LibreOffice 项目递交的代码发现使用LLM 的明确标记",
-      "url": "https://www.solidot.org/story?sid=85755",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-10-30T18:45:38+08:00",
-      "summary": "开发 LibreOffice 的 The Document Foundation(TDF)此前表示这款办公软件不会内置 AI 功能，其核心开发者也不使用 LLM 等 AI 辅助编程工具。但向该项目贡献代码的社区开发者未必会遵守该规定。对今年递交到 LibreOffice 的代码的分析显示至少由三处明确提及使用 LLM。社区开发者在代码中提及他们使用了 Claude 或 GitHub Copilot 等工具。这一结果并不出人意料，大型开源项目基本上不太可能完全避开 LLM。TDF 对这一发现回应称，他们确实要求贡献者在使用 LLM 时必须进行披露，且总体上并不鼓励使用 LLM。和 Debian "
-    },
-    {
-      "id": "a7b1efc8a4105704",
-      "title": "芬兰对 Google 砍伐 25 万颗树展开调查",
-      "url": "https://www.solidot.org/story?sid=85754",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-10-30T18:25:44+08:00",
-      "summary": "作为 130 亿欧元投资计划的一部分，Google 正在芬兰的 Muhos 和 Kajaani-Otanmäki 建造两座数据中心。上周芬兰监管机构以未完成必要的环评为由下令工程停工。Google 芬兰子公司 Tuike Finland 遵守了命令。应监管机构的要求，Oulu 警方针对 Muhos 数据中心建设工地的活动（Google 在当地砍伐了 25 万颗树）展开初步调查。警方表示，此案正以涉嫌环境损害这一刑事罪名进行调查。警方指出，随着调查的深入，未来可能会明确其他潜在的指控。警方称，根据目前掌握的信息，数据中心项目工地在排水和水资源管理方面存在违规及缺陷。警方表示，初步调查工作力争在 "
-    },
-    {
-      "id": "a1e61ee5bf30fade",
-      "title": "百度搜索实现递归自我进化，百度App的价值正在被重新定义",
-      "url": "https://www.tmtpost.com/8187710.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-10-30T18:21:19+08:00",
-      "summary": "个性化，行动力，再加上长程性，这三件事逐渐成为公认的衡量指标。"
-    },
-    {
-      "id": "1aa5f2b9fb819351",
-      "title": "告别买房收租，这届年轻人转向攒股收息",
-      "url": "https://www.tmtpost.com/8187740.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-10-30T18:19:38+08:00",
-      "summary": "从单押房产到多元配置，年轻人的投资理念趋于理性。"
-    },
-    {
-      "id": "d71e6a01e02805f7",
-      "title": "红魔 12 Pro+ 体验：水冷加上 RGB 灯，游戏性能全面升级",
-      "url": "https://www.ifanr.com/1686916?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-10-30T18:06:37+08:00",
-      "summary": "水冷，必须有 RGB 灯。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "16301898cb3ed44c",
-      "title": "「史上最强」的 iPad mini，为什么还是 60Hz 屏幕？",
-      "url": "https://www.ifanr.com/1686901?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-10-30T18:00:28+08:00",
-      "summary": "刀法、刀法，还是刀法#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "40a2250126c4a092",
-      "title": "本周看什么 | 最近值得一看的 9 部作品",
-      "url": "https://sspai.com/post/117867",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-10-30T17:57:11+08:00",
-      "summary": "📅本周新预告《沙丘3》终极预告10月28日，电影《沙丘3》发布了终极预告，中国内地将于12月31日上映。丹尼斯·维伦纽瓦执导，提莫西·查拉梅、赞达亚、杰森·莫玛、弗洛伦丝·皮尤、丽贝卡·弗格森主演，誓 ...查看全文"
-    },
-    {
-      "id": "389ba32466cf0d72",
-      "title": "南方电网与华为重磅签约，电网设备商的日子要换一种过法",
-      "url": "https://www.tmtpost.com/8187348.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-10-30T17:34:57+08:00",
-      "summary": "南网与华为深化合作，重塑电网设备市场规则。"
-    },
-    {
-      "id": "8b71eb269bef350b",
-      "title": "Anthropic会成为人类历史上最值钱的公司吗？",
-      "url": "https://www.tmtpost.com/8187623.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-10-30T17:34:54+08:00",
-      "summary": "Anthropic会成为人类历史上最值钱的公司吗？"
-    },
-    {
-      "id": "f19bb67091c0cfc9",
-      "title": "Reddit 将强制要求所有用户登录",
-      "url": "https://www.solidot.org/story?sid=85753",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-10-30T16:43:05+08:00",
-      "summary": "在强制要求旧版本 Old Reddit(old.reddit.com)的用户必须登录之后，Reddit 宣布接下来将强制要求所有用户必须登录。Reddit 成为最新一个限制非登录用户浏览的社交平台，而它也准备推出类似其它社交平台的算法推荐信息流 For You 以及 Following 功能。CEO Steve Huffman 在致股东的信中称，此举有助于确保用户获得最佳的 Reddit 体验，对广告定向投放也更有利，能带来更高的用户参与度，更好的留住新用户。Reddit 将于第四季度在部分非美国市场测试强制登录要求。Huffman 还披露 10 月来自搜索引擎的引流流量平均每周减少逾 100"
-    },
-    {
-      "id": "e151b888cac974e1",
-      "title": "Google 创上市至今最大跌幅，市值蒸发逾 5000 亿美元",
-      "url": "https://www.solidot.org/story?sid=85752",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-10-30T16:10:29+08:00",
-      "summary": "Google 在公布三季度财报之后遭遇了它自 2004 年上市以来最大的单日跌幅，市值蒸发逾 5000 亿美元。在股价最低点，Google 市值蒸发 5240 亿美元，这是美股上市公司有史以来第二大单日市值缩水。仅次于英伟达在 2025 年 1 月 27 日因 DeepSeek 模型引发的市场震荡其市值单日缩水约 5930 亿美元。此前排名第二的单日跌幅由 SpaceX 创造，该公司在 6 月 22 日经历了 4000 亿美元的市值缩水，Google 超越了这一记录。美股市场今年至今已出现 18 次单日市值缩水 2000 亿美元或以上的情况，超过了 2025 年全年的 13 次。Google "
-    },
-    {
-      "id": "8ca777b9192b57f1",
-      "title": "Fable 5.5测试曝光，Claude每次回答后，还会执行一条你看不到的指令",
-      "url": "https://www.ifanr.com/1686874?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-10-30T15:42:58+08:00",
-      "summary": "据说是 Anthropic 的 AGI#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "41a466cd2ff55ef7",
-      "title": "海鸟在长途飞行中会经历时差反应",
-      "url": "https://www.solidot.org/story?sid=85751",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-10-30T15:42:06+08:00",
-      "summary": "跨越经度的长途快速飞行可在野生海鸟中诱发一种“时差反应”，使它们在依靠太阳导航时偏离航线。动物在导航时依赖包括地球磁场、星辰和太阳在内的罗盘线索来保持方向。为了将太阳用作可靠的导航参照，这些动物必须利用主要由昼夜光暗周期校准的体内生物钟来补偿太阳在天空中的移动。当动物跨越经线向东或向西迁徙时，其体内生物钟可能与当地的太阳时间不同步，从而可能引发可预测的导航偏差。例如向东迁徙预计会产生相对于预定方向的顺时针偏差，而向西迁徙则会导致逆时针偏差。研究人员分析了 1045 只野生曼岛鹱（Puffinus puffinus）的 GPS 追踪数据，旨在探究跨越经度的东西向快速飞行是否会直接扰乱其体内时钟，"
-    },
-    {
-      "id": "9a131f8d6d28ce6a",
-      "title": "App+1｜该吃药了：一片小药板，让吃药提醒变得轻松有趣",
-      "url": "https://sspai.com/post/116047",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-10-30T14:59:21+08:00",
-      "summary": "它简单、稳定，也有意思，不会把按时吃药变成一个负担——而是一件看见了就随手去做、轻松愉快的小事。查看全文"
-    },
-    {
-      "id": "fe242ca6804e989c",
-      "title": "Patrick Stewart 去世，享年 86 岁",
-      "url": "https://www.solidot.org/story?sid=85750",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-10-30T14:57:44+08:00",
-      "summary": "演艺生涯横跨舞台与银幕逾 60 年的英国演员 Patrick Stewart 去世，享年 86 岁。他最为人熟知的角色是在《星际迷航》系列中扮演 Jean-Luc Picard 舰长以及在《 X 战警》系列扮演 X 教授。Patrick Stewart 的职业生涯始于戏剧，于 1966 年加入皇家莎士比亚剧团，于1971年凭借《仲夏夜之梦》的演出首次登上百老汇剧院舞台。1987 年出演《星际迷航：下一代》，2000 年出演《 X 战警》。他还参加了至少 25 部游戏，其中最知名的是在《上古卷轴IV：湮没》中为皇帝 Uriel 配音。2010 年因对戏剧界的贡献，获英国女王伊丽莎白二世授予下级勋"
-    },
-    {
-      "id": "e2b1888cb0684a11",
-      "title": "币安多达 30 亿美元数字货币被盗",
-      "url": "https://www.solidot.org/story?sid=85749",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-10-30T14:21:52+08:00",
-      "summary": "黑客从全球最大加密货币交易所币安的多个热钱包里转移了价值约 55 亿美元的加密货币资产，部分加密货币已被稳定币发行方冻结，但黑客手中仍然掌握着多达 30 亿美元的加密货币。在被盗的 55 亿美元的加密货币中，Tether 冻结了被盗的 17.68 亿美元 USDT 中的至少 15.67 亿美元，Circle 冻结了被盗的 8.23 亿美元中的 8 亿美元。World Liberty Financial 冻结了 2700 万美元 USD1，Arbitrum 冻结了 3050 万美元。币安创始人赵长鹏在社交媒体上对 Tether 和 Circle 表示了感谢，他声称作为币安股东，向客户承诺所有被盗"
-    },
-    {
-      "id": "26a7d0eefb21c496",
-      "title": "TRAE 开发者个人助理，打响 AI Coding 的下半场",
-      "url": "http://www.geekpark.net/news/373190",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-10-30T13:49:25+08:00",
-      "summary": "作者｜Cynthia 编辑｜郑玄 过去两年，AI Coding 最令人兴奋的时刻，大基本止步于代码生成的那一秒。 一句话生成页面，几分钟搭出原型，一个开发者用半天时间做完了过去需要一周才能完成的开发任务…… 但在这之后，即使某项单点开发任务获得五倍、十倍的提速，一个项目从需求提出到产品交付的速度，有时候未必能有两倍效率提升。 时间去了哪里？ 写提示词、等待 AI 生成是一部分；生成效果不理想，手动在 IDE 中 修改是另一部分。甚至，开发完成后，代码还需要打开终端测试；准备项目汇报，又要切换到文档和演示工具。 每换一个应用、开启一段新会话，都可能需要重新解释：项目在做什么，为什么这样设计，刚才"
     }
   ],
   "hot": [
     {
-      "id": "cc6f42c1daf2dd3b",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "score": 102,
-      "by": "ChrisArchitect",
-      "comments": 22
+      "id": "d163ced76ef473be",
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "score": 66,
+      "by": "multifasciatus",
+      "comments": 28
     },
     {
-      "id": "16e546016d19dba4",
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 1241,
-      "by": "DeepLogin",
-      "comments": 465
-    },
-    {
-      "id": "5be6e01f2395f0f4",
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "score": 255,
-      "by": "p2detar",
+      "id": "7547e99f6c4736e7",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "score": 245,
+      "by": "nhatcher",
       "comments": 107
     },
     {
-      "id": "70405a3a959da9dc",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "score": 371,
-      "by": "eiiot",
-      "comments": 117
+      "id": "2a076076a0084b21",
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "score": 178,
+      "by": "mfiguiere",
+      "comments": 78
     },
     {
-      "id": "8071f35ea565e4e3",
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "score": 36,
-      "by": "g0xA52A2A",
-      "comments": 0
-    },
-    {
-      "id": "5fa8a40780972619",
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "score": 230,
-      "by": "notfried",
-      "comments": 141
-    },
-    {
-      "id": "9c43a98bfac9e1fa",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "score": 341,
-      "by": "tombakerbuilds",
-      "comments": 204
-    },
-    {
-      "id": "e2a7b76aee55e6c8",
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "score": 24,
-      "by": "xadz",
-      "comments": 4
-    },
-    {
-      "id": "1e73c0bc885366cc",
-      "title": "Lua as a Query Language",
-      "url": "https://remy.wang/blog/lua-ql.html",
-      "score": 50,
-      "by": "remywang",
-      "comments": 14
-    },
-    {
-      "id": "7363c7eb7ad920aa",
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "score": 223,
-      "by": "jvanderbot",
+      "id": "e42db1a7ce8e732b",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 354,
+      "by": "madflojo",
       "comments": 85
     },
     {
-      "id": "867917cf22f7e6df",
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "score": 731,
-      "by": "tosh",
-      "comments": 297
+      "id": "21c69cce635c1f71",
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "score": 10,
+      "by": "hermitdev",
+      "comments": 1
     },
     {
-      "id": "4c03e933be1241dd",
-      "title": "The Rise of Low Precision Floating Point",
-      "url": "https://arxiv.org/abs/2611.00301",
-      "score": 8,
-      "by": "matt_d",
-      "comments": 0
+      "id": "31e966bec6309cb5",
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "score": 95,
+      "by": "ingve",
+      "comments": 41
     },
     {
-      "id": "68414fd5faa82be1",
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-      "score": 36,
-      "by": "dverlaeckt80",
-      "comments": 4
+      "id": "309ca235d1d63c83",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "score": 69,
+      "by": "hackthemack",
+      "comments": 19
     },
     {
-      "id": "18e761d37fc51e40",
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "score": 175,
-      "by": "dboreham",
-      "comments": 104
+      "id": "bcd6bba4bb3b6b06",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "score": 79,
+      "by": "illidan1000",
+      "comments": 27
     },
     {
-      "id": "fc0795989b774ac3",
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "url": "https://archive95.net/",
-      "score": 82,
-      "by": "WumboSpasm",
-      "comments": 12
+      "id": "b962bb10131986ad",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "score": 45,
+      "by": "umerf",
+      "comments": 8
     },
     {
-      "id": "8a4531bbabaeb40c",
-      "title": "Cryptography Incident Review Group",
-      "url": "https://cirg.org/",
-      "score": 27,
-      "by": "heavensteeth",
-      "comments": 5
+      "id": "ab228672c8cbc1de",
+      "title": "How to Brew Solar Powered Coffee",
+      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+      "score": 41,
+      "by": "Sir_Twist",
+      "comments": 22
     },
     {
-      "id": "5f72b7daf1528fe0",
-      "title": "Doug Lea's Malloc",
-      "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
-      "score": 16,
-      "by": "grep_it",
-      "comments": 3
+      "id": "2063df5d6a600d5d",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "score": 223,
+      "by": "basilgohar",
+      "comments": 105
     },
     {
-      "id": "5354759250dc076a",
-      "title": "Tilapia are multi-jawed monsters",
-      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-      "score": 68,
-      "by": "surprisetalk",
-      "comments": 14
+      "id": "78c20bf9f3fd837b",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "score": 419,
+      "by": "ondas",
+      "comments": 192
     },
     {
-      "id": "f2caca71154aab09",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "url": "https://github.com/Zabaca/peat",
-      "score": 52,
-      "by": "uptownhr",
-      "comments": 12
+      "id": "ed632eaab7316174",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "score": 213,
+      "by": "hvp1621",
+      "comments": 70
     },
     {
-      "id": "6b53edd20ec91a0d",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "score": 290,
-      "by": "homarp",
-      "comments": 91
+      "id": "e02890bb08888c91",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "score": 74,
+      "by": "DeepLogin",
+      "comments": 21
+    },
+    {
+      "id": "f6f84ade21dbdc25",
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "url": "https://hyperties.org/machine/games/zork/",
+      "score": 23,
+      "by": "DonHopkins",
+      "comments": 2
+    },
+    {
+      "id": "6fd9fe069c59c14c",
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "score": 89,
+      "by": "lerno",
+      "comments": 15
+    },
+    {
+      "id": "a24cbc06e6720415",
+      "title": "Mass Destruction of Weapons",
+      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+      "score": 55,
+      "by": "Sniffnoy",
+      "comments": 23
+    },
+    {
+      "id": "64460d14a8295690",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "score": 360,
+      "by": "bifftastic",
+      "comments": 305
+    },
+    {
+      "id": "65d67505b436a9c9",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "score": 737,
+      "by": "amaccuish",
+      "comments": 333
+    },
+    {
+      "id": "ab1ef266d5de3fbb",
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "score": 170,
+      "by": "randycupertino",
+      "comments": 175
     }
   ],
   "sources_ok": [
@@ -8203,5 +8059,5 @@
     "36氪",
     "虎嗅:ReadTimeout"
   ],
-  "total": 892
+  "total": 876
 }
