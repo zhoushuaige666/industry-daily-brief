@@ -1,6 +1,150 @@
 {
-  "generated_at": "2026-12-04T20:31:11.618474+08:00",
+  "generated_at": "2026-12-05T13:40:47.347238+08:00",
   "items": [
+    {
+      "id": "7128db96801b6725",
+      "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "url": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-05T12:00:48+08:00",
+      "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "ac4c78d47cb8ec56",
+      "title": "时代悲歌？月活连涨三个季度，QQ为何还是活成了“贴吧”",
+      "url": "https://www.tmtpost.com/8229497.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-05T11:55:24+08:00",
+      "summary": "QQ早已告别全民社交"
+    },
+    {
+      "id": "09babd6e33bacc0c",
+      "title": "无人再爱比特币",
+      "url": "https://www.tmtpost.com/8229982.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-05T11:08:29+08:00",
+      "summary": "比特币跌到两年来最低，谷歌搜索热度只有2月高峰时的四分之一"
+    },
+    {
+      "id": "42604d70f669778d",
+      "title": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
+      "url": "https://www.tmtpost.com/8229365.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-05T11:06:48+08:00",
+      "summary": "大语言模型只是起点，空间智能才是通往物理世界的钥匙"
+    },
+    {
+      "id": "daafa33ed0ad6b92",
+      "title": "用了 AI 之后，我变得不幸福了",
+      "url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-05T10:03:35+08:00",
+      "summary": "年轻人的 AI 困境#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "247f0d3bb736e155",
+      "title": "Edge AI Daily 早报（12月5日）",
+      "url": "https://www.tmtpost.com/8229909.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-05T09:07:41+08:00",
+      "summary": "谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。OpenAI年化营收约500亿美元、持平且低于内部目标，AI板块周期性重估；英伟达出口合规受参议院审查。"
+    },
+    {
+      "id": "6c08cd9a6a851a36",
+      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "url": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-05T08:28:37+08:00",
+      "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众确认大众 CC 停产#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "fdd620702d178de1",
+      "title": "传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道",
+      "url": "http://www.geekpark.net/news/374930",
+      "source": "极客公园",
+      "category": "AI",
+      "published": "2026-12-05T08:10:10+08:00",
+      "summary": "特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备，具体时间可能延长；车主可通过特斯拉 App 查询自己的车辆是否适用。 据报道，套件售价维持 6.4 万元。该功能可在驾驶员监管下辅助完成变道、通过路口、进出匝道等任务。特斯拉强调，使用时驾驶员仍须负责行车安全，车辆不会因此实现自动驾驶。（来源：每日经济新闻） 抖音开放平台上线 CLI 能力，个人账"
+    },
+    {
+      "id": "12a1811f1628afe1",
+      "title": "Bernie Sanders 呼吁对亿万富翁征税",
+      "url": "https://www.solidot.org/story?sid=86083",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-05T01:06:06+08:00",
+      "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的财富总和。法国 53 位亿万富翁所拥有的财富总和超过了全国半数人口的财富总和。非洲四位亿万富翁所拥有的财富超过了整个非洲"
+    },
+    {
+      "id": "835367e7e6d36445",
+      "title": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+      "url": "https://www.solidot.org/story?sid=86082",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-04T23:55:49+08:00",
+      "summary": "密苏里州的一名 35 岁左右的男子吃了一顿牛排芝士三明治晚餐，他身体健康，但过了 6 小时他就因为剧痛惊醒，之后就去世了。医学专家没能确定其具体死因，但所有证据显示他死于 AGS 过敏反应导致的致命休克。当地的一种硬蜱孤星蜱（lone star tick）在叮咬人之后会诱发名为 alpha-gal syndrome（AGS）的过敏反应。被孤星蜱叮咬后人体会产生针对 alpha-gal 的抗体——此类抗体属于 immunoglobulin E 或 IgE。在孤星蜱常见的地区，体内携带针对 alpha-gal 的特异性 IgE 抗体的人群比例可能高达 30%。对大多数人而言，携带 IgE 抗体不会"
+    },
+    {
+      "id": "0bbb1162fb929cff",
+      "title": "全球暖化增加闪电的频率",
+      "url": "https://www.solidot.org/story?sid=86081",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-04T23:17:22+08:00",
+      "summary": "根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研究人员借助机器学习技术，利用历史天气数据，预测了随着气候变暖，落地闪电的频率将会如何变化。数据显示，20 世纪落地闪电的发生频率增加了 11%；到本世纪末，这一增幅最高达到 140%，即全球每升温 1 摄氏度，闪电频率增加 30%。热带地区预计将会出现总量上的最大增幅；而高纬度地区——目前闪电较为罕见——则会出现比例上最大的增幅，其中阿拉斯加地区的闪电频率预计会增加 500%。"
+    },
+    {
+      "id": "03c0210af6fd5f05",
+      "title": "英国 AI 大臣建议英国人开设两个银行账号",
+      "url": "https://www.solidot.org/story?sid=86080",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-04T22:17:16+08:00",
+      "summary": "英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。Narayan 称他自己就有两个银行账号去增强应对风险的能力，建议其他人也这么做。问题是如果两个银行使用相同的 IT 系统，那么一家银行发生问题，显然另一家银行也会出现相同问题。如果一个人持有的两个账号所属银行有关联关系，他们应对风险的能力并未因此增强。居民应尽量选择不同的银行卡支付网络，如果一个账号属于 Visa 卡，那么另一个账号不妨考虑选择万事达卡。"
+    },
+    {
+      "id": "0db99a4bfaad5016",
+      "title": "字节何以多女将",
+      "url": "https://www.tmtpost.com/8227972.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-04T21:24:11+08:00",
+      "summary": "一家企业能够成就一两个杰出人物，或许有时代和机遇的因素；能够持续产生一批突破年龄、性别和资历限制的管理者，则体现了某种组织能力。"
+    },
+    {
+      "id": "b9ccd161e6871258",
+      "title": "孙洁掌舵十年，携程不要诸侯了",
+      "url": "https://www.tmtpost.com/8228276.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-04T20:31:29+08:00",
+      "summary": "给梁建章搭的增长机器换零件。"
+    },
+    {
+      "id": "8ed45aba4d22db07",
+      "title": "特斯拉FSD在华开推，6.4万元的生意还好做吗？",
+      "url": "https://www.tmtpost.com/8229695.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-04T20:28:35+08:00",
+      "summary": "传闻已久的特斯拉FSD入华，随着新版辅助驾驶开启推送，终于迎来实质性进展。"
+    },
+    {
+      "id": "a2ca37934ee774bf",
+      "title": "剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线",
+      "url": "https://www.tmtpost.com/8229664.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-04T20:27:21+08:00",
+      "summary": "2026年前8个月营收不足5000万的苏州鼎芯，2027年的营收目标是12亿。"
+    },
     {
       "id": "1a3e4f8a178f9f7c",
       "title": "雪榕生物4500万跨界增资、标的成立刚“满月”，董事会3:2投票撕开内部分歧",
@@ -7965,321 +8109,168 @@
       "category": "科技",
       "published": "2026-11-05T14:05:56+08:00",
       "summary": "一款新型牙刷可通过刷毛移动产生电能，进而可对抗产生牙菌斑的病原体。在为期 3 个月、涉及 115 名志愿者的试验中，牙刷在减少口腔中导致龋齿和牙周炎的细菌方面的效果优于常规的机械刷牙法。牙刷是人类对抗牙菌斑的最强战士，它每晚都能物理性地清除牙齿上的细菌生物膜。然而细菌总会卷土重来，因此每天早晨都会重新开始这场战斗。北京大学口腔医学院的研究人员研发出一种牙刷，其压电单丝刷毛在刷牙过程中弯曲时会产生电荷。这一过程会产生活性氧，进而能破坏牙齿上的生物膜。在实验室中，该装置能有效杀灭口腔病原体，如牙龈卟啉单胞菌（Porphyromonas gingivalis，可引发牙周炎）。研究人员还在真实口腔环境"
-    },
-    {
-      "id": "088b7c5067a13377",
-      "title": "Apple 官网排版细节鉴赏",
-      "url": "https://sspai.com/post/115399",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-05T10:57:22+08:00",
-      "summary": "Apple 独一无二的品牌价值，正是从这些细节中凝聚的。查看全文"
-    },
-    {
-      "id": "0e81ab36cc09321c",
-      "title": "Apple 智能国行上线，苹果大涨超 6% 重返美股市值第一；英伟达显卡订单排长队，中国客户预计只能拿到 1%；字节限制员工使用个人 AI｜极客早知道",
-      "url": "http://www.geekpark.net/news/373494",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-05T08:45:25+08:00",
-      "summary": "Apple 智能国行上线，苹果大涨超 6% 重返美股市值第一 11 月 4 日，Apple 智能伴随 iOS 27.3 的 Developer Beta 向中国大陆用户开放测试，并计划于 12 月随 iOS 27.3 正式版推出。与此同时，苹果也确认与阿里巴巴达成合作，将千问接入 Siri、写作工具及视觉智能，让中国用户能够通过系统直接调用国内大模型的能力。 不过，这一次上线的并不是完整版 Apple 智能。首批功能主要包括实时翻译、写作工具、视觉智能、照片消除、智绘表情、通知摘要等，而苹果此前展示的新一代 Siri AI，以及 WWDC26 公布的部分下一代 AI 能力，仍然不在此次更新范围"
-    },
-    {
-      "id": "2e2ee958cc998617",
-      "title": "派早报：腾讯发布混元 Hy4 正式版，Google 调整 K-12 教育 AI 政策等",
-      "url": "https://sspai.com/post/118498",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-05T08:16:27+08:00",
-      "summary": "少数派的近期动态全新设计复古设备鼠标垫上架，会员可使用点数兑换。前往选购iPhone少数派共创配件上新，自由选择保护、充电、线缆和支架组合。欢迎选购你可能错过的文章国行Apple智能上手：这些功能已经 ...查看全文"
-    },
-    {
-      "id": "8d787e467c3c07cb",
-      "title": "早报｜苹果收紧员工Token预算/手机越卖越贵，全球手机出货量降19%/雷军：小米机器人在工厂「实习」8小时",
-      "url": "https://www.ifanr.com/1687750?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-05T08:15:59+08:00",
-      "summary": "· 彭博调查：69% 中国受访者至少等到明年才换手机 · ChatGPT 新增 GIF 生成，可调播放速度、逐帧修改 · 近七成汽车经销商试用 AI，部分已设智能体专员#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "6b01f00fb400a31f",
-      "title": "【钛晨报】五部门最新部署：“一行一策”开展节能改造，加强原材料回收利用；字节限制外部AI工具访问内部资料？知情人士回应；倍轻松实控人被罚没1184万元、禁入证券市场5年",
-      "url": "https://www.tmtpost.com/8194022.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-05T07:20:00+08:00",
-      "summary": "央行今日开展3000亿元买断式逆回购操作；华为、阿里等20家单位共建智能体互联基础设施，加速智能体赋能千行百业；比亚迪辟谣“天神之眼智驾方案更换及停产”；董宇辉官宣新品牌；德明利拟每10股派现6元，控股股东承诺延长一年不减持；三环集团拟5亿元至10亿元回购公司股份。"
-    },
-    {
-      "id": "e561ff28a63c0ef0",
-      "title": "实测 iPhone 国行 AI：有亮点有槽点，还有一个惊喜点",
-      "url": "https://www.ifanr.com/1687733?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-05T01:30:04+08:00",
-      "summary": "这次你一定要用上 Apple 智能！#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "4bedb86727474d2b",
-      "title": "AMD 营收预计将首次超过英特尔",
-      "url": "https://www.solidot.org/story?sid=85799",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-05T01:20:06+08:00",
-      "summary": "AMD 周二公布了 2026 财年第三季度财报，营收同比增长 45% 达到 134 亿美元。其中数据中心业务贡献了 85 亿美元营收同比增长 97%。客户端与游戏业务部门的营收下滑了 8% 降至 37 亿美元。作为 AMD 在 x86 市场的主要竞争对手，英特尔下一季度营收预计为 150-160 亿美元，其增长几乎停滞。相比下 AMD 预计下一季度营收将达到约 170 亿美元。如果达到这一目标，这将标志着 AMD 营收首次超过英特尔。"
-    },
-    {
-      "id": "a05b39b1fb773824",
-      "title": "韩国游戏 PC 启动器被植入恶意代码",
-      "url": "https://www.solidot.org/story?sid=85798",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-05T01:05:10+08:00",
-      "summary": "韩国游戏《胜利女神：新的希望（NIKKE）》的 PC 启动器被植入恶意代码。恶意代码是通过纂改 Level Infinite CDN 分发的四个官方 JavaScript 文件实现的，篡改发生于 2026 年 9 月 27 日前后，攻击则始于 2026 年 10 月 23 日到 11 月 3 日，在此期间打开 PC 启动器的用户可能会被植入木马。恶意程序会窃取浏览器保存的密码、Windows 凭据管理器信息、SSH 密钥以及云服务或 AI 服务的访问令牌，还能窃取 28 种基于浏览器的加密货币钱包数据、执行任意命令、读取文件以及屏幕截图。攻击期间打开过启动器的玩家可以打开游戏文件夹，搜寻 de"
-    },
-    {
-      "id": "9b1b52119bf7e5e0",
-      "title": "法国银行被盗走 1.18 亿欧元",
-      "url": "https://www.solidot.org/story?sid=85797",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-05T00:02:44+08:00",
-      "summary": "法国国民互助信贷银行（Crédit Mutuel Arkéa）被黑客通过欺诈性交易盗走 1.18 亿欧元。被盗走的钱随后被转移到多个加密货币账号。该银行证实遭到网络攻击，但尚未证实 1.18 亿欧元的数字，只是表示攻击已得到控制，客户不会遭受任何经济损失。国民互助信贷银行暂停了其应用的部分转账功能。"
-    },
-    {
-      "id": "1ec29325248aa389",
-      "title": "Firefox 测试迷你窗口功能",
-      "url": "https://www.solidot.org/story?sid=85796",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-04T23:54:37+08:00",
-      "summary": "Mozilla 正在新版 Firefox Nightly 中测试迷你窗口（Mini Window）功能。该功能类似视频画中画功能，将一个标签页作为独立窗口一直显示在当前标签页之上，这个窗口隐去了地址栏、各类控件、滚动条等常见标签页元素，但如果用户将鼠标悬停在迷你窗口内，各种标签页元素将会显示。迷你窗口方便用户在当前标签页上工作的同时参考迷你窗口的内容，免于在两个标签页之间反复切换。用户可以在专注于当前标签页的同时查看迷你窗口。"
-    },
-    {
-      "id": "e264267c9d05d3e1",
-      "title": "一文看懂 2026 中国车市：卷死合资不是胜利，「金九银十」已然消失",
-      "url": "https://www.ifanr.com/1687720?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-04T23:12:46+08:00",
-      "summary": "车市的天花板，可能比我们想的更低。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "ba93455fb4ab39bd",
-      "title": "单项致胜：五星偏股混合型基金产品深度参考（2026年三季度）",
-      "url": "https://www.tmtpost.com/8194019.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-04T21:27:45+08:00",
-      "summary": "我们聚焦2026年第三季度获评五星偏股混合型基金中单项能力优秀的产品，具体标准为“单项能力五星且综合评级五星”的双五星产品，通过梳理其评价标准、季度表现变化和具体产品评级，为投资者提供该类优质产品的核心参考。"
-    },
-    {
-      "id": "8c8fd4c3343cc290",
-      "title": "基金市场概况与资产配置观点 （10.26—11.01）",
-      "url": "https://www.tmtpost.com/8194003.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-04T21:25:00+08:00",
-      "summary": "腾讯济安指数上周下跌1.58%。"
-    },
-    {
-      "id": "4d22b806009feb37",
-      "title": "上市公司TOP5济安评估（10月26日至11月1日）",
-      "url": "https://www.tmtpost.com/8193992.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-04T21:21:33+08:00",
-      "summary": "本周机构调研热度飙升，受上市公司三季报披露进入高峰驱动，调研活动仍保持活跃，公募机构的活跃度在短期内出现了爆发式增长。调研数据不仅反映了资金关注方向，也折射出当前行业景气度的变化趋势。谁是本周最受机构青睐的公司？"
-    },
-    {
-      "id": "4ab25f1f82512c53",
-      "title": "同样是破净，为什么有的可能是错杀，有的却是价值陷阱？",
-      "url": "https://www.tmtpost.com/8193964.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-04T20:59:03+08:00",
-      "summary": "判断一个行业是否值得关注，不能只看PB有多低，还要追问两个问题：公司的“家底”是在变厚还是变薄？市场给出的价格，是在认可基本面，还是在提前反映风险？"
-    },
-    {
-      "id": "f033ff19e224c897",
-      "title": "价值判断：跌停板的投资机会和风险提示（11月3日）｜上市公司观察",
-      "url": "https://www.tmtpost.com/8193958.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-04T20:57:36+08:00",
-      "summary": "本期两只标的分两类：聚石化学是首次跌停的高位修正，奥精医疗因财务立案连续跌停，收盘已低于济安定价七成一。"
-    },
-    {
-      "id": "025cd0e97c8d1860",
-      "title": "价值判断：涨停板的投资机会和风险提示（11月3日）｜上市公司观察",
-      "url": "https://www.tmtpost.com/8193950.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-04T20:51:36+08:00",
-      "summary": "本期三只标的分为两头：三只首板涨停、收盘仍低于济安定价三成八至四成九，来自光伏发电、焊材与热缩膜；三只连续涨停、收盘已高于济安定价七成四至一倍，分别是白酒的皇台酒业、铝塑膜的紫竹高科与复牌重组的高争民爆。"
     }
   ],
   "hot": [
     {
-      "id": "ea17c0cdf583a2f9",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "score": 145,
-      "by": "hannob",
-      "comments": 29
+      "id": "0a180f620f804644",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "score": 388,
+      "by": "maplet",
+      "comments": 160
     },
     {
-      "id": "053a157d337bd72e",
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "score": 81,
-      "by": "ingve",
+      "id": "f872832719ce0ad1",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "score": 135,
+      "by": "xhevahir",
+      "comments": 77
+    },
+    {
+      "id": "7833d18b1ea16d43",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "score": 834,
+      "by": "cbeuw",
+      "comments": 583
+    },
+    {
+      "id": "6ec980395bd6eeca",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "score": 40,
+      "by": "lukaspetersson",
       "comments": 26
     },
     {
-      "id": "d4fd1d07502633d8",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "score": 304,
-      "by": "arwt",
-      "comments": 170
+      "id": "cf65d23a3d262568",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "score": 11,
+      "by": "tukHelix",
+      "comments": 1
     },
     {
-      "id": "c5c22b55b9965896",
-      "title": "Avoiding embarrassment is getting expensive",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "score": 143,
-      "by": "tornikeo",
-      "comments": 85
+      "id": "c83b4d2691580415",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "url": "https://tinybrowser.ericc.ch/",
+      "score": 71,
+      "by": "auraham",
+      "comments": 38
     },
     {
-      "id": "8700a5f0bf3acd32",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "score": 655,
-      "by": "James_Stryker_D",
-      "comments": 322
+      "id": "2e97a2dad6f1b5a4",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "score": 197,
+      "by": "lumpa",
+      "comments": 79
     },
     {
-      "id": "c73f69c7d7853dad",
-      "title": "How far behind are open-weight models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "score": 694,
-      "by": "ModelForge",
-      "comments": 556
+      "id": "e808c7788228315c",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "score": 128,
+      "by": "shinryuu",
+      "comments": 17
     },
     {
-      "id": "5df337ffa56f8f9e",
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "score": 914,
-      "by": "kylebarron",
-      "comments": 309
+      "id": "7cf68fa709de22be",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "score": 432,
+      "by": "rachelshu",
+      "comments": 327
     },
     {
-      "id": "75164b66eb4f9a10",
-      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "score": 104,
-      "by": "FiderHi",
-      "comments": 4
+      "id": "07721963fd0782b9",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "score": 465,
+      "by": "kls0e",
+      "comments": 167
     },
     {
-      "id": "f6d22a477d1e48aa",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "score": 352,
-      "by": "bobbitybobob",
-      "comments": 85
+      "id": "2360dc4c95287e83",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "score": 337,
+      "by": "speckx",
+      "comments": 189
+    },
+    {
+      "id": "b548052e47474a48",
+      "title": "The Demise of Deno",
+      "url": "https://kitsonkelly.com/posts/demise-of-deno",
+      "score": 21,
+      "by": "todsacerdoti",
+      "comments": 9
+    },
+    {
+      "id": "c2dca0c20e5d0e62",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "score": 230,
+      "by": "gnabgib",
+      "comments": 69
+    },
+    {
+      "id": "0cc6152fdc1b95c2",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "score": 201,
+      "by": "abraham",
+      "comments": 119
     },
     {
       "id": "41fb29bdc426cfdd",
       "title": "Intellectual Debt After Generative AI",
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "score": 212,
+      "score": 531,
       "by": "theanonymousone",
-      "comments": 189
+      "comments": 367
     },
     {
-      "id": "cc6ef0bb19214dce",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "score": 870,
-      "by": "jupenur",
-      "comments": 431
+      "id": "7f8fcc8fb9dc75b4",
+      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "score": 22,
+      "by": "dbreunig",
+      "comments": 10
     },
     {
-      "id": "eca63382e9988a56",
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "score": 780,
-      "by": "Philpax",
-      "comments": 176
+      "id": "4b47100114ce6ced",
+      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "url": "https://nand2mario.github.io/posts/2026/z86/",
+      "score": 6,
+      "by": "wicket",
+      "comments": 0
     },
     {
-      "id": "ad0de412f90ab04e",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "score": 451,
-      "by": "tatersolid",
-      "comments": 83
+      "id": "377563fe77678b24",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "score": 3,
+      "by": "zdw",
+      "comments": 0
     },
     {
-      "id": "9183a0f869cb71d9",
-      "title": "Future of Software Is Open Source",
-      "url": "https://bexx.io/post/future-of-software-is-open-source/",
-      "score": 125,
-      "by": "bexxmodd",
-      "comments": 86
+      "id": "01ad1973c82f9777",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "score": 161,
+      "by": "georgehill",
+      "comments": 76
     },
     {
-      "id": "fe1e4bb3cd944b7b",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "score": 519,
-      "by": "cmrdporcupine",
-      "comments": 174
-    },
-    {
-      "id": "aa8e59547442f66c",
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "score": 452,
-      "by": "choult",
-      "comments": 157
-    },
-    {
-      "id": "e8d6ede8c007add7",
-      "title": "Am I a developer or just a good Googler? (2013)",
-      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-      "score": 112,
-      "by": "bariumbitmap",
-      "comments": 51
-    },
-    {
-      "id": "55192c1078ae143c",
-      "title": "Plain Text Accounting",
-      "url": "https://plaintextaccounting.org/",
-      "score": 45,
-      "by": "saikatsg",
-      "comments": 6
-    },
-    {
-      "id": "5ba091fdee2e7ee2",
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "score": 918,
-      "by": "magru",
-      "comments": 235
-    },
-    {
-      "id": "91c1e887b31a05c0",
-      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "score": 232,
-      "by": "thehoff",
-      "comments": 124
+      "id": "a9a67a899a8bd787",
+      "title": "Open Source Volumetric Capture",
+      "url": "https://ritmps.github.io/chumps/",
+      "score": 145,
+      "by": "bongoherbert",
+      "comments": 1
     }
   ],
   "sources_ok": [
@@ -8293,5 +8284,5 @@
     "36氪",
     "虎嗅:ReadTimeout"
   ],
-  "total": 902
+  "total": 901
 }
