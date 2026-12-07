@@ -1,6 +1,222 @@
 {
-  "generated_at": "2026-12-06T13:22:05.643986+08:00",
+  "generated_at": "2026-12-07T13:45:13.755249+08:00",
   "items": [
+    {
+      "id": "58638b3ae32d29cf",
+      "title": "李想拨慢理想汽车换代时钟，蔚来小鹏比亚迪们要不要跟？",
+      "url": "https://www.tmtpost.com/8231160.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-07T13:27:30+08:00",
+      "summary": "脱离成本曲线的提速，终究是动摇了规模经济的根基"
+    },
+    {
+      "id": "1cd4d73607fa2240",
+      "title": "金融时差消失了，一觉醒来美股已开盘",
+      "url": "https://www.tmtpost.com/8231133.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-07T13:25:03+08:00",
+      "summary": "美股延长至23小时：谁受益，谁被卷？"
+    },
+    {
+      "id": "1fbdbc197cd0dc82",
+      "title": "PICO赢下苹果，但字节硬件又一次放了空枪",
+      "url": "https://www.tmtpost.com/8231126.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-07T13:25:02+08:00",
+      "summary": "万元PICO，能否撑起字节的硬件梦？"
+    },
+    {
+      "id": "7c9ce9fd55c423a5",
+      "title": "重构还是消亡，传统商超生存全景研判",
+      "url": "https://www.tmtpost.com/8231091.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-07T13:18:46+08:00",
+      "summary": "同样的传统商超基因，有的持续失血，有的依然业绩优良。"
+    },
+    {
+      "id": "54d1504b658c0534",
+      "title": "新一代机器人走进了果园",
+      "url": "https://www.tmtpost.com/8231053.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-07T13:16:12+08:00",
+      "summary": "未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。"
+    },
+    {
+      "id": "29a25426a01f09b1",
+      "title": "拆解霸王茶姬最新财报：单店为王，海外破局",
+      "url": "https://www.tmtpost.com/8231090.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-07T13:16:10+08:00",
+      "summary": "奶茶店开张的那几天，生意靠的是客户尝鲜。 但卖到第二年，附近的人还愿意再来点一杯，这家店才算在商圈站稳。 霸王茶姬三季报里，最提气的消息就来自开了一年多的老店。"
+    },
+    {
+      "id": "c9c7545ce885c6b9",
+      "title": "实测字节Seed Audio 1.5与TTS 3.0：暂且给个“人上人”",
+      "url": "https://www.tmtpost.com/8231109.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-07T13:16:08+08:00",
+      "summary": "生成便宜不等于完成任务便宜，字节赚打包的钱"
+    },
+    {
+      "id": "069910391bcda60f",
+      "title": "今年投出11个IPO，雷军换了打法",
+      "url": "https://www.tmtpost.com/8231087.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-07T13:16:07+08:00",
+      "summary": "宇树科技，Momenta，智谱，MiniMax，群核科技，这都是今年资本市场的热门IPO项目，背后都有一个共同的投资人，顺为资本。"
+    },
+    {
+      "id": "c1d95616558ac9eb",
+      "title": "A股治理换尺子：过去数文件，现在数钱",
+      "url": "https://www.tmtpost.com/8230951.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-07T13:00:59+08:00",
+      "summary": "一家公司欠着上市公司的钱不还，制度再完善也是纸面；钱回到公司账上，治理才落了地。"
+    },
+    {
+      "id": "35b711a5a23cc78e",
+      "title": "三星电机硬刚苹果压价，果链真的不香了吗？",
+      "url": "https://www.tmtpost.com/8231209.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-07T13:00:57+08:00",
+      "summary": "几分钱的电容，苹果这次没能压下价"
+    },
+    {
+      "id": "a7ec883f959f4ae7",
+      "title": "长三角多地刷新 12 月最高气温纪录",
+      "url": "https://www.solidot.org/story?sid=86092",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-07T12:43:01+08:00",
+      "summary": "长三角多地上周末接连刷新 12 月最高气温纪录，其中浙江多地气温突破 30 摄氏度。浙江上周六（12 月 5 日）共有 40 个县（市、区）创下当地 12 月最高气温纪录，其中安吉以 30 摄氏度打破全省 12 月最高气温纪录；这一纪录仅维持一天，就被周日录得 31.7 摄氏度的松阳刷新。杭州上周六以 27.1 摄氏度的气温打破尘封 58 年的 12 月最高气温纪录，周日中午主城区气温进一步攀升至 30.7 摄氏度。上海徐家汇气象站周日也录得 26.7 摄氏度的最高气温，打破前一天刚创下的 25.2 摄氏度纪录，成为该站有气象记录以来 12 月气温最高的一天。此前 12 月的上海最高气温极值为"
+    },
+    {
+      "id": "c58ef51d53729ccf",
+      "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
+      "url": "https://www.ifanr.com/1699109?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-07T12:00:00+08:00",
+      "summary": "App 时代过去，苹果需要再革命一次#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "0de6c07e8cff97ad",
+      "title": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
+      "url": "https://www.ifanr.com/1699139?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-07T10:51:15+08:00",
+      "summary": "一台面向主流市场的拳头产品。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "a6231ca0de00846c",
+      "title": "LaunchOS：原生的启动台，给念旧的你",
+      "url": "https://sspai.com/post/103701",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-07T10:32:45+08:00",
+      "summary": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。查看全文"
+    },
+    {
+      "id": "63ab3692f495452b",
+      "title": "iPhone 输入法的「恐怖谷」，其实一点不恐怖",
+      "url": "https://www.ifanr.com/1699083?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-07T09:40:40+08:00",
+      "summary": "打字体验堪比打地鼠#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "733c58e7a40f8845",
+      "title": "苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI",
+      "url": "http://www.geekpark.net/news/374949",
+      "source": "极客公园",
+      "category": "AI",
+      "published": "2026-12-07T08:27:55+08:00",
+      "summary": "美国司法部：目前没有证据表明英伟达或其 CEO 黄仁勋涉嫌犯罪 12 月 6 日晚，英伟达暗盘日内涨超 7.37%。消息面上，据央视新闻报道，当地时间 12 月 6 日，美国司法部长托德·布兰奇在接受采访时表示，美国司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。 布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但英伟达一直在配合相关调查。 针对特朗普此前表示司法部已对黄仁勋进行调查、并认为其本人已被证明清白的说法，布兰奇表示，他认同特朗普的判断。他指出，问题在于司法部是否掌握黄仁勋或英伟达犯罪的证据，对此答案是「绝对没有」。（来源：每日经济新闻） 苹果探讨为 A"
+    },
+    {
+      "id": "8815259d3847db0b",
+      "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
+      "url": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-07T08:00:09+08:00",
+      "summary": "· 曝美国考虑限制 AI 加密研究 · Google Antigravity 周活达 500 万 · 天问二号首次取得小行星样品#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "5ab3f270b916ff62",
+      "title": "派早报：特斯拉 FSD 在中国落地",
+      "url": "https://sspai.com/post/120108",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-07T07:28:19+08:00",
+      "summary": "特斯拉 FSD 在中国落地黄仁勋在美国国会受到严厉质询税务总局明确个人折价出售闲置物品无需缴纳个税美国国家安全局考虑限制 AI 密码学研究因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书《咬文嚼字》发布 2026 年十大流行语看看就行的简讯少数派的近期动态你可能错过的好文章查看全文"
+    },
+    {
+      "id": "bafb2a8bf9c91301",
+      "title": "ESA 寻求启动自己的载人航天计划",
+      "url": "https://www.solidot.org/story?sid=86091",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-07T00:38:01+08:00",
+      "summary": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私合作项目投资 1 亿欧元，用于研发无人月球着陆器；拨款 6000 万欧元用于建造额外的服务舱以支持 NASA Orion 载人航天器的月球任务。欧洲载人航天计划预计未来 10 年耗资 100 亿美元。ESA 的目标是到 2036 年具备从欧洲本土发射欧洲宇航员的能力。ESA 过去一直依赖国际合作伙伴——主要是 NASA——将欧洲宇航员送入太空。随着国际空间站"
+    },
+    {
+      "id": "34d83d2bfc1cdc3e",
+      "title": "考古学家称发现亚历山大大帝的陵墓",
+      "url": "https://www.solidot.org/story?sid=86090",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-07T00:00:58+08:00",
+      "summary": "一位考古学家声称在埃及亚历山大港发现了亚历山大大帝的陵墓建筑群。其他考古学家对此持有异议，埃及旅游与文物部对此持谨慎立场。该考古学家团队发现了名为 Soma​​ 的皇家陵墓建筑群的一部分。根据史书记载，公元前 323 年，亚历山大大帝在巴比伦去世后，其遗体经防腐处理被运往亚历山大港，最终安葬于 Soma。该陵墓建筑群之后还容纳了后来统治埃及的托勒密王朝的皇家陵墓。亚历山大的具体安葬地点一直未被现代研究人员发现。埃及旅游与文物部认为，考古学家发现的一座大型石质建筑可能是 Soma​​ 的一部分。"
+    },
+    {
+      "id": "de2ce18180aeca0a",
+      "title": "Linux 5.x 系列内核终止支持",
+      "url": "https://www.solidot.org/story?sid=86089",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-06T23:46:29+08:00",
+      "summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS"
+    },
+    {
+      "id": "ffd631f21d6d63a9",
+      "title": "当好产品开始懂得「分寸感」：2026 年度极客最爱好物",
+      "url": "http://www.geekpark.net/news/374948",
+      "source": "极客公园",
+      "category": "AI",
+      "published": "2026-12-06T17:09:31+08:00",
+      "summary": ""
+    },
+    {
+      "id": "d81407d48b2cc185",
+      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+      "url": "https://sspai.com/post/119330",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-06T15:16:26+08:00",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文"
+    },
+    {
+      "id": "0dfbbd103b60bbd9",
+      "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
+      "url": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-06T15:00:05+08:00",
+      "summary": "音乐会自己说话#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
     {
       "id": "29142ce1b5f65f4c",
       "title": "RSI来了，AGI还远吗？",
@@ -7704,420 +7920,168 @@
       "category": "创投",
       "published": "2026-11-07T16:36:29+08:00",
       "summary": "问题不是机器人还能翻多高，是离车间还有多远。"
-    },
-    {
-      "id": "08ccfe539af8bb77",
-      "title": "博世用豆包工作：让工程师少搬信息，多解问题",
-      "url": "http://www.geekpark.net/news/373643",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-07T11:35:36+08:00",
-      "summary": "头图来源：豆包工作 客户在群里抛出一个问题，到工程师真正坐下来分析故障，中间隔着多少工作？ 在博世的某研发事业部，答案曾经是：找齐散落在各个群和私聊里的消息，按多个维度整理成完整描述，凭经验判断该找谁，接着再开会，再把结论写成报告。 故障分析还没开始，大半天已经过去了。 如今，这中间的一大段路，工程师交给了豆包工作和豆包工作伙伴。 博世的尝试：让 AI 接手沟通之后的工作 汽车产业链企业的研发部门，经常会遇到这样的情况：一个工程师要当三个用：研发细节要盯，还有很多日常重复的活儿需要做。 博世某事业部的工程师，其所在的团队需要对接各家客户，为客户提供系统综合解决方案。面对同一家客户，不同项目会有"
-    },
-    {
-      "id": "91c4071a76040c24",
-      "title": "办公提效之后，企业级 Agent 开始对经营结果负责",
-      "url": "http://www.geekpark.net/news/373642",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-07T11:31:37+08:00",
-      "summary": "头图来源：腾讯云 过去一年，智能体是 AI 行业最受关注的方向之一。 从查资料、写文档到处理日常办公事务，桌面办公智能体完成了第一轮普及，办公提效的价值已经成为行业共识。但当 AI 进一步走向企业核心业务，搭出一个智能体不难，难的是让它真正跑进业务流程，适配复杂的系统、权限与规则，持续产出可量化的经营价值。 在腾讯云副总裁吴永坚看来，未来企业级智能体的核心赛道，对话式的桌面办公 Agent 和服务经营的 Service Agent 会是两个长期并行的赛道。大模型提供了理解与推理能力，但想让 AI 真正参与业务经营，还需要一套能够打通系统、管好权限、支撑长期稳定运行的企业级平台。 在 2026 "
-    },
-    {
-      "id": "ad27b62a4c28bef1",
-      "title": "马斯克官宣 Cybertruck 停产：销量不足预期一成；李飞飞团队推出世界模型「模拟掌机」；小米汽车成立国际事业部｜极客早知道",
-      "url": "http://www.geekpark.net/news/373639",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-07T08:48:25+08:00",
-      "summary": "电动皮卡中道崩殂！马斯克宣布 Cybertruck 明年逐步停产：销量仅达预期一成 11 月 6 日消息，特斯拉 CEO 马斯克在社交平台 X 发文表示，公司将于明年年中前后，逐步收尾得州超级工厂的 Cybertruck 电动皮卡生产，为 Cybercab 车型扩产腾出产能空间。 Cybertruck 首席工程师随后回应称，Cybertruck 是特斯拉研发新技术的重要载体，其线控转向等技术已应用于 Cybercab，产品技术生命将在新车型上延续。 市场表现方面，Cybertruck 实际销量与规划目标差距悬殊，马斯克曾在 2023 年股东大会上预计，产能完全爬坡后该车年销量可达 25 万至 "
-    },
-    {
-      "id": "dc00624ce5ee7801",
-      "title": "早报｜触屏MacBook Pro开卖即缺货/仰望U9 Xtreme突破503kph/博世吴永桥：汽车不该拿来订咖啡机票",
-      "url": "https://www.ifanr.com/1688251?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-07T08:27:17+08:00",
-      "summary": "· 苹果向部分 iPhone Duo 买家发问卷，询问折痕和屏下相机体验 · 张雪：将参加 36 名重庆大学学生的校招二面 · 马斯克称特斯拉得州工厂将缩减 Cybertruck 生产，为 Cybercab 腾出产能#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "b40cb8cf8d6092e3",
-      "title": "从 Linux 到维基百科：志愿者如何构建互联网",
-      "url": "https://www.solidot.org/story?sid=85820",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-07T01:20:39+08:00",
-      "summary": "Linux 和维基百科代表了一种被称为同侪生产（Peer Production）的模式——这一名字由法学教授 Yochai Benkler 提出。古典经济学认为，如果想要人们开展合作以及有效分配合作所产生的成果，那么最有效方式是通过私人营利性企业实现，即由这些企业在开放市场中销售商品或服务。企业雇用员工并支付报酬，而员工则通过合同承担义务，按照管理者分配的任务开展工作。员工劳动所创造的产品归公司所有，公司负责为产品定价、管理销售交易，支付员工薪酬以及分配经营过程中产生的利润。从理论上说，这些方法能解决几个关键问题：如何协调各方的利益动机、如何组织和安排工作任务，以及如何确保最终产出的成果能分配"
-    },
-    {
-      "id": "65b939f8313bec74",
-      "title": "特斯拉将停产 Cyber​​truck",
-      "url": "https://www.solidot.org/story?sid=85819",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-06T23:34:56+08:00",
-      "summary": "特斯拉 CEO 马斯克（Elon Musk）宣布将于 2027 年年中停产电动皮卡 Cyber​​truck。生产电动皮卡的工厂很可能转为生产电动出租车 Cybercabs。马斯克于 2019 年末宣布了外形奇特的 Cyber​​truck，预计售价低于 4 万美元，宣称它会和其主力电动汽车 Model 3 和 Model Y 一样随处可见。然而 Cyber​​truck 研发比特斯拉的其它车型更坎坷，为量产还修改了底盘结构，而 25 万年预售目标也根本无法实现。如今马斯克的粉丝将只剩下几个月的时间购买这款奇特的电动皮卡。"
-    },
-    {
-      "id": "4c66ead136ffba70",
-      "title": "估值 400 亿美元，美国公司，终于做出了中国开源模型的竞对",
-      "url": "http://www.geekpark.net/news/373637",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-06T20:13:06+08:00",
-      "summary": "作者｜Wildcard 编辑｜靖宇11 月 5 日，OpenAI 前 CTO Mira Murati 创立的 Thinking Machines Lab（简称 TML）同一天出了两条新闻。 当天，公司发布了第二代模型 Inkling 2 Small，第三方评测机构 Artificial Analysis（AA）给的评价相当高：权重放出后，它将成为「中国以外得分最高的开放权重模型」。同一天，据报道，这家公司正以 400 亿美元的投前估值筹集 50 亿美元新融资。 TML 在 2025 年 2 月对外亮相，至今一年半多。这期间，他们拿过 a16z 领投的 20 亿美元种子轮，也经历了联合创始人 A"
-    },
-    {
-      "id": "9219e7351d2fee73",
-      "title": "AI 时代没有标准答案的问题，我们面对面聊",
-      "url": "http://www.geekpark.net/news/373636",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-06T20:09:13+08:00",
-      "summary": "我们刚刚官宣了极客公园创新大会 2027 的首批嘉宾。 今天，再来揭晓「小场深谈」的最新进展。 10 月底，我们在「小场深谈」的预热文章里做了一次调研，请大家投票选出最想聊的话题。最终，我们选定了最受关注的五组主题，设下了五场专场，每一场都从大家最想聊的那个问题开始。 这五场专场，恰好瞄向当下行业最受关注、也最要紧的议题上：Personal AI 怎么接管日常、AI 创作怎么重写内容、具身智能怎么走进现实、硬件与制造怎么长出「新图纸」、AI 落地怎么用结果说话。 每一场，三组话题，深谈 + 现场问答，80 分钟左右。场子都不大，百余人左右。 IF 2026「小场深谈」现场 还记得去年的「小场深"
-    },
-    {
-      "id": "2285a9e591c59105",
-      "title": "仰望U9X极速突破500km/h，全球最快量产车易主",
-      "url": "https://www.tmtpost.com/8196742.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-06T19:55:21+08:00",
-      "summary": "极限性能突破的背后，是中国车企在电驱技术、整车工程与高端汽车竞争中的持续探索。"
-    },
-    {
-      "id": "1e7170e373094c89",
-      "title": "雅诗兰黛 Q1 中国大陆销售增长15%；lululemon携三项创新产品亮相进博；高梵×「上下」发布东方高定鹅绒服联名典藏系列｜消研所周报",
-      "url": "https://www.tmtpost.com/8196552.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-06T19:00:58+08:00",
-      "summary": "彪马2026年Q3大中华区营收三连增；泰佩思琦Tapestry携手东华大学与蚂蚁集团，共同宣布启动“共联未来计划（Future Weaver）”。"
-    },
-    {
-      "id": "60cc89092b59342e",
-      "title": "Waymo不想再当“技术供应商”了",
-      "url": "https://www.tmtpost.com/8195043.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-06T18:09:38+08:00",
-      "summary": "Waymo 用了七八年时间证明自动驾驶能安全地跑起来。接下来它要证明的是另一件事：一家自动驾驶公司，能不能同时成为一家有人愿意打开、愿意信任、愿意直接付钱的出行品牌。"
-    },
-    {
-      "id": "2c747e0acdd9c915",
-      "title": "我为什么不太看好苹果国行AI",
-      "url": "https://www.tmtpost.com/8196145.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-06T18:09:34+08:00",
-      "summary": "理由主要有三条。"
-    },
-    {
-      "id": "66c1dcb67f1d1d2d",
-      "title": "LVMH市值蒸发千亿，Gucci营收下滑6%，奢侈品巨头扛不住了？",
-      "url": "https://www.tmtpost.com/8196410.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-06T18:09:30+08:00",
-      "summary": "业绩集体下降，奢侈品巨头也扛不住了。"
-    },
-    {
-      "id": "e38a3236097ad0ea",
-      "title": "美国重金买矿、全球签协议，谁为这场关键矿产争夺战买单？",
-      "url": "https://www.tmtpost.com/8196540.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-06T18:09:25+08:00",
-      "summary": "这笔重建关键矿产供应链的账单，最终要由财政、矿企和下游共同分摊。"
-    },
-    {
-      "id": "b417b8951bd469fd",
-      "title": "县城理发店，批量消失了？",
-      "url": "https://www.tmtpost.com/8196555.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-06T18:09:22+08:00",
-      "summary": "理发店的灯不亮了。"
-    },
-    {
-      "id": "aa39de4ec09dff39",
-      "title": "NASA 通过 AI 生成图像宣布 X-70 试验机",
-      "url": "https://www.solidot.org/story?sid=85818",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-06T18:00:11+08:00",
-      "summary": "NASA 宣布了新试验机 X-70 Fractal，它展示了一幅生成图像——即并非实图，而是 AI 生成的。NASA 称，X-70 是载人飞行器，设计巡航速度为 0.75 马赫，最大飞行高度约 13700 米，航程 2778 公里。X-70 起飞重量为 4536 公斤，设计可容纳 900 公斤的机内外试验载荷。NASA 局长 Jared Isaacman 表示，这架试验机有望在两年内首飞。关于其具体设计细节和研发时间表目前知之甚少。NASA 公布的生成图像显示 X-70 与超音速侦察机 SR-71 非常相似。"
-    },
-    {
-      "id": "f805d655a4e263d2",
-      "title": "Fourier’s Meta Prototype Puts a Spotlight on an 8-Billion-Yuan Robotics Bet",
-      "url": "https://www.tmtpost.com/8196543.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-06T17:57:04+08:00",
-      "summary": "Shanghai’s Fourier Intelligence built a custom humanoid for Meta’s internal research in months. The company already has a rehab business, modest humanoid shipments, and a disclosed pre-money valuation of about 8 billion yuan. A marquee partner tests its engineering—it does not yet prove the equity s"
-    },
-    {
-      "id": "4716f30a249c5f41",
-      "title": "创始人扶90后表弟“上位”，百亿辣条帝国面临双重挑战",
-      "url": "https://www.tmtpost.com/8195224.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-06T17:40:30+08:00",
-      "summary": "卫龙高管喜欢用自家人。"
-    },
-    {
-      "id": "5a3ccd468d66f9cc",
-      "title": "碧桂园终于找到了一种新活法",
-      "url": "https://www.tmtpost.com/8195037.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-06T17:40:27+08:00",
-      "summary": "主动清除低效品类。"
-    },
-    {
-      "id": "25a842b01b7ab13b",
-      "title": "中国三季度 CO2 排放下降 3%",
-      "url": "https://www.solidot.org/story?sid=85817",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-06T17:37:37+08:00",
-      "summary": "根据 Carbon Brief 的分析，中国第三季度 7-9 月的 CO2 排放量同比下降 3.1%，为 2022 年以来最大降幅。今年至今中国碳排放量累计下降 0.5%。数据显示，中国第三季度石油消费量同比下降 4%，煤炭使用量同比下降 3%。第三季度 CO2 排放量下降的关键因素之一是燃煤发电量减少 3.3%。背后的原因是电力需求增长放缓，同时风能和太阳能未被利用的发电量也有所减少。太阳能、风能和核能的发电量同比增加了 110 TWh，超过了同期电力总需求增幅的两倍。"
-    },
-    {
-      "id": "88bac59b26f59ad8",
-      "title": "本周看什么 | 最近值得一看的 9 部作品",
-      "url": "https://sspai.com/post/118623",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-06T17:30:15+08:00",
-      "summary": "📅本周新预告《戴高乐之战》确认引进11月2日，电影《戴高乐之战》确认引进。该系列分为《戴高乐之战：淬炼时代》《戴高乐之战：我写下你的名字》上下两部曲。由法国百代公司出品，制作成本高达7520万欧元。作 ...查看全文"
-    },
-    {
-      "id": "1b0a6544582ec8ec",
-      "title": "503.17km/h！比亚迪仰望 U9X 再次刷新全球最速，量产车首次突破 5 字头",
-      "url": "https://www.ifanr.com/1688195?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-06T17:25:33+08:00",
-      "summary": "站在世界之巅。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "5e9a202cd713fba8",
-      "title": "Silver Lake 和 PIF 磋商收购 Unity Software",
-      "url": "https://www.solidot.org/story?sid=85816",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-06T17:22:53+08:00",
-      "summary": "私募股权公司 Silver Lake 和沙特主权财富基金 PIF 在今年八月完成以 550 亿美元收购 EA 之后正在磋商收购游戏引擎提供商 Unity Software。Silver Lake 持有 8% 的 Unity 股权。在 Unity 发布最新财报前，收购财团论过约 250 亿美元的估值；财报发布后 Unity 市值升至约 215 亿美元。如果交易达成，Unity 将和 EA 一样私有化。Unity 的游戏引擎和开发者工具在游戏行业被广泛使用。Unity 于 2004 年在丹麦成立。自上市以来，公司业务已从游戏引擎扩大到广告技术和实时 3D 软件。"
-    },
-    {
-      "id": "f48b45604923f341",
-      "title": "iPhone 变强了，但我没有",
-      "url": "https://sspai.com/post/118250",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-06T14:56:41+08:00",
-      "summary": "我们把 iPhone 18 Pro Max 带到了深圳、香港和吉隆坡，带入了形形色色的街头。在这个过程里，我们记录了使用 iPhone 拍到的美好画面，也借此描绘了自己的心情变化和生活感悟。查看全文"
-    },
-    {
-      "id": "e047be1c85bf1b3c",
-      "title": "Salon 宣布终止出版",
-      "url": "https://www.solidot.org/story?sid=85815",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-06T14:34:02+08:00",
-      "summary": "有 31 年历史的 Salon 于 2026 年 11 月 5 日宣布从即日起停止出版。Salon 创办于 1995 年 11 月 5 日，当时的互联网与今天截然不同。一小群记者开始尝试创造一些与众不同的东西：他们希望创办一种具有鲜明风格、对世界充满好奇，并且坚信互联网能以全新的方式将新闻报道与读者连接起来的出版物。他们开创了一种全新的新闻报道形式，这种形式后来成为定义了一个全新的出版时代。"
-    },
-    {
-      "id": "fb534db1307d95e7",
-      "title": "摩托罗拉宣布第一款支持 GrapheneOS 的旗舰手机",
-      "url": "https://www.solidot.org/story?sid=85814",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-06T14:01:57+08:00",
-      "summary": "摩托罗拉宣布了第一款支持安全加固发行版 GrapheneOS 的旗舰手机 Signature 27，但售价高达 1600 美元。Signature 27 配备了高通目前最强大的移动芯片骁龙 8 Elite Extreme Gen 6，内存只有 12GB 没有 16GB 版本（目前内存供应紧张而且价格昂贵），存储空间为 512G​​B (UFS 4.1）；显示屏为 6.8英寸 Extreme AMOLED Duo，120Hz刷新率，12,000 尼特峰值亮度；电池 7000 mAh，90W 有线充电，15W (Qi) 无线充电，等等。"
-    },
-    {
-      "id": "44c5b46bbc4b99ed",
-      "title": "微软画图应用曝出远程代码执行漏洞",
-      "url": "https://www.solidot.org/story?sid=85813",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-06T13:45:44+08:00",
-      "summary": "微软画图应用曝出了一个越界读取导致的远程代码执行漏洞，受影响版本从 11.0.0.0 到 11.2605.91.0 之前。画图应用被预装在每一台 Windows PC 上，最近一段时间微软为画图应用引入了越来越多的新功能，其中包括 AI 生成功能，它同时也给画图引入了新 bug。微软用户目前可能需要通过 Microsoft Store 官方应用商店下载修正后的版本，Windows Update 尚未推送新版本。"
-    },
-    {
-      "id": "9615530df3a8faf6",
-      "title": "10 月最值得关注的 17 个产品｜明日产品 WATCHLIST",
-      "url": "https://www.ifanr.com/1688060?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-06T13:26:24+08:00",
-      "summary": "真正重要的产品，往往以充满争议的姿态出现。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
     }
   ],
   "hot": [
     {
-      "id": "151c2974eb1a2b8f",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 58,
-      "by": "gmays",
+      "id": "a1e4a72070efdcb9",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "score": 210,
+      "by": "FiderHi",
+      "comments": 45
+    },
+    {
+      "id": "7199ee31ca9ebae6",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "score": 243,
+      "by": "fireflysentinel",
+      "comments": 114
+    },
+    {
+      "id": "4f71eaa177c2548f",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "score": 84,
+      "by": "eatitraw",
+      "comments": 44
+    },
+    {
+      "id": "db9af2fbcd440a81",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "score": 837,
+      "by": "iamjs",
+      "comments": 304
+    },
+    {
+      "id": "b3f6b4ee9f4ca6f7",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "score": 46,
+      "by": "AlenaSato",
       "comments": 6
     },
     {
-      "id": "21673f221a008111",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 1017,
-      "by": "aghuang",
-      "comments": 704
+      "id": "cc6d306cc215478d",
+      "title": "Hardware design rules you should never break",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "score": 56,
+      "by": "teleforce",
+      "comments": 14
     },
     {
-      "id": "ce9b11d2b02323f1",
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 200,
-      "by": "tosh",
-      "comments": 66
+      "id": "9aee83aee132a671",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "score": 63,
+      "by": "reasonableklout",
+      "comments": 41
     },
     {
-      "id": "d97a428b3f10d241",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 47,
-      "by": "rexbee",
-      "comments": 13
+      "id": "8140540c9c0ad05d",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 246,
+      "by": "m-hodges",
+      "comments": 240
     },
     {
-      "id": "62861fca853f8c08",
-      "title": "Open Music Theory",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
-      "score": 72,
-      "by": "gregsadetsky",
-      "comments": 13
+      "id": "c36657625a9037b2",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "score": 471,
+      "by": "thetrustworthy",
+      "comments": 77
     },
     {
-      "id": "f7584c872dcf32b5",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "score": 106,
-      "by": "oleksg",
-      "comments": 33
+      "id": "5658fd7fded789b1",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "score": 149,
+      "by": "mateusz6768",
+      "comments": 40
     },
     {
-      "id": "32e628a46205bde5",
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
-      "score": 240,
-      "by": "starkparker",
-      "comments": 47
+      "id": "1a4c4204e6023065",
+      "title": "I randomly started caring about coconut water",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "score": 396,
+      "by": "mcbobgorge",
+      "comments": 266
     },
     {
-      "id": "90e99e929c4e5625",
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "score": 89,
-      "by": "hochmartinez",
-      "comments": 25
+      "id": "679090268ec64df5",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "score": 875,
+      "by": "supermatt",
+      "comments": 297
     },
     {
-      "id": "296ca6bbb15ca233",
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "score": 32,
-      "by": "tomrod",
-      "comments": 1
+      "id": "b96f52b6c25a9f59",
+      "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+      "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+      "score": 75,
+      "by": "alex_young",
+      "comments": 18
     },
     {
-      "id": "3c9fd8e11f41ade5",
-      "title": "Two-Photon Mesoscope",
-      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-      "score": 12,
-      "by": "tobr",
-      "comments": 1
+      "id": "0886a34c694c30c3",
+      "title": "The Arraylist That Never Moves",
+      "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
+      "score": 24,
+      "by": "shkhuz",
+      "comments": 8
     },
     {
-      "id": "76f41726d9128ea3",
-      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-      "url": "https://github.com/baidu/Unlimited-SVG/",
-      "score": 27,
-      "by": "tingletech",
+      "id": "cc7d91029bb72081",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "score": 104,
+      "by": "stingrae",
+      "comments": 9
+    },
+    {
+      "id": "c203c6c99da3f65e",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "score": 290,
+      "by": "martin_hansen",
+      "comments": 190
+    },
+    {
+      "id": "e58a27d937af4712",
+      "title": "The Proof in the Code",
+      "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+      "score": 14,
+      "by": "kristianpaul",
       "comments": 0
     },
     {
-      "id": "ff2965babdf9ca8b",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "score": 586,
-      "by": "throw0101d",
-      "comments": 294
+      "id": "c07aa39e01cbfd14",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "score": 112,
+      "by": "robrain",
+      "comments": 29
     },
     {
-      "id": "ada183177b50652e",
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "score": 179,
-      "by": "brazukadev",
-      "comments": 135
+      "id": "cfe3ed3ac0d4b032",
+      "title": "Visited Links Are Purple",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "score": 18,
+      "by": "surprisetalk",
+      "comments": 3
     },
     {
-      "id": "8242d3d203addf00",
-      "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
-      "url": "https://new.life.com/stories-details/michael-levin-consciousness",
-      "score": 6,
-      "by": "goatley",
-      "comments": 0
-    },
-    {
-      "id": "69b0d8901efc9a68",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "score": 361,
-      "by": "doener",
-      "comments": 128
-    },
-    {
-      "id": "3ef9ef4e9ed9592b",
-      "title": "Owls in Towels",
-      "url": "https://owlsintowels.org/",
-      "score": 367,
-      "by": "jjgreen",
-      "comments": 42
-    },
-    {
-      "id": "7eeaba7193c8f762",
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "score": 193,
-      "by": "robinpie",
-      "comments": 32
-    },
-    {
-      "id": "f507c9511bf22c65",
-      "title": "Yes, P-256 is probably cooked",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "score": 270,
-      "by": "int08h",
-      "comments": 146
-    },
-    {
-      "id": "5cd840a35208277a",
-      "title": "Practical Quantum Safe Bitcoin",
-      "url": "https://github.com/EspressoSystems/PQSB",
-      "score": 17,
-      "by": "jv22222",
-      "comments": 13
-    },
-    {
-      "id": "d4f72f4d9de653e3",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog/",
-      "score": 36,
-      "by": "flawn",
-      "comments": 22
+      "id": "25222f4fde217a00",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "score": 569,
+      "by": "cdrnsf",
+      "comments": 332
     }
   ],
   "sources_ok": [
@@ -8131,5 +8095,5 @@
     "36氪",
     "虎嗅:ReadTimeout"
   ],
-  "total": 884
+  "total": 880
 }
