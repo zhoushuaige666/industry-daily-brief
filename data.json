@@ -1,6 +1,285 @@
 {
-  "generated_at": "2026-12-09T17:03:12.901112+08:00",
+  "generated_at": "2026-12-10T20:33:08.765700+08:00",
   "items": [
+    {
+      "id": "d8a1f3c70624cd17",
+      "title": "运输收入腰斩、中药业务补位，乐氏国际控股调整2580万港元募资投向中药仓储",
+      "url": "https://www.tmtpost.com/8236303.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-10T20:15:39+08:00",
+      "summary": "仓储收购标的尚未落定。"
+    },
+    {
+      "id": "828481d17567355d",
+      "title": "亚马逊能拿到中国商家的“大结果”吗？",
+      "url": "https://www.tmtpost.com/8234455.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-10T20:14:08+08:00",
+      "summary": "黑五卖了486亿美元，亚马逊怎么还怕中国品牌跑了？"
+    },
+    {
+      "id": "c47ffac4dd720e84",
+      "title": "HappyWan爆火背后，阿里不再需要那么多“小阿里”",
+      "url": "https://www.tmtpost.com/8234614.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-10T20:11:00+08:00",
+      "summary": "短剧火热，阿里不想再等了？"
+    },
+    {
+      "id": "b2d36bb288c67ce9",
+      "title": "业绩刚回暖的虎牙，又双叒叕因直播内容违规“吃罚单”",
+      "url": "https://www.tmtpost.com/8234652.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-10T20:10:38+08:00",
+      "summary": "因网络表演危害社会公德，虎牙又双叒叕被罚。"
+    },
+    {
+      "id": "3ddf6050d14df51f",
+      "title": "硅光元年，国产芯片产业链机会来了？",
+      "url": "https://www.tmtpost.com/8236056.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-10T19:27:24+08:00",
+      "summary": "国产硅光产业链正走入“繁华与暗礁”并存的突围场。"
+    },
+    {
+      "id": "00e7bf81c5e485c1",
+      "title": "桐乡的工业涨了 10%，撑住它的不是那根最有名的丝，是三条新腿",
+      "url": "https://www.tmtpost.com/8235952.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-10T19:27:19+08:00",
+      "summary": "桐乡手里最值钱的东西，不是土地指标，是那两个“场”：濮院的市场和凤凰湖的总部基地。"
+    },
+    {
+      "id": "346ef606b3e84e94",
+      "title": "给AI「喂料」的公司，被百度腾讯抄了后路",
+      "url": "https://www.tmtpost.com/8234398.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-10T19:27:14+08:00",
+      "summary": "围绕着“被AI推荐”的监测、内容建设与效果验证，一门被焦虑点燃的生意在过去一年野蛮生长。"
+    },
+    {
+      "id": "ba5df6990e83b169",
+      "title": "围剿老铺黄金的，怎么都是贵替？",
+      "url": "https://www.tmtpost.com/8235919.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-10T19:16:05+08:00",
+      "summary": "古法黄金四姐妹。"
+    },
+    {
+      "id": "a8432bae6b93c5f3",
+      "title": "此刻的超级工业浪潮，散热开始与芯片、HBM平起平坐",
+      "url": "https://www.tmtpost.com/8235706.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-10T19:16:00+08:00",
+      "summary": "三星砸145亿美金，看谁还说AI基建退潮。"
+    },
+    {
+      "id": "dd3360736d0bceda",
+      "title": "7-Eleven将开1800平7-Market超市",
+      "url": "https://www.tmtpost.com/8235300.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-10T19:15:44+08:00",
+      "summary": "1800㎡的7-Eleven，到底是个什么店？"
+    },
+    {
+      "id": "c0cb72f83f785931",
+      "title": "Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书",
+      "url": "https://www.solidot.org/story?sid=86134",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-10T18:52:03+08:00",
+      "summary": "Dario Amodei 在任职 OpenAI 以及联合创办 Anthropic 期间亲自批准了从影子图书馆如 LibGen 下载盗版电子书。根据最新解密法庭文件和诉状：Dario Amodei 在 OpenAI 任职期间直接访问了 LibGen，通过 BT 下载方式获取和使用了盗版内容，然后向储存了 LibGen 内容的 OpenAI GitHub 库递交了标记为 register libgen 的变更。在创办 Anthropic 期间他直接参与了公司的 AI 数据获取工作，亲自批准和直接参与了从 LibGen 等影子图书馆下载盗版内容。图书出版商认为，Amodei 的行为直接导致了非法的 "
+    },
+    {
+      "id": "1d0164453ef39cd8",
+      "title": "3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元",
+      "url": "https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-10T18:28:18+08:00",
+      "summary": "不像 AMG，却又很 AMG。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "0f9040efd3d468d0",
+      "title": "Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥",
+      "url": "https://www.solidot.org/story?sid=86133",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-10T17:37:19+08:00",
+      "summary": "Google Quantum AI 和瑞典皇家理工学院的研究人员发表论文估计，13 台联网量子计算机可在 21 秒内破解比特币私钥；将在交易确认前恢复私钥的理论概率从 61.4% 提高至 96.6%。当然目前量子计算机还不存在，而比特币开发者也在探索转向后量子加密技术。研究人员估计，使用单台预准备好的量子计算机恢复私钥需要 292 秒，通过将工作负载分配给多台量子机器破解时间可缩短至 21 秒。比特币平均每 10 分钟产生一个区块，研究人员的数学模型显示，在交易确认前恢复私钥的概率将从 61.4% 跃升至 96.6%。比特币安全联盟（Bitcoin Security Consortium）周三"
+    },
+    {
+      "id": "ff50ff6aae5be76b",
+      "title": "《Spaceballs：The New One》将于 2027 年 4 月上映",
+      "url": "https://www.solidot.org/story?sid=86132",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-10T16:43:25+08:00",
+      "summary": "1987 年上映的邪典电影《太空炮弹（Spaceballs）》在 40 年后迎来了它的续集。续集《Spaceballs：The New One》公布了首支预告片，它将于 2027 年 4 月 23 日上映。第一部原班人马再次回归，其中包括 100 岁的 Mel Brooks。续集在延续第一部恶搞风格的同时，也对今天好莱坞热衷于重启、续集以及《沙丘》、《星球大战》和《印第安纳·琼斯》等知名 IP 的现象进行了讽刺。在续集中，银河系再次陷入危机：一种邪恶至极、势不可挡，却又彻底缺乏原创性的威胁。它甚至立下誓言，要恢复过去的一切……一丝一毫都不变。前作的主角需要联合起来去面对迄今为止最大的威胁：重启"
+    },
+    {
+      "id": "a2ad763d88b293c5",
+      "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
+      "url": "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-10T16:32:57+08:00",
+      "summary": "先造一颗恒星，再造一群行星#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "0c8321a9115adb44",
+      "title": "快 20 岁的 Kindle 越卖越贵，为什么买单的年轻人却越来越多？",
+      "url": "https://www.ifanr.com/1700155?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-10T16:18:28+08:00",
+      "summary": "如何选择和使用技术，本身就是一种品味#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "577ed82d1504f361",
+      "title": "Toba 超级火山部分区域有再次喷发潜力",
+      "url": "https://www.solidot.org/story?sid=86131",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-10T15:34:36+08:00",
+      "summary": "大约 7.4 万年前，苏门答腊岛 Toba 火山口发生了一次导致地球温度下降数摄氏度的超级火山喷发，这次喷发被认为是过去 260 万年规模最大的一次火山喷发。这次喷发喷出了约 5,300 立方公里的岩浆，东南亚大部分地区被火山灰和火山岩浮石覆盖，它留下了一个 100 公里长、30 公里宽的浅坑——今天这里是地球上最大的火山湖 Toba 湖。过去 160 万年 Toba 火山至少爆发了四次超大规模喷发。发表在《科学》期刊上的最新研究调查了这座超级火山是否有再次喷发的潜力。研究发现，Toba 火山大部分区域的熔体含量都相对较低。Toba 湖中央 Samosir 岛下方的岩床平均熔体含量仅为 15%"
+    },
+    {
+      "id": "a3b9376472d4c851",
+      "title": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
+      "url": "https://www.solidot.org/story?sid=86130",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-10T14:29:36+08:00",
+      "summary": "总部位于上海的能量奇点发表新闻稿称，“全球首台全高温超导托卡马克洪荒70取得重大实验进展，成功实现 1000 万度、11339 秒稳态长脉冲等离子体运行。该结果在洪荒70第 10534 次实验中取得：等离子体连续运行约 3 小时 9 分钟，等离子体电子温度约 0.9keV，相当于 1000 万摄氏度。这是继今年年初实现 1337 秒长脉冲稳态运行之后，洪荒70的又一次重要突破。这也是全球首次，由一家商业公司研发建造的核聚变装置，成功实现万秒级的等离子体稳态运行...本次成果进一步验证了高温超导托卡马克的运行稳定性，推动超导托卡马克的稳态运行时长进入小时级别。未来的聚变电站需要连续数小时甚至更长"
+    },
+    {
+      "id": "5bced1bf0cb537a8",
+      "title": "以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」",
+      "url": "https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-10T14:20:18+08:00",
+      "summary": "除了算力够用，更在于：端侧模型与真前沿的距离越来越近了。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "ded6e71c11a6b3d5",
+      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+      "url": "https://sspai.com/post/117393",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-10T14:10:09+08:00",
+      "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文"
+    },
+    {
+      "id": "e592a5de2dbb4e95",
+      "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+      "url": "https://sspai.com/post/93614",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-10T11:32:51+08:00",
+      "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文"
+    },
+    {
+      "id": "fb4ff4080a5b0858",
+      "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+      "url": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-10T10:28:26+08:00",
+      "summary": "大家好，才是真的好#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "d636556cd399d62a",
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+      "url": "https://sspai.com/post/120288",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-10T08:15:46+08:00",
+      "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文"
+    },
+    {
+      "id": "2020de49b3f322ee",
+      "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
+      "url": "https://www.ifanr.com/1700019?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-10T08:09:32+08:00",
+      "summary": "· 苹果 App Store 等五项服务崩了，现已全部恢复 · 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token · 华为否认余承东不再负责 AI 大模型业务传闻#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "088f4e037a0df501",
+      "title": "Valve 更新 Steam 客户端支持后量子加密",
+      "url": "https://www.solidot.org/story?sid=86128",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-09T22:06:19+08:00",
+      "summary": "Valve 公司对 NSA 以及 AI 公司发出的警告和建议迅速做出反应，它释出了 Steam 客户端的 Beta 版本，主要变化是更新了加密算法，在持久客户端连接中支持后量子 ML-KEM 密钥交换算法。这是进行中的 Steam 向后量子密码学过渡工作的一部分。NSA 建议加快过渡到后量子加密算法，原因可能是广泛使用的椭圆曲线加密算法存在弱点。"
+    },
+    {
+      "id": "2854f165fa12232a",
+      "title": "纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻",
+      "url": "https://www.solidot.org/story?sid=86126",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-09T21:56:29+08:00",
+      "summary": "《纽约时报》起诉 SpaceX，指控其聊天机器人 Grok 实时窃取其新闻并重构文章，以损害《纽约时报》的利益留住 X 平台用户。SpaceX CEO 马斯克（Elon Musk）今年早些时候在 X 上曾公开指责 Anthropic 大规模窃取训练数据，而当马斯克承认自己的公司在做同样的事时辩解说“至少不会表现得自鸣得意、道貌岸然或虚伪”。《纽约时报》还指控 Grok 帮助用户绕过付费墙。《纽约时报》曾就此事向 SpaceXSI 发出警告，但情况未发生任何改变。它的测试显示，Grok 会毫不犹豫生成“逐字照搬时报内容、对其进行高度概括，或模仿其风格”的输出。它寻求 SpaceXSI 交出其利用"
+    },
+    {
+      "id": "97a4e6a905f6e777",
+      "title": "科学家发现炎症的隐蔽关闭开关",
+      "url": "https://www.solidot.org/story?sid=86125",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-09T21:34:44+08:00",
+      "summary": "炎症是人体免疫防御的关键部分，有助于抵抗感染、应对损伤和启动组织修复。但是当这种保护性反应持续时间过长时会损害健康组织，导致关节炎、心脏病和糖尿病等疾病。人体如何从对抗威胁过渡到促进恢复？根据发表在《Nature Communications》期刊上的一项研究，科学家发现名为 epoxy-oxylipins 的脂肪分子起到了免疫系统天然刹车的作用。研究结果表明，增强这种天然刹车机制有助于提供一种在不全面抑制免疫系统的情况下控制有害炎症的方法。在实验中，研究人员招募了 48 名健康志愿者，将少量紫外线杀死的 E. coli 细菌注射到前臂，引发短暂的炎症反应。然后注射能抑制自然分解 epoxy-"
+    },
+    {
+      "id": "c888d6718d383c33",
+      "title": "香港首次在 12 月录得雷暴",
+      "url": "https://www.solidot.org/story?sid=86124",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-09T18:33:49+08:00",
+      "summary": "香港星期三出现罕见的冬季雷暴天气，香港天文台发出黄色暴雨警告信号，并提醒民众提防山洪暴发。这是香港天文台总部自 1947 年有完整记录以来，首次在 12 月录得雷暴。香港上星期四（12月3日）录得 28.9 摄氏度的高温，刷新 1884 年有记录以来的 12 月最高气温纪录。今年 9 月至 11 月，香港平均气温为 26.6 摄氏度。香港气象学会发言人、天文台前助理台长梁荣武称，近日气候反常主要受有记录以来最强的超级厄尔尼诺现象影响，华南地区在 12月 罕见出现偏南气流。他预计，受滞后效应影响，明年酷热天气再创新高的概率高达百分之百。"
+    },
+    {
+      "id": "cc73e5a75b18c6a3",
+      "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+      "url": "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-09T18:00:03+08:00",
+      "summary": "卡住苹果的，又是 AI#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "4f338753294dba9e",
+      "title": "ChatGPT 被控为加拿大校园枪击案枪手出谋划策",
+      "url": "https://www.solidot.org/story?sid=86123",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-09T17:57:31+08:00",
+      "summary": "今年 2 月 18 岁的 Jesse Van Rootselaar 杀死母亲和 11 岁的弟弟后袭击了她曾就读的中学，在造成 8 人死亡 27 人受伤后选择了自杀。这是加拿大历史上最严重的校园枪击事件之一。根据最新的起诉书，OpenAI 的 ChatGPT 被控帮助枪手出谋划策。聊天记录显示，在枪击案发生前的一年多时间里，ChatGPT 多次参与了 Van Rootselaar 想象的大规模枪击事件。ChatGPT 不仅就枪支使用和最大化杀伤提供了建议，还撰写了 Van Rootselaar 实施袭击的虚构描述，甚至根据她杀人的意图制作了一篇假新闻报道和一则维基词条。OpenAI 因她讨论枪支"
+    },
+    {
+      "id": "e21819fb4886858b",
+      "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+      "url": "https://sspai.com/post/120244",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-09T17:30:00+08:00",
+      "summary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文"
+    },
     {
       "id": "5e02eb78c6fae379",
       "title": "瑞士机器人科技企业Flexion Robotics研发分层式机器人自主软件栈，提升机器人自主作业能力",
@@ -7614,573 +7893,168 @@
       "category": "科技",
       "published": "2026-11-10T21:11:00+08:00",
       "summary": "极星式设计的集大成之作。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "8151b8e3172db49a",
-      "title": "Chinese Short Dramas Own Overseas Attention but Not Yet the Profits",
-      "url": "https://www.tmtpost.com/8200340.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-10T20:00:06+08:00",
-      "summary": "Vertical micro-dramas from Chinese teams now command extreme mobile engagement abroad. The real product is a paid-hook, ad-bought industrial system, not cultural soft power. Thin margins, rising user-acquisition costs, and copycats will decide whether the boom becomes a lasting business."
-    },
-    {
-      "id": "f45228c869929e9c",
-      "title": "中国 Android 厂商开始要求开发者身份验证",
-      "url": "https://www.solidot.org/story?sid=85848",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-10T19:18:31+08:00",
-      "summary": "Google 从今年 9 月起要求验证所有 Android 应用开发者的身份，未经身份验证的开发者的应用未来将无法在 Android 设备上安装（sideload）。Google 官方博客声称它是出于安全理由要求验证开发者身份，理由是其分析显示来自第三方源的恶意应用数量是 Google Play 的 90 多倍。现在，中国主要 Android 厂商也启动了开发者身份验证：OPPO、vivo、小米、荣耀推出 Android 侧载应用开发者身份验证（Android Developer Verification，简称 ADV），支持各方验证结果互认。ADV 旨在建立开发者与其应用之间的可信关联，为用"
-    },
-    {
-      "id": "c64fd6cc9334aaf7",
-      "title": "生成式 AI 过度美化现实",
-      "url": "https://www.solidot.org/story?sid=85847",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-10T19:04:32+08:00",
-      "summary": "生成式 AI 如 ChatGPT 正融入日常生活，成为人们获取信息和辅助决策的重要工具。然而大模型中嵌入的错误信息和偏见引发了一系列伦理方面的担忧。以往的研究已揭示出 AI 在涉及人类特征的内容上存在偏见，例如肤色、性别以及地理文化背景等。为减轻文本生成图像（Text-to-Image）生成式模型中的偏见，OpenAI 等公司引入了提示词修订（Prompt Revision）机制。一种隐性的处理过程，即通过重写用户输入的提示词，添加更多细节，例如要求图像中呈现不同性别和肤色的人物，从而促进图像的多样性。然而重写用户提示词也可能引入其他偏见，在用户不知情下改变其原本的意图。发表在《Technol"
-    },
-    {
-      "id": "20b014756b988143",
-      "title": "等位超5000桌，餐饮排队王，为什么都爱开在高端商场？",
-      "url": "https://www.tmtpost.com/8198486.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-10T18:07:58+08:00",
-      "summary": "最火餐饮扎堆开在万象城，商场图的不止是租金。"
-    },
-    {
-      "id": "c0a07dae8a46ec85",
-      "title": "猪肉不停降价，给了“云南猪王”更多磨练二代的机会",
-      "url": "https://www.tmtpost.com/8198696.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-10T18:07:55+08:00",
-      "summary": "二代接班会不会提速?"
-    },
-    {
-      "id": "2134e7afcb17ae4d",
-      "title": "管窥AI游戏的产业现状，从Roblox这份“意外”的财报",
-      "url": "https://www.tmtpost.com/8199114.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-10T18:07:49+08:00",
-      "summary": "方兴未艾，暗流涌动。"
-    },
-    {
-      "id": "86f2add2e16db730",
-      "title": "美女陪打LOL，腾讯入局AI游戏陪伴，会走米哈游的老路吗？",
-      "url": "https://www.tmtpost.com/8199749.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-10T18:05:53+08:00",
-      "summary": "行业长期趋势看，AI陪伴赛道已经告别“只要有好看数字人、会聊天就能吸引用户”的早期幻想。"
-    },
-    {
-      "id": "f035fcb19c51aeb1",
-      "title": "特努斯施压 Siri 掌门人，苹果 AI 不能再等了",
-      "url": "https://www.ifanr.com/1688570?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-10T17:30:18+08:00",
-      "summary": "油门焊死#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "dd7b22d51b7d38eb",
-      "title": "有「眼力」，也有「洁癖」，戴森智能扫拖机器人改变了什么？",
-      "url": "https://www.ifanr.com/1688755?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-10T17:30:04+08:00",
-      "summary": "在习以为常的将就里，戴森的执拗是一种稀缺的浪漫#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "9d2e1446603d9367",
-      "title": "Epic Games 计划支持尽可能多的 Linux 发行版",
-      "url": "https://www.solidot.org/story?sid=85846",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-10T17:09:26+08:00",
-      "summary": "Epic Games 通讯主管 Jake Jones 表示，新 Epic Games 启动器目前处于预览阶段。Epic Games 计划支持尽可能多的 Linux 发行版，包括 Fedora、SteamOS、CachyOS、Omarchy 等，目前正在测试和评估各种打包格式，将于本月恢复对 AppImage 的支持。如果 Epic Games 支持 Flatpak 打包格式并将其发布到 Flathub 上，那么 SteamOS 用户将会很容易使用 Epic Games——只需要切换到桌面模式，然后在 Discover 应用中直接安装。"
-    },
-    {
-      "id": "72bb052ab41d80a2",
-      "title": "社区速递 165 | 透明工牌与派友十月购物清单",
-      "url": "https://sspai.com/post/118861",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-10T16:44:26+08:00",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文"
-    },
-    {
-      "id": "92d68694afd0bc21",
-      "title": "幼儿园小学初中学龄人口已达到峰值",
-      "url": "https://www.solidot.org/story?sid=85845",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-10T16:08:03+08:00",
-      "summary": "国家发展改革委社会发展司副司长黄玮茹在周二的新闻发布会上表示，从全国层面看，目前幼儿园、小学、初中学龄人口已经达峰，高中和高等教育学龄人口还在持续增长，对资源配置提出了新的要求。十四五时期，我国幼儿园、小学、初中在校生减少将近 1700 万人。2021 年—2025 年，我国基础教育城镇和乡村在校生之比由约 8：2 提高到约 9：1，越来越多的孩子进城读书。根据教育部数据，去年全国幼儿园、小学和初中的在校生总人数约为 1 亿 8900 万人。去年中国人口出生率降至至少 1949 年以来的最低水平。与此同时 65 岁及以上老年人口突破 2 亿 2300 万人，创下历史新高。"
-    },
-    {
-      "id": "3004d3080b701fde",
-      "title": "报名人数创下新高，第十一届「移动应用创新赛」圆满落幕",
-      "url": "https://sspai.com/post/118824",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-10T16:02:37+08:00",
-      "summary": "北京时间11月8日，第十一届「移动应用创新赛」在浙江大学紫金港校区完成决赛评选并举行颁奖典礼。从2016年的161所高校开始，这项由全国高等学校计算机教育研究会主办、浙江大学与Apple联合承办的比赛 ...查看全文"
-    },
-    {
-      "id": "b4b48755b84452ef",
-      "title": "科学家在碲化锰观察到交替磁性证据",
-      "url": "https://www.solidot.org/story?sid=85844",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-10T15:30:38+08:00",
-      "summary": "科学家在碲化锰中观测到一种被称为“手性交替磁振子”的集体自旋运动，为交替磁性这一新型磁态提供了关键实验证据，也意味着未来芯片和信息存储技术有了新的可能。交替磁性被认为是介于铁磁与反铁磁之间的第三类磁有序。普通磁铁内部电子自旋像一排同向排列的小磁针，整体产生明显磁场；反铁磁体中相邻自旋方向相反，磁性彼此抵消。交替磁体同样没有明显外磁场，却因原子空间排列方式特殊，保留了一些通常只在铁磁体里出现的电子自旋特性，因此被寄望于开发干扰更小、更紧凑的自旋电子器件。此次实验把目光投向磁振子。材料受热或受扰后，局部自旋变化会像水波一样向周围传递，这种集体波动的量子化单位就是磁振子。理论曾预言，交替磁体中的磁振"
-    },
-    {
-      "id": "875a8d09761feb54",
-      "title": "FDA 警告 GLP-1 减肥药可能增加突然失明风险",
-      "url": "https://www.solidot.org/story?sid=85843",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-10T14:35:14+08:00",
-      "summary": "FDA 周一表示，GLP-1 药物生产商须在产品标签上增加一项可能导致突然失明的警示。被称为非动脉炎性前部缺血性视神经病变(nonarteritic anterior ischemic optic neuropathy，NAION)的眼部疾病会影响视神经——负责将信号从眼睛传输至大脑的神经。当流向视神经的血液减少或受阻时，可能导致视力突然丧失，这种损伤是永久性的，目前无已知疗法。2024 年《JAMA Ophthalmology》期刊发表了一项研究，发现使用司美格鲁肽处方药的糖尿病患者患 NAION 的可能性是未使用该药患者的四倍。FDA 随后展开了调查，在审查了递交的副作用报告和多项临床试验"
-    },
-    {
-      "id": "dfda24d3bd42c7c4",
-      "title": "中国汽车市场，不止一种赢法 | 极客车间",
-      "url": "http://www.geekpark.net/news/373765",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-10T13:43:08+08:00",
-      "summary": "对消费者来说，当下的中国汽车消费市场，新品琳琅满目、供给充沛到足以挑花眼。 锚定一个预算区间，从外观设计、内饰风格，到舒适配置、智能化能力，总能找到各有所长的产品。选择足够丰富，也让一个问题变得更值得讨论：参数和价格之外，我们究竟为什么选择一辆车？ 从产品定义的角度看，造车很像求解一道「方程式」：在一定的成本和技术条件下，通过一系列判断、决策与取舍，找到品牌个性与用户需求的交点。 理解这些取舍背后的思考，也许能为我们评价一辆车提供另一个视角。 2026 年，基于全新纯电架构的全新梅赛德斯-奔驰纯电 GLC 正式上市。在这家百年车企眼中，「电车」本质上首先得是一辆拥有优秀底盘素质的「好车」，然后"
-    },
-    {
-      "id": "3eba284e6360cc22",
-      "title": "法国称伊朗黑客组织攻击了超市的制冷控制器",
-      "url": "https://www.solidot.org/story?sid=85842",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-10T13:31:35+08:00",
-      "summary": "法国网络危机协调中心周一发表报告，称上个月对逾 700 家超市制冷控制器发动网络攻击的黑客组织是伊朗的 Shahid Kaveh aka Cyber​​Av3ngers。报告称，受影响的零售集团包括了 Casino、Leclerc、Coopérative U、Metro、Carrefour 和 Intermarché，攻击引发了至少 15 起火灾，造成了数千万欧元的食品损失。法国欧洲与外交部在一份声明中表示：“就规模和攻击强度而言，这是一场前所未有的行动，这也是在法国领土上首次发生的、纯粹以破坏为目的的网络攻击行动。”"
-    },
-    {
-      "id": "31f7dd6b41e50693",
-      "title": "千问办公押注 Team Agent，企业 AI 的流水线时刻真的来了",
-      "url": "http://www.geekpark.net/news/373760",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-10T12:52:07+08:00",
-      "summary": "作者｜Cynthia 编辑｜郑玄 传说，光明之神巴德尔梦见自己将死，于是，巴德尔的母亲弗丽嘉遍走世间，令万物立下了绝不伤害他的誓言。众神也因此放下心来，甚至还发明了一种新的消遣：轮番向巴德尔投掷武器和石块，看着他毫发无损，来确定他们已经战胜了预言。直到一小枝被遗漏的槲寄生投向巴德尔。光明之神轰然倒下，诸神的黄昏由此拉开序章。 这是北欧神话中巴德尔之死的故事。危险早已被预见，人们也采取了行动，却仍然自欺欺人，把一次次看似成功的演示，当成了问题已经解决的证明。 2026 年上半年的企业级 Agent 市场，也曾有过这样的笃定。 每一场发布会上，AI 写方案、做表格、敲代码、生成海报的单任务能力都会"
-    },
-    {
-      "id": "e4c25a8d290eb3cb",
-      "title": "今年双十一，这些鼠标值得一看",
-      "url": "https://sspai.com/post/111065",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-10T11:00:25+08:00",
-      "summary": "介绍点值得买的鼠标，顺便推荐一点鼠标垫和耳机。查看全文"
-    },
-    {
-      "id": "cd8b6a0d7740a110",
-      "title": "Codex 游戏掌机突然开卖，网友却在催更 GPT-6.2",
-      "url": "https://www.ifanr.com/1688678?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-10T09:19:39+08:00",
-      "summary": "人类的快乐却还是如此朴素。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "65febf3c643c916c",
-      "title": "早报｜苹果国行AI备案新增iPad和笔记本/Claude Fable 5.2发布，价格降20%/曝玛莎拉蒂拟与尊界合作，新车将由江淮生产",
-      "url": "https://www.ifanr.com/1688654?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-10T08:47:46+08:00",
-      "summary": "· 曝苹果调整 iOS 28 开发节奏，首阶段留出六周探索功能 · 谷歌发布两套第八代 TPU 系统，分别面向长上下文和保密推理 · 迪士尼与 Adobe 达成多年合作，将为旗下 IP 定制生成模型#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "0005113402bf880e",
-      "title": "曾号称订单超百万，累计仅卖 6.3 万辆，量产不到四年的特斯拉 Cybertruck 官宣停产",
-      "url": "https://www.ifanr.com/1688639?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-10T08:45:56+08:00",
-      "summary": "长得像未来，但没能活到未来。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "61f5c190c64ded62",
-      "title": "Edge AI Daily 早报（11月10日）",
-      "url": "https://www.tmtpost.com/8198977.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-10T08:32:31+08:00",
-      "summary": "英伟达董事会就CEO黄仁勋被指成为外国情报行动目标启动独立调查，黄仁勋承认个人不忠并配合调查，股价三日累计下跌约13.6%、市值蒸发超7000亿美元，亚洲供应链同步重挫——SK海力士跌11.7%、台积电跌8.5%，市场重估关键人依赖与治理折价。"
-    },
-    {
-      "id": "20d718fb9cef924e",
-      "title": "全球视野下的社会力量支持基础研究：从\"补位\"到\"共建\"",
-      "url": "https://www.tmtpost.com/8197977.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-10T08:30:00+08:00",
-      "summary": "社会力量不是基础研究资助的\"锦上添花\"，而是多元化投入格局中不可或缺的结构性支柱。"
-    },
-    {
-      "id": "0fe1ff6beb440ecd",
-      "title": "派早报：火山引擎发布 Seedream 5.5，苹果研究团队用仿真训练人形机器人等",
-      "url": "https://sspai.com/post/118854",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-10T08:24:40+08:00",
-      "summary": "少数派的近期动态我们已开设专页，汇总展示「优秀作者评选」奖项及结果。「优秀作者评选」是编辑部自2023年起实行的机制，于每季度结束后，评选该季度贡献突出的现有作者，以及涌现出的有潜力新作者。获奖者会获 ...查看全文"
-    },
-    {
-      "id": "d8bc291c6be6a8fd",
-      "title": "ChatGPT 占全球 AI 聊天流量超 81%；iOS 27.3 曝光 Siri「个人记忆系统」；传玛莎拉蒂+尊界合作新车曝光｜极客早知道",
-      "url": "http://www.geekpark.net/news/373736",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-10T08:19:15+08:00",
-      "summary": "8 天从零搓出操作系统：Anthropic 最强 Claude Fable / Mythos 5.2 AI 模型登场，API 调用费下降 20%11 月 10 日消息，Anthropic 昨日（11 月 9 日）官宣推出 Claude Fable 5.2 和 Claude Mythos 5.2，两款模型基于同一底层模型，前者面向普通用户并内置网络安全与生物安全防护，后者则面向通过审核的网络安全和生命科学机构开放，用于高风险的专业应用。定价方面，Claude Fable 5.2 每 100 万词元（Token）输入费用为 8 美元（IT 之家注：现汇率约合 53.4 元人民币），每 100 万词"
-    },
-    {
-      "id": "1b712a30988160ea",
-      "title": "【钛晨报】“星云星座计划”发布，中国太空算力网加快部署；对冲基金以史上最快的速度之一抛售全球科技股；谷歌推出两款新TPU芯片，加码与英伟达竞争",
-      "url": "https://www.tmtpost.com/8198851.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-10T07:20:00+08:00",
-      "summary": "中国10月CPI同比上涨0.7%，环比持平；李强签署国务院令，公布《中医药传统知识保护条例》；字节跳动发布豆包图像模型Seedream 5.5；英伟达宣布对多家韩国AI初创企业投资计划；媒体：黄仁勋或被英伟达免职，尚未指定接班人；AMD：第五代EPYC处理器为谷歌TPU 8tx提供主机基础设施"
-    },
-    {
-      "id": "a20d0c93192b6cad",
-      "title": "刚刚，Claude Fable 5.2 登顶世界第一，一夜斩杀 Opus 5.5",
-      "url": "https://www.ifanr.com/1688605?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-10T06:54:06+08:00",
-      "summary": "全球最强模型再次易主#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "940a2805b45b99b2",
-      "title": "玛莎拉蒂将与尊界联合造车，首发车型或为双门 GT，明年正式量产",
-      "url": "https://www.ifanr.com/1688586?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-09T22:56:35+08:00",
-      "summary": "中国车企买标充门面的时代已经过去了。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "81bf2dec37184a8f",
-      "title": "火星发现存在活火山的证据",
-      "url": "https://www.solidot.org/story?sid=85841",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-09T21:19:02+08:00",
-      "summary": "科学家将通常由岩浆产生的气体证据与在火星表面新发现的裂缝联系起来，指出火星可能存在火山活动。这一发现可谓寻找生命过程中的好消息，因为要使微生物免受火星表面严寒温度的侵害，就需要持续的热源。科学家已发现火星在过去几百万年间存在火山活动的证据，地震活动也暗示其中一些火山可能仍然活跃，但此前从未发现过熔岩流动或喷发的证据。2019 年，欧空局“微量气体火星轨道器”在火星大气中探测到了氯化氢的存在。这种气体在地球上通常与岩浆喷口相关联，因此，研究人员想知道火星上是否也存在类似情况。为了进一步探究，波兰研究人员分析了仅有的少量气体数据以及新拍摄的火星表面照片。他们成功将火星阿尔巴山地区近期出现的狭窄裂缝"
-    },
-    {
-      "id": "30200c75a9026188",
-      "title": "世界大城市都在沉降",
-      "url": "https://www.solidot.org/story?sid=85840",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-09T21:08:27+08:00",
-      "summary": "北大 Lijun Wang 等人在《Nature Cities》期刊上发表了一篇论文，利用卫星雷达对地面微小位移的测量分析了全世界人口超过百万的 465 座城市城市的地面沉降。数据显示，10 座地面沉降最严重的城市分别是：墨西哥的托雷翁、墨西哥城和托卢卡，巴西的弗洛里亚诺波利斯、伊朗的伊斯法罕、孟加拉国的吉大港、缅甸的仰光、印尼的棉兰和万隆，以及中国的天津。地面沉降现象在东南亚、西亚、中亚和北美地区最为严重，南美洲和非洲也出现了类似问题。地面沉降的最主要因素是抽取地下水。真正危险的是不均匀沉降。未参与这项研究的加州伯克利地球物理学家 Roland Bürgmann 指出：如果整座城市能平稳整体"
-    },
-    {
-      "id": "e6decaed54037c53",
-      "title": "30 公斤的巨鼠曾在三千万年前生活在今天的泰国",
-      "url": "https://www.solidot.org/story?sid=85839",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-09T20:41:39+08:00",
-      "summary": "科学家根据两枚化石牙齿识别出一种体重约 30 公斤的巨型啮齿动物曾在 3300 万至 3500 万年前活跃于今天的泰国南部地区。泰国矿产资源部地质学家于 2004 年在甲米省一处煤矿中发现的一枚臼齿和一枚门齿。甲米盆地此前曾出土过古代灵长类、食肉动物和有蹄类哺乳动物的化石。当时研究团队缺乏足够的证据和技术手段确定该物种的身份。二十多年后泰国、法国和加拿大的研究人员对牙齿进行详细分析，确定该动物的体重约为 30 公斤——大约相当于现存世界最大啮齿动物——水豚体重的一半。与南美洲水豚不同的是，这种史前啮齿动物属于现已灭绝的古鼠科。该物种被命名为 Yakamys sirindhornae，致敬了支持"
-    },
-    {
-      "id": "6ef0b322a9fc1179",
-      "title": "实测 Seedream5.5，豆包想把 AI 作图接进整条工作流",
-      "url": "https://www.ifanr.com/1688447?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-09T20:01:18+08:00",
-      "summary": "还有改图 100 轮都不糊#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "503fbcc3a3e1bd90",
-      "title": "*ST亿晶重整易主引爆五连板：中润光能拟入主，游资击鼓传花",
-      "url": "https://www.tmtpost.com/8198759.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-09T19:57:26+08:00",
-      "summary": "不过是又一场借题发挥的游资狂欢。"
-    },
-    {
-      "id": "4e63cc8b346aaa8c",
-      "title": "唐山工控集团投资者交流会落地上海，三大上市平台协同构筑产业发展新格局",
-      "url": "https://www.tmtpost.com/8197722.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-09T19:37:36+08:00",
-      "summary": "三家上市平台各据赛道，产业协同逻辑进一步清晰。"
-    },
-    {
-      "id": "df8eeb063fd5a614",
-      "title": "光模块龙头股价腰斩之际，天安新材拟2.5亿“追光”｜并购一线",
-      "url": "https://www.tmtpost.com/8198545.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-09T19:30:48+08:00",
-      "summary": "天安新材拟跨界。"
-    },
-    {
-      "id": "9e53e5b1fb65c991",
-      "title": "商超重拾散装零食",
-      "url": "https://www.tmtpost.com/8198256.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-09T19:04:23+08:00",
-      "summary": "商超重拾散装零食"
-    },
-    {
-      "id": "84d97c01aa91592e",
-      "title": "高盛限制交易员和银行家使用第三方 AI 智能体",
-      "url": "https://www.solidot.org/story?sid=85838",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-09T19:04:21+08:00",
-      "summary": "高盛限制交易员和银行家使用 Anthropic 的 Claude Code 和微软的 GitHub，此举主要是出于风险方面的考虑。AI 编程工具主要提供给软件工程师，以及负责交易、量化研究和软件工程等的策略师。交易员将无法再使用这些工具监控客户交易流、模拟市场走势和持仓，以及制作文字和图表。此次限制适用于能独立编写和运行代码的第三方智能体。以 Claude Code 为例，它能读取文件、编写程序并运行，通常拥有与使用者相同的权限。工程师用此类工具编写的代码通常会经过审查、测试和部署控制，然后才会投入使用。交易员编写的脚本则可能未经任何审查就被投入日常使用。使用智能体模拟仓位的交易员不太可能了解"
-    },
-    {
-      "id": "aedf969f1f8fb19a",
-      "title": "AI进不了相亲相爱一家人，怎么办？",
-      "url": "https://www.tmtpost.com/8198165.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-09T19:00:16+08:00",
-      "summary": "微信不妨学一学？"
-    },
-    {
-      "id": "58713c5c4d1b3261",
-      "title": "黄仁勋婚外情背后：黄乐的神秘履历、48亿美元芯片生意与美国政策博弈",
-      "url": "https://www.tmtpost.com/8198370.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-09T19:00:11+08:00",
-      "summary": "接下来，英伟达要查清这段关系有没有越过公司的制度边界；华盛顿则会借这场风波，重新计算黄仁勋、英伟达与美国AI政策之间的距离。"
-    },
-    {
-      "id": "10a19bd03507b443",
-      "title": "AI带得动这届双十一吗？",
-      "url": "https://www.tmtpost.com/8198668.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-09T19:00:07+08:00",
-      "summary": "AI省下的效率，还没换来电商对等的增长。"
-    },
-    {
-      "id": "a1fe8bc6737ef5a3",
-      "title": "派评 | 近期值得关注的 App",
-      "url": "https://sspai.com/post/118833",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-09T18:27:59+08:00",
-      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文"
-    },
-    {
-      "id": "5686ada2e930de62",
-      "title": "噪声污染伤害全球野生动物",
-      "url": "https://www.solidot.org/story?sid=85837",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-09T18:23:27+08:00",
-      "summary": "科学家早就知道，从喷气发动机的轰鸣到船舶螺旋桨的嗡鸣，人类活动产生的噪声会伤害动物，甚至会干扰鱼卵的正常发育。但此前人们并不清楚这一问题的普遍严重程度。一项大规模分析表明，噪声带来的影响远比研究人员预想的范围更广。研究涵盖陆地与水域共 177 个物种的数据，结果显示，人为噪声会从根本上改变动物的生理机能与行为模式，还会造成许多动物过早死亡。对野生动物而言，人为噪声绝不只是烦恼。噪声会改变鸟类的鸣叫模式，让蜘蛛心跳加速，还会迫使北极一角鲸放弃觅食下潜。总体来看，80% 的被研究物种至少有一项性状受到噪声影响而改变。对部分物种而言，噪声会改变基因表达，另一些物种的免疫功能或呼吸机能受到干扰，还有的"
-    },
-    {
-      "id": "5883c10f33efe33c",
-      "title": "英国纯电动汽车销量即将超过汽油车",
-      "url": "https://www.solidot.org/story?sid=85836",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-09T17:57:37+08:00",
-      "summary": "根据英国汽车行业组织 SMMT 的数据，10 月纯电汽车销量占英国新车的份额达到了 32%，而汽油车份额则降至 37.2%。按此趋势，英国纯电动汽车的销量将在一年内超过汽油车，甚至最早今年 12 月就能实现。10 月英国新车注册量为 152,730 辆，同比增长 5.4%，这一增长完全由插电式车型（包括纯电动和插电混动）驱动：纯电动汽车注册量激增 32.7% 达到 48,858 辆；插电混动汽车增长 30.1% 达到 22,898 辆。汽油车注册量下降 11.6% 至 56,876 辆；柴油车下降 15.9%；传统混动汽车下滑 5%。英国增长最快的汽车品牌多来自中国。10 月比亚迪注册量 6,"
-    },
-    {
-      "id": "448145336cb362c2",
-      "title": "谁家 AI 这么听劝？Seedream 5.5 爆改 iPhone Duo 界面，精准到像素级",
-      "url": "https://www.ifanr.com/1688514?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-09T17:19:02+08:00",
-      "summary": "AI 版 PS 的时代来了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
     }
   ],
   "hot": [
     {
-      "id": "64bcdaa8cf21ba50",
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "score": 275,
-      "by": "droidjj",
-      "comments": 94
+      "id": "0da0ab80707ac121",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "score": 176,
+      "by": "qznc",
+      "comments": 72
     },
     {
-      "id": "067c33ecf8e9096a",
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 1039,
-      "by": "ollin",
-      "comments": 498
+      "id": "9cf9c4e81c82ceef",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "score": 355,
+      "by": "janee",
+      "comments": 227
     },
     {
-      "id": "938c38928cf3a264",
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "score": 82,
-      "by": "datruck",
-      "comments": 31
-    },
-    {
-      "id": "33e92f19b0d349c5",
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "score": 48,
-      "by": "signa11",
-      "comments": 9
-    },
-    {
-      "id": "fbf2b9794365dd18",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "id": "d912ad5cdcc14d8a",
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
       "score": 341,
-      "by": "tptacek",
-      "comments": 132
+      "by": "jeswin",
+      "comments": 123
     },
     {
-      "id": "19fa50af4f477c55",
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "score": 125,
-      "by": "tech234a",
-      "comments": 20
+      "id": "1f29fc285c5f7250",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "score": 65,
+      "by": "walterbell",
+      "comments": 49
     },
     {
-      "id": "957e157ee6eb6c56",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 861,
-      "by": "encyclopedism",
-      "comments": 566
+      "id": "7a060c3a77064ac0",
+      "title": "Stolen ebike recovery, the FLIT way",
+      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "score": 58,
+      "by": "mark_undoio",
+      "comments": 39
     },
     {
-      "id": "d27a4e6aeef6dfcc",
-      "title": "The 10 Levels of Shader Math",
-      "url": "https://fragcoord.xyz/t/tf1bv2g5",
-      "score": 28,
-      "by": "azhenley",
-      "comments": 3
+      "id": "94c159e952c4c9d3",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "score": 1151,
+      "by": "charlieok",
+      "comments": 447
     },
     {
-      "id": "00a1f792a003691b",
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "score": 395,
-      "by": "lnivlac",
-      "comments": 93
+      "id": "77f86c25abcc0982",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "score": 121,
+      "by": "toomuchtodo",
+      "comments": 59
     },
     {
-      "id": "2c98555e217f7a35",
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 453,
-      "by": "vinhnx",
+      "id": "efa9092357c5c8af",
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "score": 25,
+      "by": "tee-es-gee",
+      "comments": 5
+    },
+    {
+      "id": "5b9d63513e4fd86d",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "score": 259,
+      "by": "wondersky",
       "comments": 151
     },
     {
-      "id": "21726565338f450c",
-      "title": "Building a networking switch ASIC chip",
-      "url": "https://essenceia.github.io/projects/expresso/",
-      "score": 39,
-      "by": "TanZeng",
+      "id": "ef40c81f3c804bf9",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "score": 60,
+      "by": "romania1",
+      "comments": 20
+    },
+    {
+      "id": "82424c3794021b20",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "score": 207,
+      "by": "LaurensBER",
+      "comments": 73
+    },
+    {
+      "id": "4d1de086e21f7270",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "score": 7,
+      "by": "hyperknot",
+      "comments": 0
+    },
+    {
+      "id": "98a5772b3e20c4dd",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "score": 190,
+      "by": "wondersky",
+      "comments": 44
+    },
+    {
+      "id": "70d7dec4dab319dc",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "score": 476,
+      "by": "akka47",
+      "comments": 231
+    },
+    {
+      "id": "0b8518f8b6c7b453",
+      "title": "Toaster – Turns whatever’s playing into live Strudel code",
+      "url": "https://toaster.locust.lol",
+      "score": 116,
+      "by": "Aryon111",
+      "comments": 18
+    },
+    {
+      "id": "2f6d99bf03c130f4",
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "score": 43,
+      "by": "ai2l",
+      "comments": 0
+    },
+    {
+      "id": "5a0b098236a800ad",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "score": 264,
+      "by": "testemailfordg2",
+      "comments": 105
+    },
+    {
+      "id": "0e3da3c926d74f6a",
+      "title": "A better description of LSM trees",
+      "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+      "score": 40,
+      "by": "aray07",
+      "comments": 2
+    },
+    {
+      "id": "2a8357bc48bc6626",
+      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+      "score": 33,
+      "by": "notinvariant",
+      "comments": 2
+    },
+    {
+      "id": "194a3d2f018f94a9",
+      "title": "Oranges (2002)",
+      "url": "https://zefrank.com/oranges/",
+      "score": 7,
+      "by": "colinprince",
       "comments": 1
-    },
-    {
-      "id": "0c4951b4350953ac",
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "url": "https://daemonless.io/",
-      "score": 46,
-      "by": "mr_person",
-      "comments": 4
-    },
-    {
-      "id": "06355d52770795f9",
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "score": 170,
-      "by": "Brajeshwar",
-      "comments": 140
-    },
-    {
-      "id": "34e7c80a0b00a1d3",
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "score": 359,
-      "by": "mpweiher",
-      "comments": 328
-    },
-    {
-      "id": "a04c3e9deb23e784",
-      "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
-      "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
-      "score": 65,
-      "by": "bryanrasmussen",
-      "comments": 12
-    },
-    {
-      "id": "8691131f134e9623",
-      "title": "Ask HN: I'm burned out",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "score": 861,
-      "by": "allanmacgregor",
-      "comments": 473
-    },
-    {
-      "id": "e5a09cd91b5c64f1",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "score": 175,
-      "by": "qainsights",
-      "comments": 51
-    },
-    {
-      "id": "f1103c76624bfadb",
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "score": 138,
-      "by": "tosh",
-      "comments": 292
-    },
-    {
-      "id": "eafc71f1cbccbb13",
-      "title": "The New Autodidacts",
-      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-      "score": 168,
-      "by": "samclemens",
-      "comments": 66
-    },
-    {
-      "id": "1cd26fa305adc296",
-      "title": "Plasma physics progress towards fusion energy",
-      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-      "score": 151,
-      "by": "sam",
-      "comments": 124
     }
   ],
   "sources_ok": [
@@ -8191,8 +8065,8 @@
   ],
   "sources_failed": [
     "36氪",
-    "虎嗅:HTTPError",
-    "极客公园:ReadTimeout"
+    "虎嗅:ReadTimeout",
+    "极客公园:ConnectionError"
   ],
-  "total": 891
+  "total": 877
 }
