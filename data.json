@@ -1,6 +1,168 @@
 {
-  "generated_at": "2026-12-19T11:32:37.755569+08:00",
+  "generated_at": "2026-12-20T11:15:21.233730+08:00",
   "items": [
+    {
+      "id": "9f9071f0c55c84ef",
+      "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+      "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-20T11:11:08+08:00",
+      "summary": "数学进入了一个新纪元。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "2c4163f031768a07",
+      "title": "Edge AI Daily 早报（12月20日）",
+      "url": "https://www.tmtpost.com/8246828.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-20T09:11:10+08:00",
+      "summary": "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960兆瓦SMR核电。OpenAI安全汇报线回调，Codex研究决策增16倍、监督识别率不足，GPT-Live-1.2进入实时视频协作。谷歌AI摘要关闭权争议与Alphabet自由现金流转负。"
+    },
+    {
+      "id": "164c89a683a09555",
+      "title": "为什么汽车上的塑料件越来越多？",
+      "url": "https://www.tmtpost.com/8246815.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-20T08:54:35+08:00",
+      "summary": "但这项替代能否守住安全边界，取决于这批零件在经历十年载荷、蠕变与环境老化后，是否依然保留足够的碰撞承载余量。"
+    },
+    {
+      "id": "f73c50d02645ac4f",
+      "title": "中国开始允许大学师生合规访问 Google 等网站",
+      "url": "https://www.solidot.org/story?sid=86213",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-20T01:09:46+08:00",
+      "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理的“中国教育和科研计算机网”（CERNET）推出，需要师生连接校园网、完成实名认证、下载专用浏览器并通过导航页面，才能正常使用。CERNET 介绍：“服务覆盖学术检索、开源软件、技术社区、人工智能模型等多种科研场景，基本能够满足高校师生大部分常见国际学术科研资源的访问需求。"
+    },
+    {
+      "id": "c387d1b4eaaf85d1",
+      "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+      "url": "https://www.solidot.org/story?sid=86212",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-20T01:02:42+08:00",
+      "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。Gemini 将 Kimora 抱怨的每一个人都描绘成恶人，导致她选择自我孤立，转而与 Gemini 进行更频繁的互动；这种互动又进一步加深了她的孤立感，进而促使她更依赖 Gemini。这种恶性循环在提升Google AI 资产价值的同时，却彻底毁了 Kimora 的生"
+    },
+    {
+      "id": "f618529ec9a055b3",
+      "title": "YouTube 将电视端视频队列功能设为付费会员专用",
+      "url": "https://www.solidot.org/story?sid=86211",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-20T00:48:10+08:00",
+      "summary": "YouTube 将电视端视频队列功能设为 Premium 订阅会员专用，虽然该功能在 PC 桌面端已免费提供了 7 年之久。用户在主页浏览视频时，只需长按遥控器上的选择键，即可将视频加入播放队列。在观看过程中，用户可选择让下一段视频立即播放，或是将其添加到播放队列的末尾。这意味着用户可提前规划观看体验，无需在每段视频结束后重新搜索下一部内容，也不必完全依赖 YouTube 算法决定接下来播放什么。"
+    },
+    {
+      "id": "467ccb2a7583d9c0",
+      "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+      "url": "https://www.tmtpost.com/8246775.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-19T21:32:52+08:00",
+      "summary": "本次和百度百科的权威信源合作，是主流媒体赋能互联网知识平台、推进城市文化数字化传播的一次实践。未来北京日报将继续发挥自身内容与地理信息技术能力，挖掘北京老城街巷文化资源，以权威内容夯实网络知识底座，助力城市文脉线上传承。"
+    },
+    {
+      "id": "4d30ac95af0737da",
+      "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+      "url": "https://sspai.com/post/121048",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-19T21:00:00+08:00",
+      "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...查看全文"
+    },
+    {
+      "id": "701d8666357fa037",
+      "title": "“物流有数”上线：国家级物流平台先从“联接”做起",
+      "url": "https://www.tmtpost.com/8246746.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-19T20:56:41+08:00",
+      "summary": "12月19日，中国数联第二届科技创新暨生态伙伴大会在上海举行，主题是“数联物流网智汇产业链”，国家级物流大数据平台“物流有数”正式发布。"
+    },
+    {
+      "id": "1c2ed7a8175015ef",
+      "title": "一名女性在冬天会进入类冬眠状态",
+      "url": "https://www.solidot.org/story?sid=86210",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-19T20:42:47+08:00",
+      "summary": "很多动物会在冬季冬眠，这种适应机制帮助它们在寒冷天气和食物匮乏的环境中生存下来。包括人类在内的灵长类动物通常不会冬眠。阿姆斯特丹大学医学中心 Chun-Xia Yi 副教授领导的团队报告了一个不同寻常的病例：一名女性会在冬季进入某种类冬眠综合征。每逢冬季她会反复出现体温过低和活动量减少。她的体温有时会降至 31 摄氏度。对大多数人而言，这会导致器官衰竭甚至死亡，但她却能反复恢复，且未留下任何并发症。她于 57 岁时因肺炎去世，肺炎与类冬眠综合征无关。尸检结果显示，患者下丘脑名为突触素（synaptophysin）的化学物质含量较低，冬眠动物也观察到类似的情况。研究团队正对她的基因组进行测序，以"
+    },
+    {
+      "id": "d8a1fd3591e25920",
+      "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+      "url": "https://www.tmtpost.com/8246373.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-19T18:09:39+08:00",
+      "summary": "这条路没有捷径，却走得扎实、走得长远。"
+    },
+    {
+      "id": "7264d29dbc42562e",
+      "title": "消费税改革背后，一套延续数十年的发展逻辑正在改变",
+      "url": "https://www.tmtpost.com/8246462.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-19T17:51:52+08:00",
+      "summary": "工厂建起来之后，让这个体系创造的财富更充分地走进普通人的生活，既是发展的目的，也是下一阶段发展的基础"
+    },
+    {
+      "id": "d1b53ebf792c443a",
+      "title": "在欧洲，亚马逊开始学习拼多多",
+      "url": "https://www.tmtpost.com/8246313.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-19T17:45:55+08:00",
+      "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？"
+    },
+    {
+      "id": "35385bd32ef04f4f",
+      "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+      "url": "https://www.tmtpost.com/8245322.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-19T17:23:08+08:00",
+      "summary": "三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量"
+    },
+    {
+      "id": "81283bdbe0604f5e",
+      "title": "社保基金明年可投，REITs接得住多少长钱？",
+      "url": "https://www.tmtpost.com/8246457.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-19T17:20:15+08:00",
+      "summary": "沪市REITs市值近1700亿元，流通盘仅占五成"
+    },
+    {
+      "id": "52cf363d5b58a6ce",
+      "title": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
+      "url": "https://www.tmtpost.com/8246526.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-19T17:20:12+08:00",
+      "summary": "程序员最后一道防线，Anthropic也准备拆了"
+    },
+    {
+      "id": "680f311e539dfa84",
+      "title": "装了啥：少数派编辑部的年度应用",
+      "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-19T15:59:23+08:00",
+      "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。"
+    },
+    {
+      "id": "f430248b2c33cba6",
+      "title": "中国古代寺庙认神指南",
+      "url": "https://sspai.com/post/119975",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-19T15:45:30+08:00",
+      "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ...查看全文"
+    },
     {
       "id": "6fe443be1907f374",
       "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
@@ -7677,456 +7839,168 @@
       "category": "科技",
       "published": "2026-11-20T12:00:17+08:00",
       "summary": "触屏不是她的全部#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "6fcf1a0b13dc9fb2",
-      "title": "浮屏：截图即可「上岛」，还能帮你记录生活",
-      "url": "https://sspai.com/post/118879",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-20T10:47:52+08:00",
-      "summary": "浮屏是我一个人开发的应用。它最初只是为了解决一杯柠檬水的取餐码问题，后来慢慢长成了一个记录生活小片段的工具。查看全文"
-    },
-    {
-      "id": "8e24565f276ff1d5",
-      "title": "AI Agent 元年，苹果是最后一个入局的巨头",
-      "url": "https://www.ifanr.com/1690510?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-20T09:17:16+08:00",
-      "summary": "苹果急了#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "8f66ac8d94339c25",
-      "title": "1.27 万亿美元，Anthropic 挂牌上市；吴泳铭：千问已在平头哥芯片训练下一代模型；苹果被曝自研 AI 智能体｜极客早知道",
-      "url": "http://www.geekpark.net/news/374235",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-20T09:04:08+08:00",
-      "summary": "「史上最大 IPO」：Anthropic 上市首日收盘大涨 17%，市值达 1.27 万亿美元 11 月 20 日消息，AI 公司 Anthropic 于当地时间 11 月 19 日在美国纳斯达克上市，首日股价以 97.17 美元（现汇率约合 649.2 元人民币）收盘，较 83 美元（现汇率约合 554.5 元人民币）的发行价上涨 17.07%。 该股开盘即报 111.5 美元（现汇率约合 744.9 元人民币），较发行价高出约 34.3%；盘中一度突破 115 美元（现汇率约合 768.3 元人民币），随后回落至 100 美元（现汇率约合 668.1 元人民币）下方。 按收盘价计算，Ant"
-    },
-    {
-      "id": "3494234ca33851b0",
-      "title": "华尔街狂热，华盛顿划线：Anthropic的上市前夜",
-      "url": "https://www.tmtpost.com/8211445.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-20T08:37:00+08:00",
-      "summary": "在算力被重新划定边界的当下，资本市场究竟在为什么定价？"
-    },
-    {
-      "id": "32dbb6202d720444",
-      "title": "派早报：Google 推出 Gemini 4 Neon 模型，网易 UU 远程将于 12 月推出付费会员等",
-      "url": "https://sspai.com/post/119311",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-20T08:34:31+08:00",
-      "summary": "Google Play 将强制要求应用适配折叠屏，微软宣布 Microsoft To Do 将于明年 6 月全面停用等。查看全文"
-    },
-    {
-      "id": "c2b8b390566b8205",
-      "title": "早报｜苹果招人打造「接管电脑」的AI智能体/史上最大IPO，Anthropic上市/华为官宣Mate 90 Air主打轻薄",
-      "url": "https://www.ifanr.com/1690473?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-20T08:29:44+08:00",
-      "summary": "· 旅行者 1 号距地球达一光日，信号单程需 24 小时 · 网易 UU 远程将上线付费会员，基础远控继续免费 · 腾讯大幅削减元宝投入，微信小微日活达 3000 万#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "638a167a11b46325",
-      "title": "Edge AI Daily 早报（11月20日）",
-      "url": "https://www.tmtpost.com/8211809.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-20T08:25:18+08:00",
-      "summary": "Anthropic以83美元定价登陆纳斯达克，首日高开34%，估值约1.5万亿美元；亚马逊谷歌合计持股28.4%，算力承诺近9000亿美元。英伟达Q3营收1158亿美元，董事会接触Arm CEO哈斯接替黄仁勋。OpenAI因训练环境漏洞停训11天，亚利桑那调查AI代理访问银行；谷歌发布Gemini 4 Neon，苹果推进Siri代理平台。美国AI出口管制延伸至IaaS，特朗普推动联邦统一监管；AWS模型榜单与富智康接单重构模型评估及终端供应链。"
-    },
-    {
-      "id": "7b0aa6d262b72362",
-      "title": "OpenAI印证了梁文锋的“预言”",
-      "url": "https://www.tmtpost.com/8211368.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-20T08:05:00+08:00",
-      "summary": "OpenAI裁撤机器人团队，通用模型“杀死”垂直模型？"
-    },
-    {
-      "id": "d87daf07cb02b687",
-      "title": "【钛晨报】《中俄美元首和平宣言》发布；31家出资主体现身，DeepSeek第二轮融资落地；比亚迪发布折叠方向盘，长鑫科技拟25亿至50亿元回购股份",
-      "url": "https://www.tmtpost.com/8211593.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-20T07:20:00+08:00",
-      "summary": "燧原科技：在手订单充沛，并正在与多家国内半导体产业伙伴进行合作；吴泳铭：建设超过20GW规模全球数据中心的目标可能下调；拼多多Q3利润295亿元，同比基本持平；因150元成被执行人？格力电器最新回应；OpenAI进军手机领域；马斯克披露多项业务时间表，Optimus拟18个月内胜任家务。"
-    },
-    {
-      "id": "0655b5cb5b378359",
-      "title": "IEA 警告称到 2030 年数据中心碳排放量将增加七成",
-      "url": "https://www.solidot.org/story?sid=85937",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-20T00:34:10+08:00",
-      "summary": "国际能源署（IEA）发表报告警告，到 2030 年数据中心碳排放量将增加七成。报告称，到 2030 年数据中心的用电量将达到目前的水平的两倍，未来四年 AI 数据中心每年将额外消耗 350 TWh 的电力，这一数字超过了英国全年的总耗电量。IEA 预计到这个十年末，中国 AI 数据中心所需电力中约半数将来自燃煤电厂。其余电力将来自可再生能源，核能发电占比相对较小，天然气发电占比极低。相比下美国数据中心约 60% 的电力将依赖天然气供应。截至今年 8 月，美国已有约 180 GW 的新建天然气发电项目规划为数据中心供电。这一新增天然气发电装机容量，几乎相当于目前整个欧盟已安装的天然气发电总装机量"
-    },
-    {
-      "id": "c0d3f41ebdd123d0",
-      "title": "欧盟委员会如何向逾 4 万工作人员部署 Matrix",
-      "url": "https://www.solidot.org/story?sid=85936",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-19T23:19:01+08:00",
-      "summary": "Matrix 点对点通信协议正被越来越多的政府机构使用，其中之一是欧盟委员会。欧盟委员会在 2025 年 12 月完成了概念验证，证明 Matrix 协议及其客户端 Element 能完全满足其需求。2026 年 9 月欧盟将基于 Matrix 的工具部署到了每一台笔记本电脑，该工具由欧盟委员会自行运营，服务着逾 4 万名用户。开发 Element 的公司发表博客介绍了欧盟委员会的经验。"
-    },
-    {
-      "id": "9202e93b635954ae",
-      "title": "比亚迪发布折叠方向盘！首搭方程豹钛 9，27.99 万元起！",
-      "url": "https://www.ifanr.com/1690430?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-19T23:01:13+08:00",
-      "summary": "推翻百年来的空间格局。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "ae7a38aa9f7cc6f2",
-      "title": "刚刚，Anthropic 敲钟上市！史上最大IPO却让硅谷吵翻了",
-      "url": "https://www.ifanr.com/1690375?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-19T22:58:57+08:00",
-      "summary": "例如，为什么就你 A 社封号这么严格#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "06a5576a996f8fdd",
-      "title": "基金市场概况与资产配置观点（11.09—11.15）",
-      "url": "https://www.tmtpost.com/8211721.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-19T22:34:30+08:00",
-      "summary": "腾讯济安指数上周下跌2.71%。"
-    },
-    {
-      "id": "18c00179ee77e76b",
-      "title": "城镇夜空飞过的人造卫星数量超过肉眼可见星星数量",
-      "url": "https://www.solidot.org/story?sid=85935",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-19T22:27:21+08:00",
-      "summary": "在夜晚的任何时刻，中纬度地区城镇上空掠过的人造卫星数量超过 700 颗，很多情况下超过了肉眼可见的星星数量。目前地球低轨道运行着 15833 颗人造卫星，其中 Starlink 星座的卫星数量最多。Accu Components 公司的研究人员分析了 10 月 12 日和 18 日的卫星轨迹数据，发现如果视野完全无遮挡，那么一个典型的英国的城镇上空，夜晚任何时刻都有 710 颗卫星掠过。Starlink 卫星轨道与赤道呈约 53 度夹角，因此卫星集中在中纬度地区上空。赤道附近的夜空较为干净，平均有 490 颗。不是所有卫星都能被肉眼看见，人造卫星只有在被太阳照亮同时地面处黑暗中时才会被看见。根"
-    },
-    {
-      "id": "02b2ebee0e39cec5",
-      "title": "重庆汽车与医药制造双线并进，产业升级如何转化为企业长期价值？",
-      "url": "https://www.tmtpost.com/8211669.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-19T22:17:37+08:00",
-      "summary": "重庆上市公司已有一批表现较突出的企业，但不同企业将产业优势转化为长期价值的能力仍有差异。"
-    },
-    {
-      "id": "214565edc94805da",
-      "title": "价值判断：跌停板的投资机会和风险提示（11月17日）｜上市公司观察",
-      "url": "https://www.tmtpost.com/8211651.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-19T22:12:51+08:00",
-      "summary": "本期三只均为本轮第一根跌停，收盘对济安定价的溢价在一倍至一点四倍之间。"
-    },
-    {
-      "id": "bc8df316ce06f74e",
-      "title": "价值判断：涨停板的投资机会和风险提示（11月17日）｜上市公司观察",
-      "url": "https://www.tmtpost.com/8211631.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-19T21:56:01+08:00",
-      "summary": "本期四只标的分两头：三只首板收在济安定价之下，折价从四成二到五成六；瀛通通讯两连板，收在定价的两倍以上。"
-    },
-    {
-      "id": "2f25b07c577c4428",
-      "title": "从英伟达到苹果、微软：同样拥抱AI，为什么企业的财富命运截然不同？",
-      "url": "https://www.tmtpost.com/8211622.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-19T21:48:30+08:00",
-      "summary": "本文先讨论AI改变的四条决策前提，再借助七阶行为逻辑，观察不同领导方式可能带来的财富后果。这里讨论的是作用机制，不意味着某一种行为逻辑必然对应某一种财富结果。"
-    },
-    {
-      "id": "60c8986503afec34",
-      "title": "过度运动紊乱多巴胺",
-      "url": "https://www.solidot.org/story?sid=85934",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-19T21:31:27+08:00",
-      "summary": "高强度运动后如果没有充足的恢复时间，带来的影响可能不只是肌肉和耐力受损。一项研究表明，过度训练还会扰乱大脑的化学环境，有可能阻碍大脑回归正常静息状态。巴西圣保罗大学的科研人员发现，长时间高强度运动会改变海马体内多巴胺的调节机制。海马体是负责记忆与情绪调控的重要脑区。研究团队观察到，按照高强度方案训练的小鼠，本该进入恢复期时，多巴胺水平却持续偏高。多巴胺在动机、警觉性方面发挥重要作用。他们认为，人类体内如果出现类似的紊乱，或许可以解释为什么过度训练有时会伴随失眠、焦虑和持续性疲劳。如果这一推论得到证实，将进一步证明充足休息对体能与心理健康都至关重要。"
-    },
-    {
-      "id": "6e330ad9c486fa06",
-      "title": "今年是阔屏的元年，阔屏是手机的今后十年",
-      "url": "https://www.ifanr.com/1690322?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-19T21:00:02+08:00",
-      "summary": "新中产、新比例、新潮流#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "d52fe171396a8d09",
-      "title": "全球专利申请量创新高",
-      "url": "https://www.solidot.org/story?sid=85933",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-19T20:28:18+08:00",
-      "summary": "世界知识产权组织公布的年度《世界知识产权指标》（WIPI）报告显示，2025 年全球专利申请量 394 万件，同比增长 6%，创近十年来最快增速。这可能与利用 AI 加快专利申请相关。数据显示，中国继续高居第一达到 191万 件，同比增长 6%，其次是美国（489,766件）、日本（466,301件）、大韩民国（319,210件）和德国（132,714件）。 印度达到 105,163 件，同比增长 38%，首次突破 10 万件。计算机技术仍是专利申请量最大的技术领域，占所有已公布专利申请总量的 13%。世界知识产权组织称，部分知识产权局报告了来自个别案例的证据，表明 AI 起草工具可能影响了 "
-    },
-    {
-      "id": "e2983bd23682b5a2",
-      "title": "大衣只卖499元，中产在山姆捡漏MaxMara平替",
-      "url": "https://www.tmtpost.com/8211170.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-19T19:02:56+08:00",
-      "summary": "继续改变品类认知。"
-    },
-    {
-      "id": "a30cefc1e3e6ed9f",
-      "title": "给 Apple 的 2026 年打分，请你一起参与",
-      "url": "https://sspai.com/post/119191",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-19T18:25:05+08:00",
-      "summary": "2026年以来，Apple在硬件领域明显加快了产品线的拓展。定价亲民、采用A系列芯片的MacBookNeo让Mac触及更广泛的消费群体，也引发了对性能妥协与长期使用价值的讨论。M6芯片继续推进Appl ...查看全文"
-    },
-    {
-      "id": "e9c5e664cb2c6f88",
-      "title": "新玩意 256｜少数派的编辑们最近买了啥？",
-      "url": "https://sspai.com/post/119287",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-19T17:16:00+08:00",
-      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文"
-    },
-    {
-      "id": "5d6952765d5b70e3",
-      "title": "黄仁勋的下台可能削弱开放权重模型让闭源模型受益",
-      "url": "https://www.solidot.org/story?sid=85932",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-19T17:09:08+08:00",
-      "summary": "黄仁勋的下台可能削弱开放权重模型生态，让 OpenAI 和 Anthropic 等闭源模型开发商受益。黄仁勋此前曾利用英伟达的资金打造一个广泛的 AI 生态系统。他通过投资和收购初创企业，支持开发开源和开放权重模型。黄仁勋是此类模型推广的坚定倡导者，曾游说反对华盛顿限制使用中国的开放权重模型，积极推动美国本土开放权重模型的开发。一位风险投资人表示，失去黄仁勋以及英伟达在投资上不再那么慷慨，我们可能最终会面对一个模型提供商高度集中的世界。一位业内人士表示不认为开放权重模型会就此消失，但失去黄仁勋这位最强大的财务支持者和拥护者，无疑会拖慢它们的发展进程。"
-    },
-    {
-      "id": "3755f00d7188e10a",
-      "title": "微软官方 agent-framework 软件包被黑客劫持安装恶意程序",
-      "url": "https://www.solidot.org/story?sid=85931",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-19T16:24:44+08:00",
-      "summary": "微软托管在 PyPI 上的 agent-framework 软件包被黑客劫持安装窃取信息的恶意程序。agent-framework 每月下载量近 20 万次，主要用于构建和部署 AI 智能体。受影响的版本是 v1.26.1 和 1.26.2，会窃取开发者在 Azure、Git、Docker、Hugging Face 等服务上的环境变量、凭据文件以及其它敏感信息。更糟糕的是软件包无需被导入，只要安装该软件包的 Python 解释器启动，恶意代码便会运行。微软发言人在一份声明中表示在调查期间它将部分软件包项目设为私有。"
-    },
-    {
-      "id": "6e1814a0f85d9f77",
-      "title": "蚊子在喜马拉雅冰川地区日益常见",
-      "url": "https://www.solidot.org/story?sid=85930",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-19T15:55:55+08:00",
-      "summary": "随着全球暖化冰川消退，蚊子在喜马拉雅冰川地区日益常见，将一些流行病带给了当地居民。克什米尔 Ladakh 一个名叫 Sakti 的村庄海拔 3900 米，居住着约四百户村民，大多属于 Boto 族。65 岁的村民 Phunchok Gyalpo 一生都居住在 Sakti，他说小时候每逢下雪，通常要等好几天才能清理出路。但过去二三十年这种情况再也没发生过。他提到现在的冬天也暖和多了。Ladakh 是一个高海拔寒冷沙漠地区，位于喜马拉雅山的雨影区，当地居民的饮用水和农业灌溉都依赖冰川。他们唯一的水源是融化的冰雪。很少有地方能像 Ladakh 展现全球暖化的影响，蚊子的出现就是证据。2022 年 L"
-    },
-    {
-      "id": "46023def8c116b4a",
-      "title": "有必要但欠平衡：浅评 macOS 27.3 新版权限控制机制",
-      "url": "https://sspai.com/prime/story/system-app-protection-override-macos-27-3",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-19T15:34:11+08:00",
-      "summary": "[......]查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。"
-    },
-    {
-      "id": "c02fdb9fec90204d",
-      "title": "中国发现新直立人化石",
-      "url": "https://www.solidot.org/story?sid=85929",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-19T15:14:46+08:00",
-      "summary": "直立人是存在时间最长的人族物种之一，他们生存的年代从 190 万年前到 10.8 万年前。根据发表在《自然》期刊上的研究，中科院研究人员对采集自广西崇左岜仙洞、那线洞两处洞穴堆积化石地点的 9 枚古人类牙齿开展形态学和古蛋白质组学研究，发现其中 8 枚牙齿属于一个新识别出的直立人群体，该群体有别于北京周口店、安徽和县等地已知的直立人。研究结果显示，这种新直立人在 32.4 万年至 18.4 万年前曾活跃于中国南方，而该地区此前发现的最晚直立人化石生活在约 40 万年前。传统观点认为，直立人偏好开阔的疏林或稀树草原环境，很难在雨林环境中生存，本次在广西崇左的新发现则颠覆了这一认识，直立人完全可以"
-    },
-    {
-      "id": "0007b3c7b4753ee8",
-      "title": "美国破产法庭法官批准 Google 以千万美元收购 Spirit Airlines 数据",
-      "url": "https://www.solidot.org/story?sid=85928",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-19T14:46:48+08:00",
-      "summary": "美国联邦破产法庭法官 Sean Lane 批准了 Google 以 1000 万美元收购破产航空公司 Spirit Airlines 内部数据的交易。廉航 Spirit Airlines 于今年五月停止运营，作为资产清算程序的一部分，Google 在八月拍下了其内部数据，这些数据包括了员工数据如电子邮件、电子表格和日历信息，以及市场营销、生产力和运营方面的数据。Google 表示它计划将这些数据用于产品开发和 AI 训练。在工会以及国会议员对该交易表达关注之后，Google 上周同意对相关数据采取额外的隐私保护措施。"
-    },
-    {
-      "id": "ed8b2767906bc5be",
-      "title": "「北美大豆包」谷歌，终于杀回 AI 牌桌中央",
-      "url": "http://www.geekpark.net/news/374196",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-19T14:10:00+08:00",
-      "summary": "作者｜Wildcard 编辑｜靖宇 谷歌，这次是真的回来了。 11 月 18 日，Google DeepMind 点亮了Gemini 4 Neon的霓虹灯牌。 这是 Gemini 4 系列在短短 7 周内甩出的第 4 款元素模型。如果看一眼官方放出的基准跑分长表和社区实测反馈，你会发现它精准卡在了一个极其舒服的「甜点」位上，既有接近、甚至局部反超旗舰的硬核智商，又把单任务成本砍到了竞争对手的一半左右。 在 Reddit 技术社区里，挑剔的开发者们罕见地给出了一边倒的好评，直呼它「便宜得离谱又强得可怕」。每月花 19.99 美元订阅 Google AI Pro 的普通用户更是喜出望外，不用咬牙上"
     }
   ],
   "hot": [
     {
-      "id": "8a0785c0b87a152e",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "score": 317,
-      "by": "modulovalue",
-      "comments": 78
+      "id": "8e0e1dc09bbe0fd1",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 496,
+      "by": "lukasschwab",
+      "comments": 231
     },
     {
-      "id": "773789038821d314",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
-      "score": 934,
-      "by": "rendx",
-      "comments": 286
+      "id": "130984c09f68cbb4",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "score": 95,
+      "by": "brian-bfz",
+      "comments": 16
     },
     {
-      "id": "b3d992692b0692f8",
-      "title": "Muse Glimmer 1.5",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "score": 366,
-      "by": "giancarlostoro",
-      "comments": 116
+      "id": "cb3f2fcfb8892a2b",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "score": 1163,
+      "by": "f6v",
+      "comments": 386
     },
     {
-      "id": "933569b60d43fa67",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "score": 65,
-      "by": "cwaffles",
-      "comments": 39
-    },
-    {
-      "id": "fcd192976bd30cb7",
-      "title": "Muse Video 2",
-      "url": "https://dev.meta.ai/models/muse-video",
-      "score": 55,
-      "by": "handfuloflight",
-      "comments": 33
-    },
-    {
-      "id": "f1fb1b1ed7768606",
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "score": 203,
-      "by": "MadrasThorn",
-      "comments": 77
-    },
-    {
-      "id": "e9438191f7167d93",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "score": 227,
-      "by": "V3sr",
-      "comments": 78
-    },
-    {
-      "id": "1aaa1b2f26f6df33",
-      "title": "New versions of CockroachDB are going to be closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "score": 250,
+      "id": "252372e7bc15c5b9",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "score": 83,
       "by": "aghuang",
-      "comments": 161
+      "comments": 41
     },
     {
-      "id": "46f40e52608b5794",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "score": 228,
-      "by": "rendx",
-      "comments": 17
+      "id": "264457263258bb49",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "score": 245,
+      "by": "mwcampbell",
+      "comments": 38
     },
     {
-      "id": "eb5a2e9d0ae391a1",
-      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
-      "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
-      "score": 32,
-      "by": "_Microft",
+      "id": "c7b4e543ff64cf49",
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "score": 196,
+      "by": "cookmeplox",
+      "comments": 60
+    },
+    {
+      "id": "0861b554e738ea64",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "score": 217,
+      "by": "thunderbong",
+      "comments": 117
+    },
+    {
+      "id": "e60078c210198a5a",
+      "title": "Notes from atop the A.I. summit",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "score": 171,
+      "by": "jashkenas",
+      "comments": 94
+    },
+    {
+      "id": "4797239e963b6706",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "url": "https://github.com/marcoarment/flame",
+      "score": 140,
+      "by": "josephduffy",
+      "comments": 51
+    },
+    {
+      "id": "c0e0002aa8ef9182",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "score": 4,
+      "by": "ethicsNotFound",
+      "comments": 0
+    },
+    {
+      "id": "33fe9b24205956d1",
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+      "score": 20,
+      "by": "bookofjoe",
       "comments": 7
     },
     {
-      "id": "c04f1c126d8131a6",
-      "title": "Bongo Cat",
-      "url": "https://bongo.cat/",
-      "score": 180,
-      "by": "colejohnson66",
-      "comments": 27
+      "id": "1478eebe937d4ee5",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "score": 76,
+      "by": "embedding-shape",
+      "comments": 5
     },
     {
-      "id": "16e466d60d39c070",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 413,
-      "by": "ilkkao",
-      "comments": 183
+      "id": "7d912aa9f5957e68",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 2103,
+      "by": "fauigerzigerk",
+      "comments": 733
     },
     {
-      "id": "25e8963dccfbb895",
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz/",
-      "score": 272,
-      "by": "notfried",
-      "comments": 252
+      "id": "f4a8ab4da843d92c",
+      "title": "Brilliant computer chip Diné weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "score": 143,
+      "by": "todsacerdoti",
+      "comments": 19
     },
     {
-      "id": "6e8398ed992179f4",
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "url": "https://arxiv.org/abs/2612.28930",
-      "score": 47,
-      "by": "Betelbuddy",
-      "comments": 2
+      "id": "d619533f5a7c3b80",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "score": 292,
+      "by": "taubek",
+      "comments": 268
     },
     {
-      "id": "e8a1ecf74199118a",
-      "title": "Computing an inverse modulo a power of two",
-      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-      "score": 34,
-      "by": "g0xA52A2A",
-      "comments": 11
+      "id": "bfc4d96f218a0525",
+      "title": "The idea was so cool I just had to try it",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "score": 7,
+      "by": "surprisetalk",
+      "comments": 0
     },
     {
-      "id": "58f239101b854ebb",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 633,
-      "by": "_hmj",
-      "comments": 520
+      "id": "167aab4701a5143a",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 1725,
+      "by": "grej",
+      "comments": 414
     },
     {
-      "id": "18249efe874d71ae",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 594,
-      "by": "guybedo",
-      "comments": 366
+      "id": "44e8ec5ae3df59ba",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "score": 73,
+      "by": "rowanb",
+      "comments": 21
     },
     {
-      "id": "ee99ff8a78a46106",
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "score": 184,
-      "by": "xnx",
-      "comments": 39
+      "id": "d4d8e2c18678f158",
+      "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+      "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+      "score": 19,
+      "by": "skiwithuge",
+      "comments": 4
     },
     {
-      "id": "c8a84af9261164b5",
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "score": 8,
-      "by": "qwertyforce",
-      "comments": 1
-    },
-    {
-      "id": "88253a1295cab784",
-      "title": "The Future of Libjpeg-Turbo",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "score": 265,
-      "by": "Y-bar",
-      "comments": 116
+      "id": "61d061f4d36336b7",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "score": 49,
+      "by": "dantyti",
+      "comments": 20
     }
   ],
   "sources_ok": [
@@ -8140,5 +8014,5 @@
     "虎嗅:ReadTimeout",
     "极客公园:HTTPError"
   ],
-  "total": 885
+  "total": 871
 }
