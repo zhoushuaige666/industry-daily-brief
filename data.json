@@ -1,6 +1,321 @@
 {
-  "generated_at": "2026-12-21T11:37:45.583363+08:00",
+  "generated_at": "2026-12-22T13:10:37.984339+08:00",
   "items": [
+    {
+      "id": "3b165ce5b0f3e295",
+      "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+      "url": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-22T13:08:47+08:00",
+      "summary": "去掉减速器，让力变透明。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "c8666518b892562f",
+      "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+      "url": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-22T13:01:05+08:00",
+      "summary": "让机器人适应人的世界#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "76fa0d82bff1123d",
+      "title": "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
+      "url": "https://www.tmtpost.com/8249081.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-22T12:31:17+08:00",
+      "summary": "From ambitious ideas to working prototypes, all eight startups offered a compelling glimpse into how AI is moving beyond the screen and into the real world."
+    },
+    {
+      "id": "034307685ad1a2e3",
+      "title": "五粮液年轻化：跳出宴席，奔赴年轻人的生活现场",
+      "url": "https://www.tmtpost.com/8248992.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-22T12:30:16+08:00",
+      "summary": "五粮液的年轻化，正从“做一款低度酒”的产品战术，升级为“重构品牌叙事”的系统工程。"
+    },
+    {
+      "id": "b19f7016c2f6e3d5",
+      "title": "AIDC迎来供电革命，HVDC能成为解么？丨ToB产业观察",
+      "url": "https://www.tmtpost.com/8248997.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-22T11:58:00+08:00",
+      "summary": "对设备厂商而言，接下来几年，差距会落在交付能力上：谁能在真实负荷下缩短供电、制冷和投产的时间，谁就更有竞争力。"
+    },
+    {
+      "id": "02045d6b90ce8eee",
+      "title": "AI短剧横扫海外，为什么还是不赚钱？",
+      "url": "https://www.tmtpost.com/8248926.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-22T11:33:12+08:00",
+      "summary": "分钟1000元的短剧，护城河还在模型之外"
+    },
+    {
+      "id": "20eff0ef17ecbd06",
+      "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+      "url": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-22T11:32:24+08:00",
+      "summary": "技术进步的意义，最终还是回到了人的身上。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "4847fa031c82e742",
+      "title": "三友联众可转债再扩产：前次项目未达预期，分红1.49亿再募1.6亿补流",
+      "url": "https://www.tmtpost.com/8248671.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-22T11:28:03+08:00",
+      "summary": "新增产能如何消化待解"
+    },
+    {
+      "id": "13109c7fa07cc23e",
+      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "url": "https://sspai.com/post/121051",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-22T11:04:09+08:00",
+      "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？查看全文"
+    },
+    {
+      "id": "0bfa696143b71370",
+      "title": "LibTV的“危险游戏”",
+      "url": "https://www.tmtpost.com/8248835.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-22T10:19:57+08:00",
+      "summary": "借巨头的模型，做自己的生意。"
+    },
+    {
+      "id": "2722cb9ae59544af",
+      "title": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%",
+      "url": "https://www.tmtpost.com/8244191.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-22T10:13:26+08:00",
+      "summary": "AI工作负载的快速变化，正在给存储采购与部署带来新的挑战。"
+    },
+    {
+      "id": "285137fd1e497cbf",
+      "title": "全新ET5T背后，蔚来正在放下过去的执念",
+      "url": "https://www.tmtpost.com/8248734.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-22T10:12:44+08:00",
+      "summary": "“后来在做新一代ET5T产品立项的时候，我打了一下自己的脸”。"
+    },
+    {
+      "id": "d94490e108535719",
+      "title": "全世界反Anthropic者联合起来",
+      "url": "https://www.tmtpost.com/8248746.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-22T09:47:53+08:00",
+      "summary": "癫非癫，非常癫，达里奥那神棍附体的言行，经常让人摸鼻子的手向佐向佑都参不透。以至于，他掌舵的Anthropic成了不少人眼中的日月神教，图灵奖获得者杨立昆就痛批他大搞“新形式的中世纪蒙昧主义”，批他所在的有效利他主义（简称EA）圈子是“弥赛亚式邪教”。"
+    },
+    {
+      "id": "c65531665a5cfb2e",
+      "title": "70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么",
+      "url": "https://www.tmtpost.com/8248787.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-22T09:31:20+08:00",
+      "summary": "重写推理内核，1亿美元硬件投入降至最低2800万美元。"
+    },
+    {
+      "id": "c099333eccfaeee8",
+      "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+      "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-22T08:27:16+08:00",
+      "summary": "GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "4928e28169169377",
+      "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+      "url": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-22T08:20:46+08:00",
+      "summary": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "d2b1ad1be2ff6c5e",
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "url": "https://sspai.com/post/121210",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-22T08:17:49+08:00",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...查看全文"
+    },
+    {
+      "id": "a50118fbdd6dcfa9",
+      "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+      "url": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-22T08:12:36+08:00",
+      "summary": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "33b37323896c0c90",
+      "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+      "url": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-22T07:01:10+08:00",
+      "summary": "卓绝智慧，禁止使用#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "52a7559a2b8b9ffe",
+      "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+      "url": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-22T01:07:13+08:00",
+      "summary": "爱情、诗歌与纪念#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "5d8e13c8ef5dcf4a",
+      "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+      "url": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-22T00:45:56+08:00",
+      "summary": "什么叫机械降神，这就叫机械降神#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "53371d2f0735e659",
+      "title": "darktable 5.8.0 释出",
+      "url": "https://www.solidot.org/story?sid=86226",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-22T00:27:57+08:00",
+      "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP)服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve 模块调整饱和度和明亮度；新 Contrast and Texture 模块可用于控制局部对比度和整体对比度；新 Masks 面板统一了绘制、参数、栅格和组合蒙版"
+    },
+    {
+      "id": "9156ebb30dceb480",
+      "title": "日本智能手机竞争法生效一年之后佣金下降",
+      "url": "https://www.solidot.org/story?sid=86225",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-21T23:15:40+08:00",
+      "summary": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore、Aptoide、Onside、Epic Games 和 GAMES STORE。JFTC 称数千万台 iPhone 和 Android 设备曾向用户弹出选择界"
+    },
+    {
+      "id": "70c18cbd15068c79",
+      "title": "AI 辅助论文中的引用错误在 2026 年显著减少",
+      "url": "https://www.solidot.org/story?sid=86224",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-21T22:38:31+08:00",
+      "summary": "AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实际上可能已经解决了。研究人员抽样分析了 16,000 篇论文的 50 万条引用，发现在 2026 年 9 月错误率为每 100 条引用出现 0.51 个错误，与 AI 时代前的水平差不多。与此同时，使用 AI 辅助完成论文的作者则越来越多。"
+    },
+    {
+      "id": "99eaa3e1c9b8707f",
+      "title": "Meta 将监视 Muse 用户的会话",
+      "url": "https://www.solidot.org/story?sid=86223",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-21T22:20:49+08:00",
+      "summary": "Meta 宣布了名为 Interests 的功能，允许其 AI 工具 Muse 与 Meta 旗下的应用如 Instagram 和 Facebook 共享用户的兴趣，此举有助于个性化用户体验，为用户呈现更优质的内容，包括更相关的广告和购物推荐。也就是 Meta 要监视用户的 Muse 会话来精准广告投放。该功能对现有用户默认关闭，但对新用户默认启用。Meta 表示用户可以浏览、编辑其兴趣的摘要。"
+    },
+    {
+      "id": "020551ce75b7c847",
+      "title": "为解决网络攻击风险孟加拉国众多银行暂停服务",
+      "url": "https://www.solidot.org/story?sid=86222",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-21T22:10:31+08:00",
+      "summary": "为解决网络攻击风险，孟加拉国银行 Sonali Bank、Agrani Bank、Rupali Bank、Bangladesh Development Bank (BDBL)、City Bank、United Commercial Bank (UCB)、Prime Bank、Dutch-Bangla Bank、Eastern Bank、BRAC Bank 以及 Bank Asia 暂停或限制其网银服务。Sonali Bank 于 12 月 17 日发布指令，宣布暂停所有与在线支付相关的服务，要求相关负责人及部门在处理支付交易及相关业务时，采取必要的预防措施。Agrani Bank 在发给其它银"
+    },
+    {
+      "id": "9a70c902356f7428",
+      "title": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备",
+      "url": "https://www.solidot.org/story?sid=86221",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-21T20:40:15+08:00",
+      "summary": "密码管理器 1Password 的一名开发者遭遇了假求职面试。对方自称在为一家欧洲大型金融科技公司招聘后端工程师，这名开发者于 11 月 14 日在个人 PC 上运行了含有恶意代码的编程测试。攻击者随后利用 SSH 连接从其个人 PC 渗透到办公用的 Linux 机器。而这台 Linux PC 缺乏安全防护工具。在窃取了这名开发者的 GitHub 身份令牌之后，攻击者于 11 月 17 日下载私有库代码。两天后成功将恶意代码部署到生产环境。恶意代码在生产环境中运行了 24 分钟，随后 1Password 回滚了受影响的后端服务。在此时间内入侵者窃取了客户姓名、电子邮件地址、账户元数据，以及部分"
+    },
+    {
+      "id": "019e611d44ffbe01",
+      "title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
+      "url": "https://www.ifanr.com/1703201?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-21T18:17:46+08:00",
+      "summary": "AI 正在让越来越多人有能力参与三维世界的创造#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "cda37352e6a192a6",
+      "title": "中国向 WHO 通报中东呼吸综合征病例",
+      "url": "https://www.solidot.org/story?sid=86220",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-21T17:54:39+08:00",
+      "summary": "中国向 WHO 通报了三例中东呼吸综合征病例（MERS-CoV）感染确诊病例，其中一例死亡。三例病例均在新疆乌鲁木齐确诊，是中国自 2015 年以来首次报告的中东呼吸综合征病例。三名患者的年龄均超过 50 岁，患有基础疾病。中东呼吸综合征是一种由中东呼吸综合征冠状病毒引起的病毒性呼吸道疾病，2012 年在沙特阿拉伯和约旦首次发现。典型的中东呼吸综合征症状包括发烧、咳嗽和呼吸急促，通常会导致肺炎。大约 70% 的新型或新出现病原体来自动物，包括可以在骆驼和人类之间传播的中东呼吸综合征冠状病毒。三名感染者均未报告曾接触中东呼吸综合征患者、骆驼或骆驼相关产品。一名 79 岁女子因严重基础性疾病和出现"
+    },
+    {
+      "id": "485c9ab897e0c3bd",
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/121178",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-21T17:29:33+08:00",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文"
+    },
+    {
+      "id": "ae754b2da383872e",
+      "title": "逾 74 万唐吉诃德客户信息泄漏",
+      "url": "https://www.solidot.org/story?sid=86219",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-21T17:28:02+08:00",
+      "summary": "运营折扣店唐吉诃德等的日本泛太平洋国际控股公司（PPIH）宣布，超过 74.8万 条顾客信息外泄。原因是集团电子货币“majica”的服务器遭到非法访问。泄露的信息中，规模较大的是电话号码，约有 57 万条。姓名约有 26 万条，电子邮箱地址约有 12 万条。信用卡号码为 547 条，但安全码和有效期未外泄。护照号码为 169 条，不包括面部照片。银行账户号码为 582 条。该公司 16 日发现非法访问后，关闭了服务器并阻断异常通信。公司表示将逐一联系受影响的顾客。"
+    },
+    {
+      "id": "a0f6991e12632aaf",
+      "title": "MIT 研究显示能从太空监视 AI 数据中心的污染排放",
+      "url": "https://www.solidot.org/story?sid=86218",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-21T16:30:33+08:00",
+      "summary": "MIT 研究人员利用 NASA TEMPO 卫星，测量了位于田纳西州孟菲斯附近 SpaceX Colossus 2 数据中心所产生的氮氧化物污染。这项研究首次利用卫星观测数据量化了 AI 数据中心的排放量。Colossus 2 于 2026 年 1 月投入运营，主要依靠安装在拖车上的临时天然气轮机供电。研究团队对比了该设施启用前后的卫星观测数据，利用现有发电厂的测量数据对估算结果进行了校准。结果十分显著。设施投入运营后，排放量持续上升，平均每小时氮氧化物排放量达到约 870 公斤。8 月的估算值最高达到每小时 1250 公斤。氮氧化物（NOx）会促成雾霾和近地面臭氧的形成，加剧酸雨，并可能导致"
+    },
+    {
+      "id": "bcee7cba15458761",
+      "title": "Linux 7.4 释出",
+      "url": "https://www.solidot.org/story?sid=86217",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-21T16:03:55+08:00",
+      "summary": "Linus Torvalds 在内核邮件列表上宣布释出 Linux 7.4。该版本创下了多个记录：包含了来自近 3,500 名贡献者的近 24,000 个非合并变更集，其中逾千开发者是首次贡献。主要新特性包括：io_uring 支持通过 DMA-BUF 接口和块设备交换数据，允许利用 io_uring 将数据直接从 GPU 发送到块设备，无需将任何数据复制到主内存，对 AI 等领域有应用价值；AMD GPU 默认启用 HDMI 2.1；close_range()新选项；sched-ext 调度器支持惰性抢占和代理执行，虚拟机调度支持偷时（steal-time）机制；改进 BPF 程序的循环验证"
+    },
+    {
+      "id": "601c32b4b52168ae",
+      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+      "url": "https://sspai.com/post/120733",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-21T14:57:33+08:00",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文"
+    },
+    {
+      "id": "5bb26732634559df",
+      "title": "一起盘算盘算，2026 到底哪家盘划算？",
+      "url": "https://sspai.com/post/121117",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-21T11:30:00+08:00",
+      "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？查看全文"
+    },
     {
       "id": "115fa351c58bfa34",
       "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
@@ -7497,384 +7812,168 @@
       "category": "科技",
       "published": "2026-11-22T18:05:07+08:00",
       "summary": "日本三大汽车制造商丰田、尼桑和本田同意推进零部件标准化以降低制造成本。短期内标准化工作将从三个方面入手：统一钢材的质量标准、规范塑料和树脂的相关技术要求，统一线束的颜色编码方案。未来标准化范围将扩大至整车的更多零部件。选择这三个方面作为首批标准化对象，是因为它们通常不被消费者注意到，不会影响各大品牌的身份认同。而这三个方面在汽车制造商的生产成本中占比较大，采取标准化能带来立竿见影的成本削减效果。日本汽车制造商正面临来自中国汽车制造商日益激烈的竞争。"
-    },
-    {
-      "id": "8dd87557eced11dc",
-      "title": "重控制、轻渲染，达瓦科技的 AI 视频工业路线",
-      "url": "http://www.geekpark.net/news/374303",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-22T10:03:57+08:00",
-      "summary": "头图来源：极客公园 今年以来，视频生成模型的进步肉眼可见，AI 短剧、换脸、场景合成在各个平台越来越多，但一个现实问题始终存在：生成一条满意的视频，往往要反复「抽卡」，算力和时间成本都不低；而一旦进入专业影视管线，今天的模型能承担的工业级工作仍然有限。 关于这个问题，行业有两种思路。一种堆参数、扩算力，相信通用大模型终会跨过工业门槛；另一种扎进真实片场，从具体需求自下而上生长。达瓦科技走的是后一条路径。 达瓦科技总部位于重庆永川，团队从 2014 年开始运营科技影视片场，2023 年成立达瓦科技，转向 AI 模型，今年已连续完成 Pre-A 轮、A 轮融资，累计融资约 5 亿元人民币。 他们选"
-    },
-    {
-      "id": "23db7d1b613b0cad",
-      "title": "资本开支猛增 226%，AI 吞噬百亿利润：腾讯的 AI 故事，进入更重的阶段",
-      "url": "http://www.geekpark.net/news/374302",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-22T09:58:48+08:00",
-      "summary": "头图来源：腾讯 腾讯的 AI 故事，正在进入一个有些沉重的阶段。 11 月 18 日，腾讯发布 2026 年第三季度财报。本季度营收 2073.4 亿元，同比增长 8%；Non-IFRS 经营利润 681 亿元，同比下降 6%；Non-IFRS 归母净利润 665 亿元，同比下降 6%。 图片来源：腾讯财报 本季度，腾讯资本开支达到 814 亿元，同比增长 527%，单季支出已经超过 2025 年全年；研发投入 323.6 亿元，同比增长 42%。大规模算力采购和预付款之下，自由现金流为负 691 亿元；若剔除算力采购预付款，自由现金流仍有 169 亿元。 单看收入，这依旧是一份稳健的财报。但"
-    },
-    {
-      "id": "a01a58cea4347bee",
-      "title": "关于混元 4 模型、算力、刷榜与 RSI，姚顺雨回应一切",
-      "url": "http://www.geekpark.net/news/374301",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-22T09:56:28+08:00",
-      "summary": "头图来源：ChatGPT 生成 11 月 21 日凌晨，腾讯首席 AI 科学家、混元大模型负责人姚顺雨和混元团队的研究员现身 Reddit LocalLLaMA 社区，开启了混元团队史上第一场面向全球开发者的公开 AMA。 图片来源：x 两小时内，姚顺雨和混元团队解答了 300 余条开发者提问，从底层架构取舍到长期路线规划，从量化落地经验到开源生态适配，几乎覆盖了当前开源大模型领域所有核心争议与关切。 过去不到一个月，混元刚刚完成一轮高密度产品发布——11 月 4 日推出的 Hy4 首次跻身全球最强开源模型之列，拿下 Agent Arena 开源模型榜首、Artificial Analysis"
-    },
-    {
-      "id": "97d3e9ac677fbd86",
-      "title": "Claude 的黎曼猜想证明获 Lean 官方认证，马斯克直呼惊人成就",
-      "url": "https://www.ifanr.com/1690820?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-22T09:35:14+08:00",
-      "summary": "AI 恐怖如斯#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "53d22bbd71ab11fa",
-      "title": "伟大的 GTA 6，「不好玩」的 GTA 6",
-      "url": "https://www.ifanr.com/1690801?utm_source=rss&utm_medium=rss&utm_campaign=",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-22T09:34:09+08:00",
-      "summary": "我都遵纪守法了，还能叫 GTA 吗？#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "4f8b996126a594cb",
-      "title": "从深圳到上海，少数派的共创故事还在继续",
-      "url": "https://sspai.com/post/119318",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-22T09:05:44+08:00",
-      "summary": "11月20日，2026虹桥国际科技周在上海举行。作为聚焦科技创新、产业协作与未来趋势的交流平台，本届科技周汇聚了来自不同领域的创新者、创业者与行业观察者。少数派也在现场带来了主题论坛分享，与参与者一起 ...查看全文"
-    },
-    {
-      "id": "e665a914df467e5d",
-      "title": "黄仁勋遭董事会罢免主要原因曝光；《GTA6》首发收入 37.9 亿美元，超《复联 4》总票房；马斯克收到上海工厂员工特制边角料手办",
-      "url": "http://www.geekpark.net/news/374300",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-22T09:05:22+08:00",
-      "summary": "《GTA6》首发收入达 37.9 亿美元，超越《复仇者联盟 4》总票房 Take-Two Interactive 表示，《侠盗猎车手 6》（GTA6）的预购加上首发当日销售额达到 37.9 亿美元，这不仅创下电子游戏史上最高首发收入纪录，也大概率是娱乐史上所有创意作品中规模最大的首发。这场现象级首发展现了游戏 IP 在商业、文化以及好莱坞层面的巨大价值。 GTA6 的首发收入已经超过影史票房冠军《复仇者联盟 4：终局之战》的全球总票房 29 亿美元。 本次首发热度极高，甚至在周四改变了全球互联网流量走向。 互联网交换中心运营商 DE-CIX 称，该游戏上线催生全球数据流量新纪录。GTA6 上线"
-    },
-    {
-      "id": "3e6c400ff36f1565",
-      "title": "地球 28 光年外发现一个三星系统",
-      "url": "https://www.solidot.org/story?sid=85955",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-21T22:40:48+08:00",
-      "summary": "天文学家在距离地球 28 光年处发现了一个三星系统，挑战了对恒星演化的现有观念。该系统被命名为 Welopōʻa，包括两颗白矮星和一颗红矮星。白矮星是类太阳恒星耗尽燃料后的高致密残骸，而红矮星则比太阳暗淡得多。天文学家是在红矮星周围寻找行星时意外发现这一三星结构的：这颗红矮星与另一颗白矮星近距离相互旋转，而另一颗更遥远的白矮星围着这两个天体旋转。地球 100 光年内从未发现了类似天体结构。红矮星与其中一个白矮星距离非常近，意味着白矮星之前的类太阳恒星在红巨星阶段必定会与红矮星发生相互作用。在类似的天体系统中，膨胀的恒星可能会吞噬伴星，甚至导致两颗恒星合并。然而出乎意料的是，红矮星不仅幸存，其轨"
-    },
-    {
-      "id": "0cffe0f0442e729b",
-      "title": "人类免疫系统衰老在 40 岁和 60 岁后会加速",
-      "url": "https://www.solidot.org/story?sid=85954",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-21T22:25:45+08:00",
-      "summary": "生死之旅从来不是平坦的。人体的衰老会呈现突然的跳跃加速，科学家正试图弄清楚衰老加速在细胞层面是何时发生的。发表在《Nature Communications》期刊上的一项研究调查了人类免疫系统，发现免疫系统衰老有两次突然加速。新加坡研究人员分析了 1828 名不同族裔、年龄在 19-97 岁之间健康个体的单细胞转录组。研究人员共对比了 380 万个免疫细胞，发现了基因活性发生显著变化的两次尖峰。两次尖峰分别出现在 40 岁左右和 60 岁后。每次尖峰人体内都出现炎症加剧，免疫细胞在维护和管理 RNA 及蛋白质方面的能力会有所下降。两个免疫衰老尖峰出现的时间在男女之间存在细微差异。女性部分抗癌 "
-    },
-    {
-      "id": "fa6a07c6e9695b2a",
-      "title": "夜空中的人造卫星轨迹",
-      "url": "https://www.solidot.org/story?sid=85953",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-21T22:05:43+08:00",
-      "summary": "新西兰天文摄影师 Brendan Larsen 在今年 9 月的一个晚上，历时逾两个小时拍摄了 578 张夜空照片。随后通过后期拼接呈现出如今地球轨道上卫星的密集程度。他在 Photoshop 中叠加了这些照片，剔除了恒星，只保留卫星运行轨迹所产生的光迹。整个过程耗时约 45 小时，每张照片中大约包含 25 颗左右的卫星。最终呈现的照片包含了约 1400 颗不同卫星留下的 14000 条运行轨迹——这些卫星用途包括了气象监测、互联网通信和导航系统等，它们都拥挤着争夺着有限的空间。"
-    },
-    {
-      "id": "1c6a9d495eb4407c",
-      "title": "2026年了，AI能有什么用？",
-      "url": "https://www.tmtpost.com/8213527.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-21T19:21:40+08:00",
-      "summary": "AI能批量生成，不等于能出彩"
-    },
-    {
-      "id": "21009436c5eb62ae",
-      "title": "并表和IP，不是腾讯音乐的长效药",
-      "url": "https://www.tmtpost.com/8213524.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-21T19:20:46+08:00",
-      "summary": "腾讯音乐越来越像个消费品公司。"
-    },
-    {
-      "id": "4d231ad460bf3f1f",
-      "title": "【数智周报】 Anthropic敲响纳斯达克开市钟，创史上最大规模IPO纪录；美国限制远程获取AI算力，海外数据中心出租算力须许可；DeepSeek第二轮融资落地",
-      "url": "https://www.tmtpost.com/8213535.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-21T19:19:38+08:00",
-      "summary": "（11 月 16 日-21 日）英伟达史上首次单季营收突破1000亿美元，净利润同比翻倍；阿里巴巴：2027财年第二季度营收2715.2亿元，同比增长10%，AI相关产品收入超179亿元，连续13个季度实现三位数增长；腾讯：WorkBuddy近七天年化收入超5亿美元，三季度收入是第二季度的5倍以上；豆包工作日活突破800万，企业客户ARR突破20亿元..."
-    },
-    {
-      "id": "755196a36402320c",
-      "title": "人类数学家匆忙发布广义黎曼猜想的证明手稿",
-      "url": "https://www.solidot.org/story?sid=85952",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-21T19:09:59+08:00",
-      "summary": "今年 9 月 OpenAI 宣布解决 Navier-Stokes 问题时引发了广泛争议，原因是当时有数学家正致力于解决该问题，而且已经取得了突破。现在 Anthropic 数学家发表几十万页的文档声称证明了黎曼猜想。数学家 Alessandro Maria Masullo 在广义黎曼猜想问题上投入了 12 年时间，他也取得了进展，其证明手稿正由另一名数学家 Brian Conrad 审阅，两人计划花一年时间完善手稿然后征求更多人意见后发表。但 Anthropic 的声明促使人类数学家不得不匆忙提前发布证明手稿。该证明手稿没有使用任何 AI 工具，完全由人类自己完成。"
-    },
-    {
-      "id": "2aa33f0a58da0ae9",
-      "title": "GTA 6 首日销售额达到创纪录的 37.9 亿美元",
-      "url": "https://www.solidot.org/story?sid=85951",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-21T18:48:33+08:00",
-      "summary": "GTA 6 开发商 Rockstar Games 母公司 Take-Two Interactive 披露，游戏的预购加上首日销售额达到创纪录的了 37.9 亿美元。这是娱乐产品历史上金额最高的首日收入，超过了《复仇者联盟 4：终局之战》的全球总票房 29 亿美元。Take-Two 未公布游戏具体的销售数量。GTA 6 的开发成本据估计可能超过 15 亿美元，为史上最昂贵的游戏。开发游戏的员工有 21% 约 1000 人在公司工作了超过 10 年时间，这在游戏公司中间是非常罕见的。"
-    },
-    {
-      "id": "0c621b944c4ae62f",
-      "title": "“奶茶第一股”的翻红账本",
-      "url": "https://www.tmtpost.com/8212602.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-21T18:32:15+08:00",
-      "summary": "翻红最难的一环，是让下一次被讨论的理由，从流量换成业绩。"
-    },
-    {
-      "id": "d0ccc461ae9bb41f",
-      "title": "为勒索软件受害者提供解密服务的公司只是付钱给勒索软件组织",
-      "url": "https://www.solidot.org/story?sid=85950",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-21T18:11:05+08:00",
-      "summary": "位于美国佛罗里达州的 RansomwareHelp.com 向勒索软件受害者提供解密服务，它通过其官网督促受害者不要支付赎金，声称它的先进解密工具能将数据、服务器和系统 100% 恢复到原始状态，受害者不需要向勒索软件组织屈服。RansomwareHelp.com 称其密码学专家利用独有工具和算法，能实现 100% 的数据恢复，成功率超过 99%。这家成立六年的公司声称有逾 28 年的行业经验，拥有一支由 80 名密码学、网络安全、取证分析和逆向工程专家组成的团队。它表示不会代表客户去促成、充当中间人，或向勒索者支付赎金。然而根据本周递交到罗德岛州 的诉讼，该公司联合创始人兼 CTO Juan"
-    },
-    {
-      "id": "43d2a036c0cb5c96",
-      "title": "马化腾第四次改腾讯AI航道",
-      "url": "https://www.tmtpost.com/8213477.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-21T15:55:05+08:00",
-      "summary": "老板得付第一责任"
-    },
-    {
-      "id": "fdc5bd2b0162c638",
-      "title": "中国车企在印度，工厂、股权与供应链",
-      "url": "https://www.tmtpost.com/8210571.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-21T13:28:15+08:00",
-      "summary": "马恒达的电动车，装着比亚迪电芯"
-    },
-    {
-      "id": "34a220b1ed2d70a1",
-      "title": "泡泡玛特和瑞幸，要分同一块蛋糕？",
-      "url": "https://www.tmtpost.com/8213177.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-21T13:05:42+08:00",
-      "summary": "网红小家电的逻辑要变了？"
-    },
-    {
-      "id": "f2337a37d812f262",
-      "title": "利润掉队，扫地茅要过紧日子",
-      "url": "https://www.tmtpost.com/8213409.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-21T13:05:34+08:00",
-      "summary": "还有领先吗？"
-    },
-    {
-      "id": "ca615ba67bb0b9bb",
-      "title": "生死存亡时刻，老钱腾讯也“慌”了",
-      "url": "https://www.tmtpost.com/8213296.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-21T13:05:32+08:00",
-      "summary": "马化腾也坐不住了。"
-    },
-    {
-      "id": "e8f96bbdf96b5977",
-      "title": "锡价一周跌超10%，全球突然不缺锡了？",
-      "url": "https://www.tmtpost.com/8213240.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-21T13:05:30+08:00",
-      "summary": "印尼矿业政策再添变数，产能恢复与AI需求预期分歧扰动锡价。"
-    },
-    {
-      "id": "4f619429a980a2f7",
-      "title": "这群在鸿蒙写应用的年轻人，只想做点「用得上」的",
-      "url": "https://sspai.com/post/119291",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-21T12:00:00+08:00",
-      "summary": "上周末，今年正式被列入「全国普通高校学科竞赛排行榜」的2026鸿蒙高校创新赛在南京大学迎来全国总决赛颁奖典礼。华为董事、终端BGCEO何刚出席现场致辞并为获奖选手颁奖。他在现场表示，HarmonyOS ...查看全文"
     }
   ],
   "hot": [
     {
-      "id": "b94829adfbcdf296",
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "score": 405,
-      "by": "v_e_r_n_e",
-      "comments": 211
+      "id": "7a09093879252bb1",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "score": 1339,
+      "by": "ubutler",
+      "comments": 410
     },
     {
-      "id": "f58c88aa5b8d41eb",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "score": 208,
-      "by": "zanek",
-      "comments": 57
+      "id": "7bffdf8df6545d5a",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "score": 307,
+      "by": "tocariimaa",
+      "comments": 76
     },
     {
-      "id": "1de07e6c82e6f4df",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "score": 40,
-      "by": "nreece",
-      "comments": 16
+      "id": "2741e5c993658c39",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 265,
+      "by": "0xbadcafebee",
+      "comments": 109
     },
     {
-      "id": "86f571b4998bee84",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 550,
-      "by": "sdko",
-      "comments": 167
+      "id": "45593f7f0a363faa",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "score": 130,
+      "by": "Lockal",
+      "comments": 25
     },
     {
-      "id": "c06e867c098d9503",
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "score": 85,
-      "by": "tomclancy",
-      "comments": 29
+      "id": "9ca9bd194c2d50a5",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "score": 1080,
+      "by": "_hmj",
+      "comments": 1227
     },
     {
-      "id": "d99976f01e0610a8",
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-      "score": 10,
-      "by": "el_io",
-      "comments": 1
+      "id": "5aa849c875789603",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "score": 229,
+      "by": "acossta",
+      "comments": 42
     },
     {
-      "id": "b6c74db2ace884b2",
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 373,
-      "by": "ModelForge",
-      "comments": 48
+      "id": "628d9aa89f86a982",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "score": 584,
+      "by": "MonLiH",
+      "comments": 229
     },
     {
-      "id": "3750915284d18d8e",
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 420,
-      "by": "csomar",
-      "comments": 983
+      "id": "dc7f9d3ccc0b7986",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "score": 749,
+      "by": "warthog",
+      "comments": 214
     },
     {
-      "id": "bf42a41fa8da008f",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "score": 149,
-      "by": "pcvarmint",
-      "comments": 30
-    },
-    {
-      "id": "f3f0a1d3b4943492",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "score": 231,
-      "by": "g42gregory",
-      "comments": 138
-    },
-    {
-      "id": "e012aa140223c782",
-      "title": "Mixture-of-Loops Transformer",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "score": 52,
-      "by": "frozenseven",
-      "comments": 2
-    },
-    {
-      "id": "aa7d365ccff0a6d1",
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "score": 20,
-      "by": "emrah",
-      "comments": 3
-    },
-    {
-      "id": "8aca0f5dda879e2a",
-      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "score": 157,
-      "by": "surprisetalk",
-      "comments": 56
-    },
-    {
-      "id": "f63004d9dbbf5528",
-      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "score": 144,
-      "by": "p-s-v",
-      "comments": 81
-    },
-    {
-      "id": "0a141b1881fe350f",
-      "title": "A 17 year old macOS bug",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "score": 168,
-      "by": "todsacerdoti",
-      "comments": 19
-    },
-    {
-      "id": "3fc7d0fdaae0e715",
-      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-      "url": "https://news.ycombinator.com/item?id=50983558",
-      "score": 55,
-      "by": "bienestre",
-      "comments": 10
-    },
-    {
-      "id": "86ab7dcd6da402c3",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "score": 443,
-      "by": "johndamaia",
-      "comments": 191
-    },
-    {
-      "id": "8e8fadfbc357c1cc",
-      "title": "Iskierka – programming language for synthetic data generation",
-      "url": "https://github.com/wojfil/iskierka",
-      "score": 60,
-      "by": "wojfilgames",
+      "id": "c5076217db6147da",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "score": 48,
+      "by": "janmo",
       "comments": 4
     },
     {
-      "id": "a80bf057d9f798e0",
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "score": 73,
-      "by": "myth_drannon",
-      "comments": 24
+      "id": "d09416e39e1f7e6f",
+      "title": "Apple Container (2025)",
+      "url": "https://github.com/apple/container",
+      "score": 164,
+      "by": "based2",
+      "comments": 30
     },
     {
-      "id": "cd34a0abd7455b68",
-      "title": "It took me 13 years to build a successor to Excel VBA",
-      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "id": "00196d669ffed43b",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "score": 106,
+      "by": "epsteingpt",
+      "comments": 12
+    },
+    {
+      "id": "8174c390922015d1",
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "score": 423,
+      "by": "xnx",
+      "comments": 146
+    },
+    {
+      "id": "63b68536a91a29a3",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "score": 83,
+      "by": "mesmertech",
+      "comments": 17
+    },
+    {
+      "id": "b003c89b42755b39",
+      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+      "url": "https://github.com/vjeux/slean",
+      "score": 32,
+      "by": "bpierre",
+      "comments": 9
+    },
+    {
+      "id": "e1f0f621090441bd",
+      "title": "Vending-Bench 3",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "score": 112,
+      "by": "lukaspetersson",
+      "comments": 40
+    },
+    {
+      "id": "d042f3ca7948001a",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "score": 292,
+      "by": "yearoftherabbit",
+      "comments": 72
+    },
+    {
+      "id": "fc5b6ba33ef8a57f",
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "score": 584,
+      "by": "thm",
+      "comments": 401
+    },
+    {
+      "id": "367d255cdeefcec3",
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "url": "https://support.apple.com/en-us/150285",
+      "score": 139,
+      "by": "screenact-app",
+      "comments": 81
+    },
+    {
+      "id": "d5406af151440e5e",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
       "score": 13,
-      "by": "fzumstein",
-      "comments": 1
+      "by": "kristopolous",
+      "comments": 0
+    },
+    {
+      "id": "bb6a39f72516e643",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "score": 293,
+      "by": "acossta",
+      "comments": 88
     }
   ],
   "sources_ok": [
@@ -7888,5 +7987,5 @@
     "虎嗅:ReadTimeout",
     "极客公园:HTTPError"
   ],
-  "total": 857
+  "total": 868
 }
