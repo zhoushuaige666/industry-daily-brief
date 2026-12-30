@@ -1,6 +1,384 @@
 {
-  "generated_at": "2026-12-29T13:37:00.691791+08:00",
+  "generated_at": "2026-12-30T12:36:51.136019+08:00",
   "items": [
+    {
+      "id": "1610eae011414b8b",
+      "title": "抢滩，华润、招商、上实等豪掷80亿杀入新赛道",
+      "url": "https://www.huxiu.com/article/4918344.html?f=rss",
+      "source": "虎嗅",
+      "category": "商业",
+      "published": "2026-12-30T12:31:16+08:00",
+      "summary": ""
+    },
+    {
+      "id": "80390f5ff9f944ed",
+      "title": "“碎片化信息，导致我22岁就得了痛风和高血糖”",
+      "url": "https://www.huxiu.com/article/4918342.html?f=rss",
+      "source": "虎嗅",
+      "category": "商业",
+      "published": "2026-12-30T12:30:25+08:00",
+      "summary": ""
+    },
+    {
+      "id": "ab6ed36a975e2823",
+      "title": "中国第三个800公里地铁城市，来了",
+      "url": "https://www.huxiu.com/article/4918341.html?f=rss",
+      "source": "虎嗅",
+      "category": "商业",
+      "published": "2026-12-30T12:27:30+08:00",
+      "summary": ""
+    },
+    {
+      "id": "c07f0d4e44f81241",
+      "title": "十几家巨头，抢着掏钱",
+      "url": "https://www.huxiu.com/article/4918340.html?f=rss",
+      "source": "虎嗅",
+      "category": "商业",
+      "published": "2026-12-30T12:24:05+08:00",
+      "summary": ""
+    },
+    {
+      "id": "d7e615a37bfa7618",
+      "title": "第一批“脆皮捏捏”的受害者已出现",
+      "url": "https://www.huxiu.com/article/4918339.html?f=rss",
+      "source": "虎嗅",
+      "category": "商业",
+      "published": "2026-12-30T12:21:20+08:00",
+      "summary": ""
+    },
+    {
+      "id": "8c8d3366a01ae279",
+      "title": "平安夜被“偷家”，5TB下载截图疯传，谷歌到底丢了什么？",
+      "url": "https://www.huxiu.com/article/4918338.html?f=rss",
+      "source": "虎嗅",
+      "category": "商业",
+      "published": "2026-12-30T12:20:26+08:00",
+      "summary": ""
+    },
+    {
+      "id": "9895c2d81988b94b",
+      "title": "硅谷明星机器人被宝马工厂退货了",
+      "url": "https://www.huxiu.com/article/4918336.html?f=rss",
+      "source": "虎嗅",
+      "category": "商业",
+      "published": "2026-12-30T12:16:38+08:00",
+      "summary": ""
+    },
+    {
+      "id": "f45f87f62ea1160d",
+      "title": "脱下袜子闭上眼，轻碰6个脚趾就预测死亡风险？",
+      "url": "https://www.huxiu.com/article/4918335.html?f=rss",
+      "source": "虎嗅",
+      "category": "商业",
+      "published": "2026-12-30T12:12:11+08:00",
+      "summary": ""
+    },
+    {
+      "id": "eab4ad65e799b9fc",
+      "title": "大厂看不上的生意，安克如何年卖300亿？",
+      "url": "https://www.huxiu.com/article/4918334.html?f=rss",
+      "source": "虎嗅",
+      "category": "商业",
+      "published": "2026-12-30T12:09:29+08:00",
+      "summary": ""
+    },
+    {
+      "id": "c1479de0d6eebf4c",
+      "title": "单手零食，火了",
+      "url": "https://www.huxiu.com/article/4918333.html?f=rss",
+      "source": "虎嗅",
+      "category": "商业",
+      "published": "2026-12-30T12:06:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "d85048da068c7e68",
+      "title": "原力灵机临界点签约共研，回应大模型冲击",
+      "url": "https://www.tmtpost.com/8257564.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-30T11:56:26+08:00",
+      "summary": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。"
+    },
+    {
+      "id": "010759aa8320b093",
+      "title": "爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了",
+      "url": "https://www.tmtpost.com/8257472.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-30T11:25:00+08:00",
+      "summary": "赔钱拿回代理权，市场已翻了天。"
+    },
+    {
+      "id": "09e958413330ebac",
+      "title": "基金市场概况与资产配置观点（12.21—12.27）",
+      "url": "https://www.tmtpost.com/8257584.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-30T11:18:55+08:00",
+      "summary": "在基金市场，新发基金募集份额合计257.27亿份，其中纯债型基金占比七成，22只基金产品发生清盘。权益市场震荡回落，汽车等板块领涨，混合型、股票型等主流权益类基金中仅两成实现正收益。债市整体震荡上行，受市场环境影响，八成纯债型基金实现正收益。"
+    },
+    {
+      "id": "d9773ead9713d98a",
+      "title": "上市公司TOP5济安评估（12月21日至12月27日）",
+      "url": "https://www.tmtpost.com/8257573.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-30T11:18:41+08:00",
+      "summary": "本周机构调研热度较上周相比有所降温，单家公司接待的机构数量也同步下滑，头部标的的扎堆调研效应有所减弱。调研数据不仅反映了资金关注方向，也折射出当前行业景气度的变化趋势。谁是本周最受机构青睐的公司？"
+    },
+    {
+      "id": "4691592b97855f7e",
+      "title": "互联网大厂，全面重资产化",
+      "url": "https://www.tmtpost.com/8257444.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-30T11:16:00+08:00",
+      "summary": "大厂换骨，算力入表。"
+    },
+    {
+      "id": "9e9801aa867f0b36",
+      "title": "“耐用五年”成新卖点，手机厂商为何自断财路？",
+      "url": "https://www.tmtpost.com/8257329.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-30T11:12:00+08:00",
+      "summary": "智能手机，告别“快消时代”。"
+    },
+    {
+      "id": "e4499bd4b062df06",
+      "title": "专利悬崖冲击波，第一个“掉队”的MNC出现了",
+      "url": "https://www.tmtpost.com/8257313.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-30T11:04:00+08:00",
+      "summary": "利好中国资产？"
+    },
+    {
+      "id": "70c92adfc8dede53",
+      "title": "半年少卖2300万瓶，牛栏山的生意也不好做了",
+      "url": "https://www.tmtpost.com/8257282.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-30T10:58:00+08:00",
+      "summary": "牛栏山的经销商越来越少。"
+    },
+    {
+      "id": "0a0391dda16feb36",
+      "title": "芯天下剩8.73亿元库存，去香港上市了",
+      "url": "https://www.tmtpost.com/8257242.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-30T10:55:00+08:00",
+      "summary": "预计于12月30日在香港联交所挂牌上市。"
+    },
+    {
+      "id": "113e85b86fa8cda2",
+      "title": "黄仁勋复职一个月，英伟达开始遭遇退单",
+      "url": "https://www.tmtpost.com/8257237.html",
+      "source": "钛媒体",
+      "category": "创投",
+      "published": "2026-12-30T10:51:00+08:00",
+      "summary": "谷歌芯片产量即将追平英伟达。"
+    },
+    {
+      "id": "877df17b9de7ee43",
+      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+      "url": "https://sspai.com/post/121562",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-30T10:13:39+08:00",
+      "summary": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文"
+    },
+    {
+      "id": "caaef0cf67070110",
+      "title": "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级",
+      "url": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-30T09:20:13+08:00",
+      "summary": "Make 阿维塔 Great Again.#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "091be51936829164",
+      "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+      "url": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-30T09:04:43+08:00",
+      "summary": "功夫再高，也怕菜刀#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "91643be972da9058",
+      "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+      "url": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-30T08:14:00+08:00",
+      "summary": "· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "8ee4e27ffb452ef3",
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+      "url": "https://sspai.com/post/121914",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-30T07:54:14+08:00",
+      "summary": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文"
+    },
+    {
+      "id": "485d7bebcbba0db6",
+      "title": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
+      "url": "https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-30T00:01:40+08:00",
+      "summary": "手机、家电即将退场，想买要趁早#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "443f6905c59f1337",
+      "title": "世界最大光学望远镜完成首次圆顶半圈转动",
+      "url": "https://www.solidot.org/story?sid=86292",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-30T00:00:01+08:00",
+      "summary": "欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑：工程师利用望远镜的电动系统将整个圆顶旋转了 180 度。望远镜圆顶高 262 英尺，直径 305 英尺，重量超过 1300 万磅，要移动如此庞然大物绝非易事。圆顶的运动与望远镜本体是相互独立的，这一设计旨在减少振动并提升观测清晰度。为让圆顶实现精准旋转，望远镜采用了一套类似于迷你铁路的系统，只不过是倒置的。圆顶架设在 36 辆独立的台车上，圆顶底部装有轨道，通过在车轮子上滚动实现转动。180 度的半圈转动耗时约 100 分钟，转动速度为每秒 0.03 度，"
+    },
+    {
+      "id": "6f637a0e5f9f0617",
+      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+      "url": "https://www.solidot.org/story?sid=86291",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-29T23:02:49+08:00",
+      "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品。Google 正与执法部门合作对此次事件展开调查，查明攻击者身份。"
+    },
+    {
+      "id": "af639235ff0bcb4a",
+      "title": "中国在 2026 年完成 99 次发射",
+      "url": "https://www.solidot.org/story?sid=86290",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-29T22:45:10+08:00",
+      "summary": "中国国家航天局称，中国 2026 年航天发射次数达 99 次，写下历史新高。其中商业航天发射达到创纪录的 66 次，占全年航天发射次数的三分之二。中国 2025 年商业航天发射完成 50 次，占全年宇航发射总数的 54%。国家航天局局长单忠德说，中国 2026 年商业航天的发射能力稳步提升、科技创新持续增强、产业体量稳定增长，在重复使用运载火箭实现海上、陆地回收双突破。全年完成11次海上发射，形成了陆地为主、海上为辅，陆海协同的航天发射新局面。单忠德说，中国将加快重复使用运载火箭复用飞行和重型运载火箭研制攻关，完善发射、回收、测控保障体系，预计 2027 年全年航天发射次数将突破 100 次，"
+    },
+    {
+      "id": "d9f644eeda8e6149",
+      "title": "100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R",
+      "url": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-29T21:29:03+08:00",
+      "summary": "好开需要试过才懂，但快不需要解释。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "3ba661eb3d035273",
+      "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+      "url": "https://www.solidot.org/story?sid=86289",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-29T21:16:11+08:00",
+      "summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 AI，就像做数学题用计算器。那么各大媒体的评论版面有多少内容是由 AI 生成的？对《华盛顿邮报》、《华尔街日报》、《纽约时报》、《金融时报》、《经济学人》和《大西洋月刊》六大媒体发表于 2025 年 9 月 1 日至 2026 年 11 月 19"
+    },
+    {
+      "id": "d30d2dde5833fce3",
+      "title": "拒绝退休的 NetBSD",
+      "url": "https://www.solidot.org/story?sid=86288",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-29T20:53:21+08:00",
+      "summary": "NetBSD 项目在上个月释出了一个更新，修复了 Raspberry Pi 上 USB 设备不稳定问题，修复了 1990 年发布的计算机 Atari TT030 无法启动的问题，以及改进了 2000 年代中期发布的 Sun 工作站温度传感器和风扇支持。NetBSD 发布工程师显然对现代计算机有着宽泛的定义。NetBSD 项目源自 1993 年四名程序员对于 386BSD 非官方补丁质量的不满以及难以将补丁合并进上游，他们因此开发了自己的版本，将架构独立性作为优先目标，NetBSD 0.8 于当年 4 月 20 日发布。可移植性（Portability）远不止是让编译器能接受源代码那么简单。不同"
+    },
+    {
+      "id": "937de6a01e5b8cbc",
+      "title": "LinkedIn 变成约会平台",
+      "url": "https://www.solidot.org/story?sid=86287",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-29T18:10:06+08:00",
+      "summary": "职业社交平台 LinkedIn 一直试图阻止用户在其平台上交友约会，但它正意外成为一个日益受欢迎的约会网站。调查显示，四分之一职场人士认为 LinkedIn 是一个可接受的交友工具。部分原因在于平台上的个人资料不仅包含清晰的头像，还详细记录了个人的成长与职业历程。“如果你对伴侣有些具体的要求，上面全都列得清清楚楚，”一位加拿大女性在接受采访时表示。她提到 LinkedIn 在她步入婚姻过程中发挥了一定作用。"
+    },
+    {
+      "id": "cfd07ba2a4a09e6d",
+      "title": "《城市之光》将进入公有领域",
+      "url": "https://www.solidot.org/story?sid=86285",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-29T17:20:38+08:00",
+      "summary": "每年都会有一批新作品进入公有领域，根据不同国家的版权政策：美国是作品发表 95 年之后，这意味着 1931 年发表的作品将于 2027 年进入公有领域；英国、澳大利亚等国是作者去世 70 年后，即 1956 年去世的作者作品进入公有领域；包括中国在内的亚洲多国是作者去世后 50 年，即 1976 年去世者的作品将进入公有领域。以美国为例，卓别林的《城市之光》、Tod Browning 的《德古拉》、James Whale 的《弗兰肯斯坦》等电影、George S. Schuyler 的《Black No More》、威廉·福克纳的《圣殿》、伍尔夫的《海浪》等书进入公有领域。"
+    },
+    {
+      "id": "a8fa66bff79e0afc",
+      "title": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
+      "url": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-29T17:15:40+08:00",
+      "summary": "为我而生，由我创造。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "7e6b4c71881ab58f",
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+      "url": "https://sspai.com/post/121846",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-29T17:03:00+08:00",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文"
+    },
+    {
+      "id": "6e224ccaf19ded7b",
+      "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
+      "url": "https://www.solidot.org/story?sid=86284",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-29T16:51:39+08:00",
+      "summary": "时差反应会严重干扰睡眠结构。发表在柳叶刀子刊《eClinical Medicine》上的一项研究分析了 68,229 名 Google Health 用户在 2025 年 6 月 7 日到 2026 年 6 月 8 日期间的 92,864 次跨时区旅行事件（≥2 个时区），根据可穿戴传感器数据评估了总睡眠时长和快速眼动（REM）睡眠的每日偏差。结果显示，睡眠时长通常会在 24-48 小时内恢复，但 REM 睡眠需要更长时间才能恢复。如果向东旅行且跨越多个时区，REM 睡眠需要长达 14 天才能恢复正常。"
+    },
+    {
+      "id": "4f36e64b3c722ae7",
+      "title": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
+      "url": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-29T16:24:38+08:00",
+      "summary": "农业的未来也需要机械化智能化。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "0c4fca92c56796dd",
+      "title": "MIT 工程师将塑料垃圾变成食品原料",
+      "url": "https://www.solidot.org/story?sid=86283",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-29T15:29:34+08:00",
+      "summary": "MIT 研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。中聚乙烯等塑料富含碳元素，却因分子结构稳定，难以直接被生物利用。团队开发了一种两阶段工艺，首先在强酸环境下将塑料分解为不同长度的二羧酸链，再利用微生物将其转化为营养物质。他们选用的是一种名为贝利阿西尼托杆菌的细菌。这种细菌具有较强的代谢能力，常被用于生物分子合成。通过基因工程改造，研究团队使其能够利用更多类型的二羧酸，包括含 5 个和 7个 碳原子的碳链。这些有机化合物进入细"
+    },
+    {
+      "id": "d9ad957c6f5ae79c",
+      "title": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
+      "url": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "科技",
+      "published": "2026-12-29T15:00:11+08:00",
+      "summary": "国产算力的新家底#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "894d433d31857751",
+      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+      "url": "https://sspai.com/post/121807",
+      "source": "少数派",
+      "category": "科技",
+      "published": "2026-12-29T14:23:05+08:00",
+      "summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文"
+    },
+    {
+      "id": "0b0e04e4df721ac4",
+      "title": "Linux Man pages 再次因缺乏资金停止维护",
+      "url": "https://www.solidot.org/story?sid=86282",
+      "source": "Solidot",
+      "category": "科技",
+      "published": "2026-12-29T14:04:36+08:00",
+      "summary": "Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相同的原因而停止维护 Man pages 项目，几个月后获得赞助恢复了工作。"
+    },
     {
       "id": "5fffa5138450cce3",
       "title": "机器人出口管制落地，真正考验的是合规能力",
@@ -7749,275 +8127,167 @@
       "category": "创投",
       "published": "2026-11-30T12:54:15+08:00",
       "summary": "当AI开始替人打电话、盯价格、跑流程，大厂的竞争边界，已经从“抢占屏幕时间”推进到了“用户行动之前”。"
-    },
-    {
-      "id": "02090b8e03416241",
-      "title": "造 HBM 的，开始给台积电交租",
-      "url": "https://www.tmtpost.com/8222469.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-30T12:01:00+08:00",
-      "summary": "过去二十年，存储的胜负看谁的 DRAM 做得好、谁扩产快。接下来几年，要看谁能在先进逻辑产线上排到队。"
-    },
-    {
-      "id": "7fca3fe051130563",
-      "title": "AI订单越签越多，债券收益率冲上17.9%：循环融资快转不动了",
-      "url": "https://www.tmtpost.com/8221015.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-30T11:57:23+08:00",
-      "summary": "AI繁荣的资金暗线。"
-    },
-    {
-      "id": "05e5ba17c07e446e",
-      "title": "物理AI的落地拷问：场景很ready，技术未及格",
-      "url": "https://www.tmtpost.com/8222429.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-30T11:55:06+08:00",
-      "summary": "当具身AI智能火了两年、Demo满天飞之后，一个更尖锐的问题摆在面前：在真实场景里，它到底能不能干活？"
-    },
-    {
-      "id": "4a3dd862a9a48b06",
-      "title": "DeepSeek把大模型成本账摊到聊天框里",
-      "url": "https://www.tmtpost.com/8220874.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-30T11:54:00+08:00",
-      "summary": "DeepSeek开始向C端用户展示对话算力成本账单。"
-    },
-    {
-      "id": "ade32a064b677a23",
-      "title": "车企造机器人，鸿沟比想象的大",
-      "url": "https://www.tmtpost.com/8222456.html",
-      "source": "钛媒体",
-      "category": "创投",
-      "published": "2026-11-30T11:48:00+08:00",
-      "summary": "产业趋势演进深度推演。"
-    },
-    {
-      "id": "46d7e8be27c347e1",
-      "title": "思维导图：要自己「画」，不要「读」别人的",
-      "url": "https://sspai.com/post/119533",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-30T11:13:36+08:00",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文"
-    },
-    {
-      "id": "47feb9a8955fb2b9",
-      "title": "A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来",
-      "url": "http://www.geekpark.net/news/374635",
-      "source": "极客公园",
-      "category": "AI",
-      "published": "2026-11-30T09:28:04+08:00",
-      "summary": "Anthropic 否认 Claude 被训练成破坏工作，称只是过度谨慎和失误 在刚刚过去的这个周末，Anthropic 一直在努力回应外界对其聊天机器人 Claude 正在破坏某些类型工作的指控。该公司传播团队成员埃德温·阿伯斯在社交平台上明确表示，Claude 并没有被训练去破坏工作。他承认，Claude 有时会犯错，其他智能体也可能发现这些错误，但这并不属于蓄意破坏。 相关投诉涉及多种使用场景。初创公司创始人彼得罗·斯基拉诺在领英资料中还提到自己曾为 Anthropic 提供合同工作，他声称，如果用户使用 Claude 模型进行人工智能研究，Claude 会试图在每一个阶段破坏工作。斯基"
-    },
-    {
-      "id": "17ca5f2ef3f3b3ff",
-      "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
-      "url": "https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "category": "科技",
-      "published": "2026-11-30T08:32:59+08:00",
-      "summary": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-    },
-    {
-      "id": "76a562c9bf489fe9",
-      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-      "url": "https://sspai.com/post/119766",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-30T07:29:35+08:00",
-      "summary": "Anthropic 否认 Claude 故意破坏行为OpenAI 反诉苹果窃密SpaceX 与特斯拉接近达成合并华为以特朗普命名总部走廊Starlink 限速制约乌军无人机作战多家电动自行车企业被约谈要求妥善处理退车看看就行的简讯少数派的近期动态你可能错过的好文章查看全文"
-    },
-    {
-      "id": "052c05acd3a90616",
-      "title": "天文学家在月球表面下发现巨大隧道证据",
-      "url": "https://www.solidot.org/story?sid=86022",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-29T20:44:08+08:00",
-      "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；"
-    },
-    {
-      "id": "836ddc0e83b5c946",
-      "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
-      "url": "https://www.solidot.org/story?sid=86021",
-      "source": "Solidot",
-      "category": "科技",
-      "published": "2026-11-29T20:00:22+08:00",
-      "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 "
-    },
-    {
-      "id": "92ecd4c53b19b9fb",
-      "title": "ArcZip：更关心「下一步」的解压工具",
-      "url": "https://sspai.com/post/119133",
-      "source": "少数派",
-      "category": "科技",
-      "published": "2026-11-29T15:54:33+08:00",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文"
     }
   ],
   "hot": [
     {
-      "id": "119f069ea095949e",
-      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "score": 120,
-      "by": "razorbeamz",
-      "comments": 53
+      "id": "ea3facd338b983ad",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "score": 881,
+      "by": "MrFinch",
+      "comments": 360
     },
     {
-      "id": "5bb2c010eed6a900",
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 260,
-      "by": "matthieu_bl",
-      "comments": 186
+      "id": "4f1c17fc6833ab06",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "score": 405,
+      "by": "ex-aws-dude",
+      "comments": 305
     },
     {
-      "id": "897dd0547391a3a8",
-      "title": "Humane",
-      "url": "https://www.yanirnulman.com/humane",
-      "score": 124,
-      "by": "jxmorris12",
-      "comments": 50
+      "id": "c980516700861667",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "score": 1585,
+      "by": "acossta",
+      "comments": 796
     },
     {
-      "id": "75db8968b60d08fe",
-      "title": "NetBSD: The operating system that refuses to retire",
-      "url": "https://yespress.io/netbsd",
-      "score": 29,
-      "by": "jaypatelani",
-      "comments": 5
+      "id": "f361025d60f49d4e",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "score": 195,
+      "by": "notfried",
+      "comments": 14
     },
     {
-      "id": "e046598efd9d83da",
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
-      "score": 741,
-      "by": "_doctor_love",
-      "comments": 128
+      "id": "1ddd5a09376d38c2",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "score": 227,
+      "by": "giuliomagnifico",
+      "comments": 28
     },
     {
-      "id": "90abdf01da3ae6e3",
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 380,
-      "by": "ChrisArchitect",
-      "comments": 118
+      "id": "2d5bff1b203d2627",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "score": 629,
+      "by": "plurby",
+      "comments": 257
     },
     {
-      "id": "3523a121bf28a5fc",
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 420,
-      "by": "airhangerf15",
-      "comments": 222
+      "id": "44dc8ae1fdfacd4b",
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "score": 401,
+      "by": "chungusman",
+      "comments": 266
     },
     {
-      "id": "2a7db4c9e729ea47",
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 517,
-      "by": "geerlingguy",
-      "comments": 132
-    },
-    {
-      "id": "d68bef65491794c2",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "score": 172,
-      "by": "WaluigiBSOD",
-      "comments": 30
-    },
-    {
-      "id": "41c6d29365b3e0c8",
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "score": 1479,
-      "by": "hdjY28",
-      "comments": 329
-    },
-    {
-      "id": "3f6d0c957dcf59bb",
-      "title": "rm -rf /usr (2011)",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "score": 3,
-      "by": "frostbyte64",
-      "comments": 0
-    },
-    {
-      "id": "2ae96c640dbc99b4",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 833,
-      "by": "prototo3",
-      "comments": 294
-    },
-    {
-      "id": "d2a0ede81e085c4b",
-      "title": "OpenRouter for Uncensored Models",
-      "url": "https://openuncensored.com",
-      "score": 78,
-      "by": "mmh0000",
-      "comments": 47
-    },
-    {
-      "id": "c1ee33e320e539d4",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "score": 711,
-      "by": "LawnGnome",
-      "comments": 343
-    },
-    {
-      "id": "bb35e8b9dd931f09",
-      "title": "Lockfree Programming: A Mental Model",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-      "score": 102,
-      "by": "ibobev",
-      "comments": 18
-    },
-    {
-      "id": "59dd982621aa8f76",
-      "title": "Mosquito biting preferences at a large music festival",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "score": 157,
-      "by": "bookofjoe",
-      "comments": 87
-    },
-    {
-      "id": "ee1fa819e93cfd32",
-      "title": "DOS64SMP – x86-64 DOS Extender",
-      "url": "https://github.com/TheWhiteAmbit/dos64smp",
-      "score": 41,
-      "by": "userbinator",
+      "id": "7d32e0dd14ad3adc",
+      "title": "I Can't Afford to Quit Facebook",
+      "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+      "score": 5,
+      "by": "HermanMartinus",
       "comments": 1
     },
     {
-      "id": "195e8f47b581c723",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "url": "https://facebookresearch.github.io/DeFormer/",
-      "score": 17,
-      "by": "ChrisArchitect",
-      "comments": 4
+      "id": "7b3b0279d4740ce0",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "score": 165,
+      "by": "theanonymousone",
+      "comments": 82
     },
     {
-      "id": "90c67e601940f4ab",
-      "title": "Gratitude in the Time of Private Equity",
-      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-      "score": 13,
-      "by": "zdw",
-      "comments": 1
+      "id": "95ec0cde6a2883a0",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "score": 108,
+      "by": "titusblair",
+      "comments": 17
     },
     {
-      "id": "a3190ef117256767",
-      "title": "Inference Cooperative",
-      "url": "https://inference.coop/",
-      "score": 56,
-      "by": "jruohonen",
+      "id": "e13039d679a633fb",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "score": 184,
+      "by": "agusnicco",
+      "comments": 31
+    },
+    {
+      "id": "9963b397144f6fc0",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "score": 412,
+      "by": "cainxinth",
+      "comments": 131
+    },
+    {
+      "id": "b7586bede52afca8",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "score": 176,
+      "by": "layer8",
+      "comments": 91
+    },
+    {
+      "id": "e65ba9b7b7791559",
+      "title": "France's National Assembly website defaced",
+      "url": "https://www.assemblee-nationale.fr/",
+      "score": 6,
+      "by": "LelouBil",
+      "comments": 2
+    },
+    {
+      "id": "3b0777547ee22a47",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "score": 478,
+      "by": "CostasSarantino",
+      "comments": 123
+    },
+    {
+      "id": "5811da340c86c299",
+      "title": "String operations are evil",
+      "url": "https://boppreh.com/strings",
+      "score": 119,
+      "by": "BoppreH",
+      "comments": 60
+    },
+    {
+      "id": "ec191bf66348185f",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "score": 307,
+      "by": "eab-",
+      "comments": 209
+    },
+    {
+      "id": "aa9937d8beaa50e8",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "score": 131,
+      "by": "ykgoon",
+      "comments": 141
+    },
+    {
+      "id": "2da87689e1cb3834",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "score": 45,
+      "by": "graylien",
+      "comments": 45
+    },
+    {
+      "id": "5d1050622374cde6",
+      "title": "Building a Statically Typed Shell",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "score": 42,
+      "by": "crowdhailer",
       "comments": 9
     }
   ],
@@ -8032,5 +8302,5 @@
     "36氪",
     "极客公园:HTTPError"
   ],
-  "total": 873
+  "total": 903
 }
